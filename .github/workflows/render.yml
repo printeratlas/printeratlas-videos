@@ -106,12 +106,14 @@ jobs:
           node scripts/render.mjs "${{ matrix.slug }}" --out ../out --concurrency 4
           echo "seconds=$(( $(date +%s) - start ))" >> "$GITHUB_OUTPUT"
 
-      - name: Instalar ffmpeg (ffprobe/ffmpeg para a conferência)
+      - name: ffprobe/ffmpeg (os do próprio Remotion, sem apt)
         run: |
-          if ! command -v ffprobe >/dev/null; then
-            sudo apt-get update -qq
-            sudo apt-get install -y -qq --no-install-recommends ffmpeg
-          fi
+          mkdir -p "$RUNNER_TEMP/bin"
+          for tool in ffprobe ffmpeg; do
+            printf '#!/usr/bin/env bash\nexec "%s/remotion/node_modules/.bin/remotion" %s "$@"\n' "$GITHUB_WORKSPACE" "$tool" > "$RUNNER_TEMP/bin/$tool"
+            chmod +x "$RUNNER_TEMP/bin/$tool"
+          done
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
 
       - name: Conferir MP4 (ffprobe) e frame de amostra
         run: |
