@@ -1,3 +1,0 @@
-slug=elgin-i9 kind=long resolucao=1920x1080 fps=30 duracao=84.949000s (esperado ~84.930875s) audio=aac
-OK
-frame de amostra: out/elgin-i9.frame.jpg (112763 bytes)
