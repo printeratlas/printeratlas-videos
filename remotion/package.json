@@ -1,0 +1,27 @@
+{
+  "name": "printeratlas-tutorial-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Template Remotion dos tutoriais PrinterAtlas (padrão aprovado da Elgin i9 v1b).",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Tutorial out/tutorial.mp4 --concurrency=3",
+    "render:short": "remotion render Tutorial out/preview-hook.mp4 --frames=0-89 --concurrency=2",
+    "still": "remotion still Tutorial",
+    "prepare-audio": "python3 scripts/prepare_audio.py",
+    "whisper-words": "python3 scripts/whisper_words.py",
+    "short:audio": "python3 scripts/make_short.py",
+    "render:short:elgin": "remotion render TutorialVertical out/elgin-i9-short.mp4 --props='{\"shortId\":\"elgin-i9\"}' --concurrency=3",
+    "render:short:epson": "remotion render TutorialVertical out/epson-tm-t20-short.mp4 --props='{\"shortId\":\"epson-tm-t20\"}' --concurrency=3"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/google-fonts": "^4.0.547",
+    "@types/react": "^19.3.3",
+    "@types/web": "^0.0.367",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^7.0.2"
+  }
+}

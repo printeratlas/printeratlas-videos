@@ -1,0 +1,140 @@
+name: Render videos
+
+# Monta os vídeos do canal Printer Atlas com Remotion.
+# - Manual: Actions > Render videos > Run workflow (slug do vídeo ou "all")
+# - Automático: push em videos/** renderiza só os vídeos alterados
+# Não publica nada no YouTube. O MP4 sai como artifact (14 dias) e, se pedido, como Release.
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: 'Slug do vídeo (pasta em videos/) ou "all"'
+        required: true
+        default: 'all'
+      release:
+        description: 'Também publicar o MP4 como GitHub Release (fica PÚBLICO, só use depois do ok para publicar)'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'videos/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    name: Descobrir vídeos
+    runs-on: ubuntu-latest
+    outputs:
+      slugs: ${{ steps.pick.outputs.slugs }}
+      any: ${{ steps.pick.outputs.any }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - id: pick
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_SLUG: ${{ github.event.inputs.slug }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            if [ "$INPUT_SLUG" = "all" ]; then
+              slugs=$(node remotion/scripts/list-videos.mjs)
+            else
+              # valida o slug (só letras minúsculas, números e hífen) e se existe
+              [[ "$INPUT_SLUG" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "slug inválido"; exit 1; }
+              [ -f "videos/$INPUT_SLUG/meta.json" ] || { echo "videos/$INPUT_SLUG/meta.json não existe"; exit 1; }
+              slugs=$(printf '["%s"]' "$INPUT_SLUG")
+            fi
+          else
+            slugs=$(node remotion/scripts/list-videos.mjs --changed "$BEFORE" "$AFTER")
+          fi
+          echo "slugs=$slugs" >> "$GITHUB_OUTPUT"
+          if [ "$slugs" = "[]" ]; then echo "any=false" >> "$GITHUB_OUTPUT"; else echo "any=true" >> "$GITHUB_OUTPUT"; fi
+          echo "Vídeos a renderizar: $slugs"
+
+  render:
+    name: Render ${{ matrix.slug }}
+    needs: plan
+    if: needs.plan.outputs.any == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        slug: ${{ fromJSON(needs.plan.outputs.slugs) }}
+    permissions:
+      contents: write   # só usado se release=true
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: remotion/package-lock.json
+
+      - name: Instalar dependências
+        working-directory: remotion
+        run: npm ci --no-audit --no-fund
+
+      - name: Cache do navegador do Remotion
+        uses: actions/cache@v6
+        with:
+          path: remotion/node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('remotion/package-lock.json') }}
+
+      - name: Garantir navegador do Remotion
+        working-directory: remotion
+        run: npx remotion browser ensure
+
+      - name: Renderizar ${{ matrix.slug }}
+        id: render
+        working-directory: remotion
+        run: |
+          start=$(date +%s)
+          node scripts/render.mjs "${{ matrix.slug }}" --out ../out --concurrency 4
+          echo "seconds=$(( $(date +%s) - start ))" >> "$GITHUB_OUTPUT"
+
+      - name: Conferir MP4 (ffprobe) e frame de amostra
+        run: |
+          set -euo pipefail
+          remotion/scripts/verify-video.sh "out/${{ matrix.slug }}.mp4" "${{ matrix.slug }}" | tee out/verificacao.txt
+          {
+            echo "### ${{ matrix.slug }}"
+            echo "Tempo de render: ${{ steps.render.outputs.seconds }} s"
+            echo '```'
+            cat out/verificacao.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publicar MP4 como artifact (14 dias)
+        uses: actions/upload-artifact@v7
+        with:
+          name: video-${{ matrix.slug }}
+          path: |
+            out/${{ matrix.slug }}.mp4
+            out/${{ matrix.slug }}.frame.jpg
+            out/verificacao.txt
+          retention-days: 14
+          if-no-files-found: error
+
+      - name: GitHub Release (opcional)
+        if: github.event_name == 'workflow_dispatch' && github.event.inputs.release == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="video-${{ matrix.slug }}-${{ github.run_number }}"
+          gh release create "$tag" "out/${{ matrix.slug }}.mp4" \
+            --title "${{ matrix.slug }} (run ${{ github.run_number }})" \
+            --notes "MP4 renderizado pelo Actions. Ainda precisa de ok para publicar no YouTube."

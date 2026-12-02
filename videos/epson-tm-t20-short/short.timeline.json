@@ -1,0 +1,884 @@
+{
+ "id": "epson-tm-t20",
+ "duration": 55.9465,
+ "fps": 30,
+ "frames": 1678,
+ "clips": [
+  {
+   "id": "hook",
+   "voice": "01_abertura.mp3",
+   "in": 0.0,
+   "out": 2.4,
+   "start": 0.0,
+   "end": 2.4
+  },
+  {
+   "id": "etiqueta",
+   "voice": "02_passo1.mp3",
+   "in": 0.0,
+   "out": 12.381938,
+   "start": 2.66,
+   "end": 15.042
+  },
+  {
+   "id": "baixar",
+   "voice": "03_passo2.mp3",
+   "in": 0.0,
+   "out": 8.2285,
+   "start": 15.302,
+   "end": 23.5306
+  },
+  {
+   "id": "extrair",
+   "voice": "04_passo3.mp3",
+   "in": 0.0,
+   "out": 10.657875,
+   "start": 23.7906,
+   "end": 34.4485
+  },
+  {
+   "id": "admin",
+   "voice": "05_passo4.mp3",
+   "in": 0.0,
+   "out": 6.060313,
+   "start": 34.7085,
+   "end": 40.7685
+  },
+  {
+   "id": "instalar",
+   "voice": "06_passo5.mp3",
+   "in": 0.0,
+   "out": 10.657875,
+   "start": 41.0285,
+   "end": 51.6865
+  },
+  {
+   "id": "cta",
+   "voice": "09_fechamento.mp3",
+   "in": 3.5,
+   "out": 6.2,
+   "start": 51.9465,
+   "end": 54.6465
+  }
+ ],
+ "words": [
+  {
+   "word": "Sua",
+   "start": 0.0,
+   "end": 0.28,
+   "clip": "hook"
+  },
+  {
+   "word": "Epson",
+   "start": 0.28,
+   "end": 0.5,
+   "clip": "hook"
+  },
+  {
+   "word": "TM-T20",
+   "start": 0.5,
+   "end": 1.12,
+   "clip": "hook"
+  },
+  {
+   "word": "não",
+   "start": 1.12,
+   "end": 1.38,
+   "clip": "hook"
+  },
+  {
+   "word": "imprime",
+   "start": 1.38,
+   "end": 1.66,
+   "clip": "hook"
+  },
+  {
+   "word": "no",
+   "start": 1.66,
+   "end": 1.8,
+   "clip": "hook"
+  },
+  {
+   "word": "Windows?",
+   "start": 1.8,
+   "end": 2.22,
+   "clip": "hook"
+  },
+  {
+   "word": "Primeiro,",
+   "start": 2.66,
+   "end": 3.06,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "confira",
+   "start": 3.06,
+   "end": 3.54,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "a",
+   "start": 3.54,
+   "end": 3.74,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "etiqueta",
+   "start": 3.74,
+   "end": 4.12,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "da",
+   "start": 4.12,
+   "end": 4.24,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "sua",
+   "start": 4.24,
+   "end": 4.4,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "impressora.",
+   "start": 4.4,
+   "end": 5.02,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "Este",
+   "start": 5.58,
+   "end": 5.74,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "guia",
+   "start": 5.74,
+   "end": 5.98,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "é",
+   "start": 5.98,
+   "end": 6.06,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "só",
+   "start": 5.98,
+   "end": 6.18,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "pra",
+   "start": 6.18,
+   "end": 6.4,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "TM-T20",
+   "start": 6.4,
+   "end": 6.64,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "original.",
+   "start": 7.26,
+   "end": 7.76,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "Se",
+   "start": 8.02,
+   "end": 8.14,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "estiver",
+   "start": 8.14,
+   "end": 8.38,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "escrito",
+   "start": 8.38,
+   "end": 8.72,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "TM-T20II,",
+   "start": 8.72,
+   "end": 9.48,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "TM-T20III,",
+   "start": 9.84,
+   "end": 10.38,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "TM-T20IV",
+   "start": 10.66,
+   "end": 11.4,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "ou",
+   "start": 11.4,
+   "end": 11.62,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "TM-T20X,",
+   "start": 11.62,
+   "end": 12.64,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "para",
+   "start": 12.64,
+   "end": 13.0,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "por",
+   "start": 13.0,
+   "end": 13.16,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "aqui:",
+   "start": 13.16,
+   "end": 13.5,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "o",
+   "start": 13.92,
+   "end": 14.06,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "driver",
+   "start": 14.06,
+   "end": 14.34,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "é",
+   "start": 14.34,
+   "end": 14.64,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "outro.",
+   "start": 14.64,
+   "end": 14.86,
+   "clip": "etiqueta"
+  },
+  {
+   "word": "Entra",
+   "start": 15.302,
+   "end": 15.622,
+   "clip": "baixar"
+  },
+  {
+   "word": "na",
+   "start": 15.622,
+   "end": 15.762,
+   "clip": "baixar"
+  },
+  {
+   "word": "página",
+   "start": 15.762,
+   "end": 16.082,
+   "clip": "baixar"
+  },
+  {
+   "word": "da",
+   "start": 16.082,
+   "end": 16.322,
+   "clip": "baixar"
+  },
+  {
+   "word": "TM-T20",
+   "start": 16.322,
+   "end": 16.542,
+   "clip": "baixar"
+  },
+  {
+   "word": "no",
+   "start": 17.222,
+   "end": 17.462,
+   "clip": "baixar"
+  },
+  {
+   "word": "PrinterAtlas.",
+   "start": 17.462,
+   "end": 17.782,
+   "clip": "baixar"
+  },
+  {
+   "word": "Clica",
+   "start": 17.782,
+   "end": 18.302,
+   "clip": "baixar"
+  },
+  {
+   "word": "em",
+   "start": 19.062,
+   "end": 19.182,
+   "clip": "baixar"
+  },
+  {
+   "word": "Baixar",
+   "start": 19.182,
+   "end": 19.602,
+   "clip": "baixar"
+  },
+  {
+   "word": "APD",
+   "start": 19.602,
+   "end": 19.802,
+   "clip": "baixar"
+  },
+  {
+   "word": "5.13",
+   "start": 20.062,
+   "end": 20.602,
+   "clip": "baixar"
+  },
+  {
+   "word": "e",
+   "start": 21.242,
+   "end": 21.782,
+   "clip": "baixar"
+  },
+  {
+   "word": "salva",
+   "start": 21.782,
+   "end": 21.982,
+   "clip": "baixar"
+  },
+  {
+   "word": "o",
+   "start": 21.982,
+   "end": 22.082,
+   "clip": "baixar"
+  },
+  {
+   "word": "pacote",
+   "start": 22.082,
+   "end": 22.362,
+   "clip": "baixar"
+  },
+  {
+   "word": "oficial",
+   "start": 22.362,
+   "end": 22.762,
+   "clip": "baixar"
+  },
+  {
+   "word": "no",
+   "start": 22.762,
+   "end": 22.962,
+   "clip": "baixar"
+  },
+  {
+   "word": "computador.",
+   "start": 22.962,
+   "end": 23.362,
+   "clip": "baixar"
+  },
+  {
+   "word": "Agora",
+   "start": 23.791,
+   "end": 24.211,
+   "clip": "extrair"
+  },
+  {
+   "word": "extrai",
+   "start": 24.211,
+   "end": 24.551,
+   "clip": "extrair"
+  },
+  {
+   "word": "o",
+   "start": 24.551,
+   "end": 24.731,
+   "clip": "extrair"
+  },
+  {
+   "word": "arquivo",
+   "start": 24.731,
+   "end": 25.031,
+   "clip": "extrair"
+  },
+  {
+   "word": "compactado",
+   "start": 25.031,
+   "end": 25.651,
+   "clip": "extrair"
+  },
+  {
+   "word": "por",
+   "start": 25.651,
+   "end": 25.911,
+   "clip": "extrair"
+  },
+  {
+   "word": "completo.",
+   "start": 25.911,
+   "end": 26.391,
+   "clip": "extrair"
+  },
+  {
+   "word": "Dentro",
+   "start": 26.751,
+   "end": 27.111,
+   "clip": "extrair"
+  },
+  {
+   "word": "dele",
+   "start": 27.111,
+   "end": 27.471,
+   "clip": "extrair"
+  },
+  {
+   "word": "está",
+   "start": 27.471,
+   "end": 27.771,
+   "clip": "extrair"
+  },
+  {
+   "word": "o",
+   "start": 27.771,
+   "end": 28.031,
+   "clip": "extrair"
+  },
+  {
+   "word": "instalador",
+   "start": 28.031,
+   "end": 28.451,
+   "clip": "extrair"
+  },
+  {
+   "word": "oficial",
+   "start": 28.451,
+   "end": 28.931,
+   "clip": "extrair"
+  },
+  {
+   "word": "da",
+   "start": 28.931,
+   "end": 29.171,
+   "clip": "extrair"
+  },
+  {
+   "word": "Epson,",
+   "start": 29.171,
+   "end": 29.611,
+   "clip": "extrair"
+  },
+  {
+   "word": "APD",
+   "start": 29.791,
+   "end": 30.411,
+   "clip": "extrair"
+  },
+  {
+   "word": "5.13.",
+   "start": 30.411,
+   "end": 30.731,
+   "clip": "extrair"
+  },
+  {
+   "word": "Não",
+   "start": 32.011,
+   "end": 32.251,
+   "clip": "extrair"
+  },
+  {
+   "word": "executa",
+   "start": 32.251,
+   "end": 32.811,
+   "clip": "extrair"
+  },
+  {
+   "word": "de",
+   "start": 32.811,
+   "end": 32.931,
+   "clip": "extrair"
+  },
+  {
+   "word": "dentro",
+   "start": 32.931,
+   "end": 33.151,
+   "clip": "extrair"
+  },
+  {
+   "word": "do",
+   "start": 33.151,
+   "end": 33.331,
+   "clip": "extrair"
+  },
+  {
+   "word": "arquivo",
+   "start": 33.331,
+   "end": 33.711,
+   "clip": "extrair"
+  },
+  {
+   "word": "compactado.",
+   "start": 33.711,
+   "end": 34.291,
+   "clip": "extrair"
+  },
+  {
+   "word": "Clica",
+   "start": 34.709,
+   "end": 35.049,
+   "clip": "admin"
+  },
+  {
+   "word": "com",
+   "start": 35.049,
+   "end": 35.229,
+   "clip": "admin"
+  },
+  {
+   "word": "o",
+   "start": 35.229,
+   "end": 35.309,
+   "clip": "admin"
+  },
+  {
+   "word": "botão",
+   "start": 35.229,
+   "end": 35.549,
+   "clip": "admin"
+  },
+  {
+   "word": "direito",
+   "start": 35.549,
+   "end": 35.869,
+   "clip": "admin"
+  },
+  {
+   "word": "no",
+   "start": 35.869,
+   "end": 36.089,
+   "clip": "admin"
+  },
+  {
+   "word": "instalador",
+   "start": 36.089,
+   "end": 36.589,
+   "clip": "admin"
+  },
+  {
+   "word": "e",
+   "start": 36.589,
+   "end": 36.929,
+   "clip": "admin"
+  },
+  {
+   "word": "escolhe",
+   "start": 36.929,
+   "end": 37.209,
+   "clip": "admin"
+  },
+  {
+   "word": "Executar",
+   "start": 37.209,
+   "end": 37.789,
+   "clip": "admin"
+  },
+  {
+   "word": "como",
+   "start": 37.789,
+   "end": 37.989,
+   "clip": "admin"
+  },
+  {
+   "word": "administrador.",
+   "start": 37.989,
+   "end": 38.689,
+   "clip": "admin"
+  },
+  {
+   "word": "Depois,",
+   "start": 39.149,
+   "end": 39.429,
+   "clip": "admin"
+  },
+  {
+   "word": "avança",
+   "start": 39.429,
+   "end": 39.869,
+   "clip": "admin"
+  },
+  {
+   "word": "no",
+   "start": 39.869,
+   "end": 40.029,
+   "clip": "admin"
+  },
+  {
+   "word": "assistente.",
+   "start": 40.029,
+   "end": 40.549,
+   "clip": "admin"
+  },
+  {
+   "word": "No",
+   "start": 41.029,
+   "end": 41.289,
+   "clip": "instalar"
+  },
+  {
+   "word": "assistente,",
+   "start": 41.289,
+   "end": 41.889,
+   "clip": "instalar"
+  },
+  {
+   "word": "aceita",
+   "start": 42.049,
+   "end": 42.269,
+   "clip": "instalar"
+  },
+  {
+   "word": "a",
+   "start": 42.269,
+   "end": 42.409,
+   "clip": "instalar"
+  },
+  {
+   "word": "licença",
+   "start": 42.409,
+   "end": 42.749,
+   "clip": "instalar"
+  },
+  {
+   "word": "e",
+   "start": 42.749,
+   "end": 42.909,
+   "clip": "instalar"
+  },
+  {
+   "word": "clica",
+   "start": 42.909,
+   "end": 43.109,
+   "clip": "instalar"
+  },
+  {
+   "word": "em",
+   "start": 43.109,
+   "end": 43.349,
+   "clip": "instalar"
+  },
+  {
+   "word": "Instalar.",
+   "start": 43.349,
+   "end": 43.709,
+   "clip": "instalar"
+  },
+  {
+   "word": "Conecta",
+   "start": 44.049,
+   "end": 44.429,
+   "clip": "instalar"
+  },
+  {
+   "word": "a",
+   "start": 44.429,
+   "end": 44.509,
+   "clip": "instalar"
+  },
+  {
+   "word": "impressora",
+   "start": 44.429,
+   "end": 44.809,
+   "clip": "instalar"
+  },
+  {
+   "word": "direto",
+   "start": 44.809,
+   "end": 45.169,
+   "clip": "instalar"
+  },
+  {
+   "word": "na",
+   "start": 45.169,
+   "end": 45.349,
+   "clip": "instalar"
+  },
+  {
+   "word": "porta",
+   "start": 45.349,
+   "end": 45.609,
+   "clip": "instalar"
+  },
+  {
+   "word": "USB",
+   "start": 45.609,
+   "end": 46.069,
+   "clip": "instalar"
+  },
+  {
+   "word": "do",
+   "start": 46.069,
+   "end": 46.309,
+   "clip": "instalar"
+  },
+  {
+   "word": "computador,",
+   "start": 46.309,
+   "end": 46.849,
+   "clip": "instalar"
+  },
+  {
+   "word": "sem",
+   "start": 47.029,
+   "end": 47.109,
+   "clip": "instalar"
+  },
+  {
+   "word": "um",
+   "start": 47.089,
+   "end": 47.309,
+   "clip": "instalar"
+  },
+  {
+   "word": "concentrador",
+   "start": 47.309,
+   "end": 47.729,
+   "clip": "instalar"
+  },
+  {
+   "word": "de",
+   "start": 47.729,
+   "end": 47.949,
+   "clip": "instalar"
+  },
+  {
+   "word": "portas.",
+   "start": 47.949,
+   "end": 48.789,
+   "clip": "instalar"
+  },
+  {
+   "word": "Se",
+   "start": 48.989,
+   "end": 49.189,
+   "clip": "instalar"
+  },
+  {
+   "word": "precisar,",
+   "start": 49.189,
+   "end": 49.649,
+   "clip": "instalar"
+  },
+  {
+   "word": "escolhe",
+   "start": 49.829,
+   "end": 50.009,
+   "clip": "instalar"
+  },
+  {
+   "word": "a",
+   "start": 50.009,
+   "end": 50.109,
+   "clip": "instalar"
+  },
+  {
+   "word": "porta",
+   "start": 50.109,
+   "end": 50.389,
+   "clip": "instalar"
+  },
+  {
+   "word": "USB",
+   "start": 50.389,
+   "end": 50.909,
+   "clip": "instalar"
+  },
+  {
+   "word": "e",
+   "start": 50.909,
+   "end": 51.229,
+   "clip": "instalar"
+  },
+  {
+   "word": "avança.",
+   "start": 51.229,
+   "end": 51.509,
+   "clip": "instalar"
+  },
+  {
+   "word": "O",
+   "start": 52.106,
+   "end": 52.186,
+   "clip": "cta"
+  },
+  {
+   "word": "guia",
+   "start": 52.166,
+   "end": 52.406,
+   "clip": "cta"
+  },
+  {
+   "word": "completo",
+   "start": 52.406,
+   "end": 52.706,
+   "clip": "cta"
+  },
+  {
+   "word": "está",
+   "start": 52.706,
+   "end": 52.906,
+   "clip": "cta"
+  },
+  {
+   "word": "no",
+   "start": 52.906,
+   "end": 53.066,
+   "clip": "cta"
+  },
+  {
+   "word": "site",
+   "start": 53.066,
+   "end": 53.306,
+   "clip": "cta"
+  },
+  {
+   "word": "printeratlas.com.",
+   "start": 53.306,
+   "end": 54.246,
+   "clip": "cta"
+  }
+ ],
+ "clicks": [
+  19.702,
+  35.909,
+  37.809,
+  42.428,
+  43.479,
+  50.529
+ ],
+ "whooshes": [
+  0.02,
+  2.62,
+  15.262,
+  23.751,
+  34.669,
+  40.989,
+  51.907,
+  43.889,
+  48.889
+ ],
+ "audioFile": "audio/short-epson-tm-t20.m4a"
+}

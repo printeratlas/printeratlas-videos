@@ -1,0 +1,30 @@
+{
+  "id": "marca-modelo",
+  "model": "Marca Modelo",
+  "osLabel": "Tutorial  ·  Windows 11 e 10",
+  "pageUrl": "https://printeratlas.com/impressoras-termicas/marca/modelo/",
+  "pagePath": "/impressoras-termicas/marca/modelo/",
+  "illustrationCaption": "Ilustração de uma impressora térmica de cupom. Não é a Marca Modelo.",
+  "audioFile": "audio/mixed.m4a",
+  "compositionId": "Tutorial",
+  "portraitCompositionId": "TutorialPortrait",
+  "fps": 30,
+  "stepsTotal": 7,
+  "scenes": [
+    {
+      "type": "hook",
+      "id": "abertura",
+      "words": [
+        {"text": "Sua", "start": 0.0},
+        {"text": "Marca", "start": 0.4},
+        {"text": "Modelo", "start": 0.7, "color": "yellow"},
+        {"text": "não", "start": 1.1, "color": "yellow"},
+        {"text": "imprime?", "start": 1.1, "color": "yellow"}
+      ],
+      "subtitle": "Instale o driver oficial, com as telas reais.",
+      "subtitleAt": 2.4,
+      "chips": ["Windows 11 e 10", "Driver oficial"],
+      "chipsAt": 5.0
+    }
+  ]
+}

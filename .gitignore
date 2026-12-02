@@ -1,0 +1,55 @@
+# dependências e saídas de render
+node_modules/
+out/
+out-*/
+remotion/.stage/
+remotion/.cache/
+remotion/out/
+build/
+*.log
+*.frame.jpg
+.venv/
+__pycache__/
+*.pyc
+
+# SEGREDOS e dados sensíveis — este repositório é PÚBLICO
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+secrets/
+*credential*
+*token*
+*cookie*
+*.har
+
+# vozes de referência / amostras da voz clonada (NUNCA versionar)
+voz-referencia/
+voice-samples/
+fish-raw/
+*.sample.wav
+*.sample.mp3
+
+# instaladores e drivers de fabricantes (não podem ser redistribuídos)
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+*.iso
+installer/
+drivers/
+
+# áudio bruto e intermediários grandes (o que vai para o repo é o MP3 final e o m4a mixado)
+*.wav
+assets/music/
+audio-work*/
+narration.wav
+mixed.wav
+
+# vídeos prontos não entram no git (saem como artifact/release do Actions)
+*.mp4
+*.mov
+*.mkv

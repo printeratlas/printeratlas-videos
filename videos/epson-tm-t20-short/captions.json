@@ -1,0 +1,9 @@
+{
+ "01_abertura.mp3": "Sua Epson TM-T20 não imprime no Windows? Neste tutorial, em menos de 2 minutos, você instala sua impressora. Rápido e fácil.",
+ "02_passo1.mp3": "Primeiro, confira a etiqueta da sua impressora. Este guia é só pra TM-T20 original. Se estiver escrito TM-T20II, TM-T20III, TM-T20IV ou TM-T20X, para por aqui: o driver é outro.",
+ "03_passo2.mp3": "Entra na página da TM-T20 no PrinterAtlas. Clica em Baixar APD 5.13 e salva o pacote oficial no computador.",
+ "04_passo3.mp3": "Agora extrai o arquivo compactado por completo. Dentro dele está o instalador oficial da Epson, APD 5.13. Não executa de dentro do arquivo compactado.",
+ "05_passo4.mp3": "Clica com o botão direito no instalador e escolhe Executar como administrador. Depois, avança no assistente.",
+ "06_passo5.mp3": "No assistente, aceita a licença e clica em Instalar. Conecta a impressora direto na porta USB do computador, sem um concentrador de portas. Se precisar, escolhe a porta USB e avança.",
+ "09_fechamento.mp3": "Teste ok? Seleciona a mesma impressora no seu PDV. O guia completo está no site printeratlas.com."
+}

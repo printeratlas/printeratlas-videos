@@ -1,0 +1,91 @@
+{
+  "duration": 84.930875,
+  "fps": 30,
+  "frames": 2548,
+  "segments": [
+    {
+      "file": "01_abertura.mp3",
+      "start": 0.0,
+      "speech": 7.7584,
+      "pad": 0.26,
+      "end": 8.0184
+    },
+    {
+      "file": "02_passo1.mp3",
+      "start": 8.0184,
+      "speech": 9.822,
+      "pad": 0.26,
+      "end": 18.1004
+    },
+    {
+      "file": "03_passo2.mp3",
+      "start": 18.1004,
+      "speech": 8.0196,
+      "pad": 0.26,
+      "end": 26.38
+    },
+    {
+      "file": "04_passo3.mp3",
+      "start": 26.38,
+      "speech": 10.7363,
+      "pad": 0.26,
+      "end": 37.3763
+    },
+    {
+      "file": "05_passo4.mp3",
+      "start": 37.3763,
+      "speech": 6.5829,
+      "pad": 0.26,
+      "end": 44.2192
+    },
+    {
+      "file": "06_passo5.mp3",
+      "start": 44.2192,
+      "speech": 11.729,
+      "pad": 0.26,
+      "end": 56.2082
+    },
+    {
+      "file": "07_passo6.mp3",
+      "start": 56.2082,
+      "speech": 10.8147,
+      "pad": 0.26,
+      "end": 67.2829
+    },
+    {
+      "file": "08_passo7.mp3",
+      "start": 67.2829,
+      "speech": 10.1355,
+      "pad": 0.26,
+      "end": 77.6784
+    },
+    {
+      "file": "09_fechamento.mp3",
+      "start": 77.6784,
+      "speech": 7.0269,
+      "pad": 0.55,
+      "end": 85.2553
+    }
+  ],
+  "whooshes": [
+    0.02,
+    7.9784,
+    18.0604,
+    26.34,
+    37.3363,
+    44.1792,
+    56.1682,
+    67.24289999999999,
+    77.63839999999999
+  ],
+  "clicks": [
+    21.3004,
+    39.3763,
+    42.5763,
+    45.8192,
+    54.419200000000004
+  ],
+  "narration": "public/audio/narration.wav",
+  "mixed": "public/audio/mixed.wav",
+  "mixed_m4a": "public/audio/mixed.m4a"
+}

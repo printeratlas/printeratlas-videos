@@ -1,0 +1,14 @@
+{
+  "slug": "elgin-i8-short",
+  "kind": "short",
+  "shortId": "elgin-i8",
+  "title": "Elgin i8 não imprime no Windows 11? Instale o driver #Shorts",
+  "pageUrl": "https://printeratlas.com/impressoras-termicas/elgin/i8/",
+  "status": "sem-narracao",
+  "pendente": [
+    "Gravar a narração (voz Alex) com o texto de narracao-fish.txt — uma pessoa com acesso ao painel de voz",
+    "Capturar as telas REAIS do instalador Elgin i8 Windows Driver v7.1.7 (o da i9, v1.8.0, é outro e NÃO serve)",
+    "Rodar voice_words.py e make_short.py, criar remotion/src/shorts/defs/elgin-i8.tsx e registrar em TutorialVertical.tsx",
+    "Trocar status para \"pronto\" neste meta.json"
+  ]
+}
