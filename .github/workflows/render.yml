@@ -106,6 +106,13 @@ jobs:
           node scripts/render.mjs "${{ matrix.slug }}" --out ../out --concurrency 4
           echo "seconds=$(( $(date +%s) - start ))" >> "$GITHUB_OUTPUT"
 
+      - name: Instalar ffmpeg (ffprobe/ffmpeg para a conferência)
+        run: |
+          if ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          fi
+
       - name: Conferir MP4 (ffprobe) e frame de amostra
         run: |
           set -euo pipefail
