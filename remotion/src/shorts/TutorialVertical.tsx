@@ -5,6 +5,7 @@ import {ClockProvider, makeClock} from './clock';
 import {VCaption, Wipe} from './vui';
 import {elgin} from './defs/elgin';
 import {elginI8} from './defs/elgin-i8';
+import {elginL42ProFull} from './defs/elgin-l42-pro-full';
 import {epson} from './defs/epson';
 import type {ShortDef} from './def';
 import type {ShortTimeline} from './types';
@@ -14,6 +15,7 @@ const {fontFamily} = loadFont('normal', {weights: ['500', '600', '700', '800', '
 export const SHORTS: Record<string, ShortDef> = {
   'elgin-i9': elgin,
   'elgin-i8': elginI8,
+  'elgin-l42-pro-full': elginL42ProFull,
   'epson-tm-t20': epson,
 };
 

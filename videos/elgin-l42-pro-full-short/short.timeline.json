@@ -1,0 +1,769 @@
+{
+ "id": "elgin-l42-pro-full",
+ "duration": 46.2523,
+ "fps": 30,
+ "frames": 1388,
+ "clips": [
+  {
+   "id": "hook",
+   "voice": "01_abertura.mp3",
+   "in": 0.0,
+   "out": 3.6,
+   "start": 0.0,
+   "end": 3.6
+  },
+  {
+   "id": "aviso",
+   "voice": "02_passo1.mp3",
+   "in": 0.0,
+   "out": 7.032,
+   "start": 3.86,
+   "end": 10.828
+  },
+  {
+   "id": "baixar",
+   "voice": "03_passo2.mp3",
+   "in": 0.0,
+   "out": 9.408,
+   "start": 11.088,
+   "end": 20.428
+  },
+  {
+   "id": "instalar",
+   "voice": "04_passo3.mp3",
+   "in": 0.0,
+   "out": 7.344,
+   "start": 20.688,
+   "end": 27.968
+  },
+  {
+   "id": "calibrar",
+   "voice": "05_passo4.mp3",
+   "in": 0.0,
+   "out": 6.912,
+   "start": 28.228,
+   "end": 35.088
+  },
+  {
+   "id": "teste",
+   "voice": "06_passo5.mp3",
+   "in": 0.0,
+   "out": 6.408,
+   "start": 35.348,
+   "end": 41.6973
+  },
+  {
+   "id": "cta",
+   "voice": "09_fechamento.mp3",
+   "in": 1.05,
+   "out": 4.045,
+   "start": 41.9573,
+   "end": 44.9523
+  }
+ ],
+ "words": [
+  {
+   "word": "Sua",
+   "start": 0.0,
+   "end": 0.58,
+   "clip": "hook"
+  },
+  {
+   "word": "Elgin",
+   "start": 0.58,
+   "end": 0.88,
+   "clip": "hook"
+  },
+  {
+   "word": "L42",
+   "start": 0.88,
+   "end": 1.64,
+   "clip": "hook"
+  },
+  {
+   "word": "Pro",
+   "start": 1.64,
+   "end": 1.96,
+   "clip": "hook"
+  },
+  {
+   "word": "Full",
+   "start": 1.96,
+   "end": 2.24,
+   "clip": "hook"
+  },
+  {
+   "word": "não",
+   "start": 2.24,
+   "end": 2.58,
+   "clip": "hook"
+  },
+  {
+   "word": "imprime",
+   "start": 2.58,
+   "end": 2.92,
+   "clip": "hook"
+  },
+  {
+   "word": "no",
+   "start": 2.92,
+   "end": 3.1,
+   "clip": "hook"
+  },
+  {
+   "word": "Windows?",
+   "start": 3.1,
+   "end": 3.44,
+   "clip": "hook"
+  },
+  {
+   "word": "Primeiro,",
+   "start": 4.36,
+   "end": 4.76,
+   "clip": "aviso"
+  },
+  {
+   "word": "um",
+   "start": 4.88,
+   "end": 5.0,
+   "clip": "aviso"
+  },
+  {
+   "word": "aviso:",
+   "start": 5.0,
+   "end": 5.42,
+   "clip": "aviso"
+  },
+  {
+   "word": "não",
+   "start": 5.6,
+   "end": 5.68,
+   "clip": "aviso"
+  },
+  {
+   "word": "use",
+   "start": 5.64,
+   "end": 5.84,
+   "clip": "aviso"
+  },
+  {
+   "word": "o",
+   "start": 5.84,
+   "end": 5.96,
+   "clip": "aviso"
+  },
+  {
+   "word": "driver",
+   "start": 5.96,
+   "end": 6.26,
+   "clip": "aviso"
+  },
+  {
+   "word": "da",
+   "start": 6.26,
+   "end": 6.52,
+   "clip": "aviso"
+  },
+  {
+   "word": "L42DT,",
+   "start": 6.52,
+   "end": 7.84,
+   "clip": "aviso"
+  },
+  {
+   "word": "nem",
+   "start": 7.84,
+   "end": 8.0,
+   "clip": "aviso"
+  },
+  {
+   "word": "o",
+   "start": 8.0,
+   "end": 8.12,
+   "clip": "aviso"
+  },
+  {
+   "word": "da",
+   "start": 8.12,
+   "end": 8.32,
+   "clip": "aviso"
+  },
+  {
+   "word": "Pro.",
+   "start": 8.32,
+   "end": 8.54,
+   "clip": "aviso"
+  },
+  {
+   "word": "A",
+   "start": 9.0,
+   "end": 9.2,
+   "clip": "aviso"
+  },
+  {
+   "word": "Pro",
+   "start": 9.2,
+   "end": 9.34,
+   "clip": "aviso"
+  },
+  {
+   "word": "Full",
+   "start": 9.34,
+   "end": 9.5,
+   "clip": "aviso"
+  },
+  {
+   "word": "tem",
+   "start": 9.5,
+   "end": 9.68,
+   "clip": "aviso"
+  },
+  {
+   "word": "um",
+   "start": 9.68,
+   "end": 9.88,
+   "clip": "aviso"
+  },
+  {
+   "word": "pacote",
+   "start": 9.88,
+   "end": 10.2,
+   "clip": "aviso"
+  },
+  {
+   "word": "só",
+   "start": 10.2,
+   "end": 10.44,
+   "clip": "aviso"
+  },
+  {
+   "word": "dela.",
+   "start": 10.44,
+   "end": 10.66,
+   "clip": "aviso"
+  },
+  {
+   "word": "Entre",
+   "start": 11.088,
+   "end": 11.448,
+   "clip": "baixar"
+  },
+  {
+   "word": "na",
+   "start": 11.448,
+   "end": 11.628,
+   "clip": "baixar"
+  },
+  {
+   "word": "página",
+   "start": 11.628,
+   "end": 11.988,
+   "clip": "baixar"
+  },
+  {
+   "word": "da",
+   "start": 11.988,
+   "end": 12.288,
+   "clip": "baixar"
+  },
+  {
+   "word": "L42",
+   "start": 12.288,
+   "end": 13.148,
+   "clip": "baixar"
+  },
+  {
+   "word": "Pro",
+   "start": 13.148,
+   "end": 13.528,
+   "clip": "baixar"
+  },
+  {
+   "word": "Full",
+   "start": 13.528,
+   "end": 13.768,
+   "clip": "baixar"
+  },
+  {
+   "word": "no",
+   "start": 13.768,
+   "end": 13.908,
+   "clip": "baixar"
+  },
+  {
+   "word": "PrinterAtlas",
+   "start": 13.908,
+   "end": 14.208,
+   "clip": "baixar"
+  },
+  {
+   "word": "e",
+   "start": 14.548,
+   "end": 14.928,
+   "clip": "baixar"
+  },
+  {
+   "word": "clique",
+   "start": 14.928,
+   "end": 15.208,
+   "clip": "baixar"
+  },
+  {
+   "word": "em",
+   "start": 15.208,
+   "end": 15.408,
+   "clip": "baixar"
+  },
+  {
+   "word": "Baixar",
+   "start": 15.408,
+   "end": 15.868,
+   "clip": "baixar"
+  },
+  {
+   "word": "driver",
+   "start": 15.868,
+   "end": 16.308,
+   "clip": "baixar"
+  },
+  {
+   "word": "Windows.",
+   "start": 16.308,
+   "end": 16.848,
+   "clip": "baixar"
+  },
+  {
+   "word": "É",
+   "start": 17.348,
+   "end": 17.488,
+   "clip": "baixar"
+  },
+  {
+   "word": "o",
+   "start": 17.488,
+   "end": 17.628,
+   "clip": "baixar"
+  },
+  {
+   "word": "driver",
+   "start": 17.628,
+   "end": 17.868,
+   "clip": "baixar"
+  },
+  {
+   "word": "oficial,",
+   "start": 17.868,
+   "end": 18.448,
+   "clip": "baixar"
+  },
+  {
+   "word": "versão",
+   "start": 18.448,
+   "end": 18.948,
+   "clip": "baixar"
+  },
+  {
+   "word": "2022.1.",
+   "start": 18.948,
+   "end": 19.788,
+   "clip": "baixar"
+  },
+  {
+   "word": "Execute",
+   "start": 20.688,
+   "end": 21.288,
+   "clip": "instalar"
+  },
+  {
+   "word": "o",
+   "start": 21.288,
+   "end": 21.428,
+   "clip": "instalar"
+  },
+  {
+   "word": "instalador.",
+   "start": 21.428,
+   "end": 22.028,
+   "clip": "instalar"
+  },
+  {
+   "word": "Depois,",
+   "start": 22.528,
+   "end": 22.848,
+   "clip": "instalar"
+  },
+  {
+   "word": "ligue",
+   "start": 22.928,
+   "end": 23.148,
+   "clip": "instalar"
+  },
+  {
+   "word": "a",
+   "start": 23.148,
+   "end": 23.268,
+   "clip": "instalar"
+  },
+  {
+   "word": "impressora",
+   "start": 23.268,
+   "end": 23.648,
+   "clip": "instalar"
+  },
+  {
+   "word": "direto",
+   "start": 23.648,
+   "end": 24.028,
+   "clip": "instalar"
+  },
+  {
+   "word": "na",
+   "start": 24.028,
+   "end": 24.248,
+   "clip": "instalar"
+  },
+  {
+   "word": "porta",
+   "start": 24.248,
+   "end": 24.608,
+   "clip": "instalar"
+  },
+  {
+   "word": "USB",
+   "start": 24.608,
+   "end": 25.348,
+   "clip": "instalar"
+  },
+  {
+   "word": "do",
+   "start": 25.348,
+   "end": 25.608,
+   "clip": "instalar"
+  },
+  {
+   "word": "computador,",
+   "start": 25.608,
+   "end": 26.228,
+   "clip": "instalar"
+  },
+  {
+   "word": "sem",
+   "start": 26.228,
+   "end": 26.508,
+   "clip": "instalar"
+  },
+  {
+   "word": "concentrador",
+   "start": 26.508,
+   "end": 27.148,
+   "clip": "instalar"
+  },
+  {
+   "word": "de",
+   "start": 27.148,
+   "end": 27.408,
+   "clip": "instalar"
+  },
+  {
+   "word": "portas.",
+   "start": 27.408,
+   "end": 27.828,
+   "clip": "instalar"
+  },
+  {
+   "word": "Com",
+   "start": 28.228,
+   "end": 28.788,
+   "clip": "calibrar"
+  },
+  {
+   "word": "as",
+   "start": 28.788,
+   "end": 28.948,
+   "clip": "calibrar"
+  },
+  {
+   "word": "etiquetas",
+   "start": 28.948,
+   "end": 29.308,
+   "clip": "calibrar"
+  },
+  {
+   "word": "no",
+   "start": 29.308,
+   "end": 29.448,
+   "clip": "calibrar"
+  },
+  {
+   "word": "lugar,",
+   "start": 29.448,
+   "end": 29.808,
+   "clip": "calibrar"
+  },
+  {
+   "word": "calibre",
+   "start": 30.168,
+   "end": 30.368,
+   "clip": "calibrar"
+  },
+  {
+   "word": "o",
+   "start": 30.368,
+   "end": 30.528,
+   "clip": "calibrar"
+  },
+  {
+   "word": "sensor:",
+   "start": 30.528,
+   "end": 30.988,
+   "clip": "calibrar"
+  },
+  {
+   "word": "segure",
+   "start": 31.508,
+   "end": 31.748,
+   "clip": "calibrar"
+  },
+  {
+   "word": "o",
+   "start": 31.748,
+   "end": 31.828,
+   "clip": "calibrar"
+  },
+  {
+   "word": "botão",
+   "start": 31.808,
+   "end": 32.208,
+   "clip": "calibrar"
+  },
+  {
+   "word": "FEED",
+   "start": 32.208,
+   "end": 32.368,
+   "clip": "calibrar"
+  },
+  {
+   "word": "até",
+   "start": 32.368,
+   "end": 32.588,
+   "clip": "calibrar"
+  },
+  {
+   "word": "a",
+   "start": 32.588,
+   "end": 32.768,
+   "clip": "calibrar"
+  },
+  {
+   "word": "luz",
+   "start": 32.768,
+   "end": 32.908,
+   "clip": "calibrar"
+  },
+  {
+   "word": "verde",
+   "start": 32.908,
+   "end": 33.188,
+   "clip": "calibrar"
+  },
+  {
+   "word": "piscar",
+   "start": 33.188,
+   "end": 33.708,
+   "clip": "calibrar"
+  },
+  {
+   "word": "duas",
+   "start": 33.708,
+   "end": 33.988,
+   "clip": "calibrar"
+  },
+  {
+   "word": "vezes,",
+   "start": 33.988,
+   "end": 34.328,
+   "clip": "calibrar"
+  },
+  {
+   "word": "e",
+   "start": 34.328,
+   "end": 34.728,
+   "clip": "calibrar"
+  },
+  {
+   "word": "solte.",
+   "start": 34.728,
+   "end": 35.008,
+   "clip": "calibrar"
+  },
+  {
+   "word": "Por",
+   "start": 35.348,
+   "end": 35.648,
+   "clip": "teste"
+  },
+  {
+   "word": "fim,",
+   "start": 35.648,
+   "end": 35.888,
+   "clip": "teste"
+  },
+  {
+   "word": "imprima",
+   "start": 36.128,
+   "end": 36.388,
+   "clip": "teste"
+  },
+  {
+   "word": "uma",
+   "start": 36.388,
+   "end": 36.588,
+   "clip": "teste"
+  },
+  {
+   "word": "etiqueta",
+   "start": 36.588,
+   "end": 37.048,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 37.048,
+   "end": 37.268,
+   "clip": "teste"
+  },
+  {
+   "word": "teste",
+   "start": 37.268,
+   "end": 37.468,
+   "clip": "teste"
+  },
+  {
+   "word": "pelo",
+   "start": 37.468,
+   "end": 37.708,
+   "clip": "teste"
+  },
+  {
+   "word": "driver.",
+   "start": 37.708,
+   "end": 38.288,
+   "clip": "teste"
+  },
+  {
+   "word": "Deve",
+   "start": 39.108,
+   "end": 39.348,
+   "clip": "teste"
+  },
+  {
+   "word": "sair",
+   "start": 39.348,
+   "end": 39.548,
+   "clip": "teste"
+  },
+  {
+   "word": "uma",
+   "start": 39.548,
+   "end": 39.788,
+   "clip": "teste"
+  },
+  {
+   "word": "por",
+   "start": 39.788,
+   "end": 40.068,
+   "clip": "teste"
+  },
+  {
+   "word": "vez,",
+   "start": 40.068,
+   "end": 40.248,
+   "clip": "teste"
+  },
+  {
+   "word": "parando",
+   "start": 40.248,
+   "end": 40.628,
+   "clip": "teste"
+  },
+  {
+   "word": "no",
+   "start": 40.628,
+   "end": 40.788,
+   "clip": "teste"
+  },
+  {
+   "word": "ponto",
+   "start": 40.788,
+   "end": 41.028,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 41.028,
+   "end": 41.308,
+   "clip": "teste"
+  },
+  {
+   "word": "corte.",
+   "start": 41.308,
+   "end": 41.608,
+   "clip": "teste"
+  },
+  {
+   "word": "O",
+   "start": 42.027,
+   "end": 42.107,
+   "clip": "cta"
+  },
+  {
+   "word": "guia",
+   "start": 42.087,
+   "end": 42.367,
+   "clip": "cta"
+  },
+  {
+   "word": "completo",
+   "start": 42.367,
+   "end": 42.767,
+   "clip": "cta"
+  },
+  {
+   "word": "está",
+   "start": 42.767,
+   "end": 43.087,
+   "clip": "cta"
+  },
+  {
+   "word": "no",
+   "start": 43.087,
+   "end": 43.287,
+   "clip": "cta"
+  },
+  {
+   "word": "site",
+   "start": 43.287,
+   "end": 43.567,
+   "clip": "cta"
+  },
+  {
+   "word": "printeratlas.com.",
+   "start": 43.567,
+   "end": 44.287,
+   "clip": "cta"
+  }
+ ],
+ "clicks": [
+  15.988
+ ],
+ "whooshes": [
+  0.02,
+  3.82,
+  11.048,
+  20.648,
+  28.188,
+  35.308,
+  41.917
+ ],
+ "audioFile": "audio/short-elgin-l42-pro-full.m4a"
+}
