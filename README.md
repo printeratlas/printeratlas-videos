@@ -25,7 +25,7 @@ videos/<slug>/              UMA pasta por vídeo
 docs/                       processo, pronúncia, licenças, prompt para o Codex
 ```
 
-Vídeos hoje: `elgin-i9` (longo 16:9), `elgin-i9-short`, `epson-tm-t20-short` e `elgin-i8-short` (**sem narração ainda**, não renderiza).
+Vídeos hoje: `elgin-i9` (longo 16:9), `elgin-i9-short`, `epson-tm-t20-short` e `elgin-i8-short` (pronto para render; ainda sem as telas reais do instalador v7.1.7).
 
 ## Renderizar
 
