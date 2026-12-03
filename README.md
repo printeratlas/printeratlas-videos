@@ -72,6 +72,14 @@ Exemplo: Short da **Elgin i8** (`elgin-i8-short`, já tem roteiro em `videos/elg
 10. **Commit, push e PR.** O push em `videos/**` dispara o render. Baixe o MP4 em *Actions → execução → Artifacts*, assista inteiro e confira: palavras coladas, cursor no botão certo, ilustração legendada, duração.
 11. **Publicar:** só com o ok do Aleksey (título/descrição em `roteiro.md`). Para substituir um vídeo no ar: upload novo e o antigo vira privado, nunca excluir.
 
+## Narração com a voz clonada (Colab gratuito)
+
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/printeratlas/printeratlas-videos/blob/main/colab/voz_qwen3_tts.ipynb)
+
+O notebook [`colab/voz_qwen3_tts.ipynb`](colab/voz_qwen3_tts.ipynb) gera a narração de um vídeo com [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (clonagem de voz por áudio de referência, licença Apache 2.0) na GPU T4 gratuita do Colab: abra o link, escolha a GPU T4 e clique em *Executar tudo*. Ele lê `videos/<slug>/narracao-fish.txt` direto deste repositório e entrega `narracao.wav` + um zip com cada trecho.
+
+> 🔒 O áudio de referência (a voz) **nunca** entra neste repositório: é enviado só na hora de rodar o notebook e fica na memória temporária da sessão. O notebook é salvo sem saídas; não salve cópias com saídas aqui.
+
 ## Regras
 
 - Só ferramentas gratuitas. Repo público: Actions sem limite de minutos.
