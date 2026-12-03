@@ -73,7 +73,7 @@ const Hook: React.FC = () => (
       </Pop>
       <div style={{display: 'flex', gap: 16, marginTop: 34}}>
         {['Windows 11 e 10', 'Passo a passo', 'Térmicas de PDV'].map((c, i) => (
-          <Pop key={c} at={RW('abertura', 'chute.', 1, 0.2 + i * 0.25)} from="scale">
+          <Pop key={c} at={RW('abertura', 'escuro', 1, 0.2 + i * 0.25)} from="scale">
             <div style={{background: 'rgba(255,255,255,0.12)', border: '2px solid rgba(255,255,255,0.35)', color: colors.white, fontSize: 30, fontWeight: 700, padding: '10px 24px', borderRadius: 40}}>{c}</div>
           </Pop>
         ))}
