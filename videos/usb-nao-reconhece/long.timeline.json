@@ -1,0 +1,5786 @@
+{
+ "id": "usb-nao-reconhece",
+ "duration": 374.528,
+ "fps": 30,
+ "frames": 11236,
+ "clips": [
+  {
+   "id": "abertura",
+   "voice": "01_abertura.mp3",
+   "in": 0.0,
+   "out": 23.353469,
+   "start": 0.0,
+   "end": 23.3047
+  },
+  {
+   "id": "teste",
+   "voice": "02_teste.mp3",
+   "in": 0.0,
+   "out": 38.321633,
+   "start": 23.8047,
+   "end": 62.0807
+  },
+  {
+   "id": "fisico",
+   "voice": "03_fisico.mp3",
+   "in": 0.0,
+   "out": 32.470204,
+   "start": 62.5807,
+   "end": 95.0113
+  },
+  {
+   "id": "desconhecido",
+   "voice": "04_desconhecido.mp3",
+   "in": 0.0,
+   "out": 34.873469,
+   "start": 95.5113,
+   "end": 130.358
+  },
+  {
+   "id": "energia",
+   "voice": "05_energia.mp3",
+   "in": 0.0,
+   "out": 40.803265,
+   "start": 130.858,
+   "end": 171.62
+  },
+  {
+   "id": "driver",
+   "voice": "06_driver.mp3",
+   "in": 0.0,
+   "out": 30.458776,
+   "start": 172.12,
+   "end": 202.5407
+  },
+  {
+   "id": "limpeza",
+   "voice": "07_limpeza.mp3",
+   "in": 0.0,
+   "out": 30.354286,
+   "start": 203.0407,
+   "end": 233.3467
+  },
+  {
+   "id": "porta",
+   "voice": "08_porta.mp3",
+   "in": 0.0,
+   "out": 42.370612,
+   "start": 233.8467,
+   "end": 276.1767
+  },
+  {
+   "id": "spooler",
+   "voice": "09_spooler.mp3",
+   "in": 0.0,
+   "out": 30.093061,
+   "start": 276.6767,
+   "end": 306.738
+  },
+  {
+   "id": "termicas",
+   "voice": "10_termicas.mp3",
+   "in": 0.0,
+   "out": 35.683265,
+   "start": 307.238,
+   "end": 342.8874
+  },
+  {
+   "id": "resumo",
+   "voice": "11_resumo.mp3",
+   "in": 0.0,
+   "out": 18.468571,
+   "start": 343.3874,
+   "end": 361.8174
+  },
+  {
+   "id": "fechamento",
+   "voice": "12_fechamento.mp3",
+   "in": 0.0,
+   "out": 10.24,
+   "start": 362.3174,
+   "end": 372.528
+  }
+ ],
+ "words": [
+  {
+   "word": "Sua",
+   "start": 0.0,
+   "end": 0.46,
+   "clip": "abertura"
+  },
+  {
+   "word": "impressora",
+   "start": 0.52,
+   "end": 0.94,
+   "clip": "abertura"
+  },
+  {
+   "word": "USB",
+   "start": 0.94,
+   "end": 1.5,
+   "clip": "abertura"
+  },
+  {
+   "word": "não",
+   "start": 1.5,
+   "end": 1.86,
+   "clip": "abertura"
+  },
+  {
+   "word": "é",
+   "start": 1.86,
+   "end": 2.08,
+   "clip": "abertura"
+  },
+  {
+   "word": "reconhecida",
+   "start": 2.08,
+   "end": 2.48,
+   "clip": "abertura"
+  },
+  {
+   "word": "no",
+   "start": 2.48,
+   "end": 2.64,
+   "clip": "abertura"
+  },
+  {
+   "word": "Windows?",
+   "start": 2.64,
+   "end": 3.24,
+   "clip": "abertura"
+  },
+  {
+   "word": "Neste",
+   "start": 4.66,
+   "end": 4.78,
+   "clip": "abertura"
+  },
+  {
+   "word": "vídeo,",
+   "start": 4.78,
+   "end": 5.06,
+   "clip": "abertura"
+  },
+  {
+   "word": "você",
+   "start": 5.06,
+   "end": 5.32,
+   "clip": "abertura"
+  },
+  {
+   "word": "vai",
+   "start": 5.32,
+   "end": 5.5,
+   "clip": "abertura"
+  },
+  {
+   "word": "descobrir",
+   "start": 5.5,
+   "end": 5.86,
+   "clip": "abertura"
+  },
+  {
+   "word": "a",
+   "start": 5.86,
+   "end": 6.06,
+   "clip": "abertura"
+  },
+  {
+   "word": "causa,",
+   "start": 6.06,
+   "end": 6.44,
+   "clip": "abertura"
+  },
+  {
+   "word": "em",
+   "start": 6.44,
+   "end": 6.78,
+   "clip": "abertura"
+  },
+  {
+   "word": "vez",
+   "start": 6.78,
+   "end": 6.92,
+   "clip": "abertura"
+  },
+  {
+   "word": "de",
+   "start": 6.92,
+   "end": 7.04,
+   "clip": "abertura"
+  },
+  {
+   "word": "reinstalar",
+   "start": 7.04,
+   "end": 7.16,
+   "clip": "abertura"
+  },
+  {
+   "word": "o",
+   "start": 7.5,
+   "end": 7.66,
+   "clip": "abertura"
+  },
+  {
+   "word": "driver",
+   "start": 7.66,
+   "end": 7.94,
+   "clip": "abertura"
+  },
+  {
+   "word": "no",
+   "start": 7.94,
+   "end": 8.22,
+   "clip": "abertura"
+  },
+  {
+   "word": "escuro.",
+   "start": 8.22,
+   "end": 8.84,
+   "clip": "abertura"
+  },
+  {
+   "word": "Vamos",
+   "start": 9.46,
+   "end": 9.58,
+   "clip": "abertura"
+  },
+  {
+   "word": "seguir",
+   "start": 9.58,
+   "end": 9.9,
+   "clip": "abertura"
+  },
+  {
+   "word": "uma",
+   "start": 9.9,
+   "end": 10.12,
+   "clip": "abertura"
+  },
+  {
+   "word": "ordem",
+   "start": 10.12,
+   "end": 10.42,
+   "clip": "abertura"
+  },
+  {
+   "word": "lógica:",
+   "start": 10.42,
+   "end": 10.98,
+   "clip": "abertura"
+  },
+  {
+   "word": "primeiro,",
+   "start": 11.28,
+   "end": 11.58,
+   "clip": "abertura"
+  },
+  {
+   "word": "um",
+   "start": 11.58,
+   "end": 11.94,
+   "clip": "abertura"
+  },
+  {
+   "word": "teste",
+   "start": 11.94,
+   "end": 12.24,
+   "clip": "abertura"
+  },
+  {
+   "word": "que",
+   "start": 12.24,
+   "end": 12.48,
+   "clip": "abertura"
+  },
+  {
+   "word": "mostra",
+   "start": 12.48,
+   "end": 12.82,
+   "clip": "abertura"
+  },
+  {
+   "word": "onde",
+   "start": 12.82,
+   "end": 13.04,
+   "clip": "abertura"
+  },
+  {
+   "word": "está",
+   "start": 13.04,
+   "end": 13.22,
+   "clip": "abertura"
+  },
+  {
+   "word": "o",
+   "start": 13.22,
+   "end": 13.42,
+   "clip": "abertura"
+  },
+  {
+   "word": "problema.",
+   "start": 13.42,
+   "end": 13.86,
+   "clip": "abertura"
+  },
+  {
+   "word": "Depois,",
+   "start": 14.3,
+   "end": 14.64,
+   "clip": "abertura"
+  },
+  {
+   "word": "a",
+   "start": 14.64,
+   "end": 14.78,
+   "clip": "abertura"
+  },
+  {
+   "word": "parte",
+   "start": 14.78,
+   "end": 15.06,
+   "clip": "abertura"
+  },
+  {
+   "word": "física,",
+   "start": 15.06,
+   "end": 15.54,
+   "clip": "abertura"
+  },
+  {
+   "word": "a",
+   "start": 15.78,
+   "end": 15.88,
+   "clip": "abertura"
+  },
+  {
+   "word": "energia",
+   "start": 15.88,
+   "end": 16.18,
+   "clip": "abertura"
+  },
+  {
+   "word": "do",
+   "start": 16.18,
+   "end": 16.42,
+   "clip": "abertura"
+  },
+  {
+   "word": "USB,",
+   "start": 16.42,
+   "end": 16.98,
+   "clip": "abertura"
+  },
+  {
+   "word": "o",
+   "start": 17.34,
+   "end": 17.46,
+   "clip": "abertura"
+  },
+  {
+   "word": "driver,",
+   "start": 17.46,
+   "end": 17.78,
+   "clip": "abertura"
+  },
+  {
+   "word": "a",
+   "start": 18.06,
+   "end": 18.14,
+   "clip": "abertura"
+  },
+  {
+   "word": "porta",
+   "start": 18.14,
+   "end": 18.32,
+   "clip": "abertura"
+  },
+  {
+   "word": "da",
+   "start": 18.32,
+   "end": 18.5,
+   "clip": "abertura"
+  },
+  {
+   "word": "impressora",
+   "start": 18.5,
+   "end": 18.92,
+   "clip": "abertura"
+  },
+  {
+   "word": "e",
+   "start": 18.92,
+   "end": 19.06,
+   "clip": "abertura"
+  },
+  {
+   "word": "o",
+   "start": 19.06,
+   "end": 19.16,
+   "clip": "abertura"
+  },
+  {
+   "word": "spooler.",
+   "start": 19.16,
+   "end": 19.96,
+   "clip": "abertura"
+  },
+  {
+   "word": "No",
+   "start": 20.28,
+   "end": 20.42,
+   "clip": "abertura"
+  },
+  {
+   "word": "final,",
+   "start": 20.42,
+   "end": 20.62,
+   "clip": "abertura"
+  },
+  {
+   "word": "tem",
+   "start": 20.62,
+   "end": 20.82,
+   "clip": "abertura"
+  },
+  {
+   "word": "dicas",
+   "start": 20.82,
+   "end": 21.1,
+   "clip": "abertura"
+  },
+  {
+   "word": "para",
+   "start": 21.1,
+   "end": 21.32,
+   "clip": "abertura"
+  },
+  {
+   "word": "as",
+   "start": 21.32,
+   "end": 21.46,
+   "clip": "abertura"
+  },
+  {
+   "word": "impressoras",
+   "start": 21.46,
+   "end": 21.86,
+   "clip": "abertura"
+  },
+  {
+   "word": "térmicas",
+   "start": 21.86,
+   "end": 22.36,
+   "clip": "abertura"
+  },
+  {
+   "word": "de",
+   "start": 22.36,
+   "end": 22.62,
+   "clip": "abertura"
+  },
+  {
+   "word": "PDV.",
+   "start": 22.62,
+   "end": 23.2,
+   "clip": "abertura"
+  },
+  {
+   "word": "Comece",
+   "start": 23.805,
+   "end": 24.565,
+   "clip": "teste"
+  },
+  {
+   "word": "pelo",
+   "start": 24.565,
+   "end": 24.845,
+   "clip": "teste"
+  },
+  {
+   "word": "teste",
+   "start": 24.845,
+   "end": 25.365,
+   "clip": "teste"
+  },
+  {
+   "word": "decisivo.",
+   "start": 25.365,
+   "end": 26.365,
+   "clip": "teste"
+  },
+  {
+   "word": "Clique",
+   "start": 26.685,
+   "end": 26.925,
+   "clip": "teste"
+  },
+  {
+   "word": "com",
+   "start": 26.925,
+   "end": 27.125,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 27.125,
+   "end": 27.205,
+   "clip": "teste"
+  },
+  {
+   "word": "botão",
+   "start": 27.125,
+   "end": 27.485,
+   "clip": "teste"
+  },
+  {
+   "word": "direito",
+   "start": 27.485,
+   "end": 27.805,
+   "clip": "teste"
+  },
+  {
+   "word": "no",
+   "start": 27.805,
+   "end": 27.945,
+   "clip": "teste"
+  },
+  {
+   "word": "menu",
+   "start": 27.945,
+   "end": 28.205,
+   "clip": "teste"
+  },
+  {
+   "word": "Iniciar",
+   "start": 28.205,
+   "end": 28.785,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 28.785,
+   "end": 29.005,
+   "clip": "teste"
+  },
+  {
+   "word": "abra",
+   "start": 29.005,
+   "end": 29.205,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 29.205,
+   "end": 29.385,
+   "clip": "teste"
+  },
+  {
+   "word": "Gerenciador",
+   "start": 29.385,
+   "end": 29.965,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 29.965,
+   "end": 30.265,
+   "clip": "teste"
+  },
+  {
+   "word": "Dispositivos.",
+   "start": 30.265,
+   "end": 31.685,
+   "clip": "teste"
+  },
+  {
+   "word": "Deixe",
+   "start": 31.905,
+   "end": 32.105,
+   "clip": "teste"
+  },
+  {
+   "word": "a",
+   "start": 32.105,
+   "end": 32.245,
+   "clip": "teste"
+  },
+  {
+   "word": "janela",
+   "start": 32.245,
+   "end": 32.585,
+   "clip": "teste"
+  },
+  {
+   "word": "aberta,",
+   "start": 32.585,
+   "end": 33.085,
+   "clip": "teste"
+  },
+  {
+   "word": "desconecte",
+   "start": 33.345,
+   "end": 33.725,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 33.725,
+   "end": 33.905,
+   "clip": "teste"
+  },
+  {
+   "word": "cabo",
+   "start": 33.905,
+   "end": 34.105,
+   "clip": "teste"
+  },
+  {
+   "word": "USB",
+   "start": 34.105,
+   "end": 34.805,
+   "clip": "teste"
+  },
+  {
+   "word": "da",
+   "start": 34.805,
+   "end": 35.085,
+   "clip": "teste"
+  },
+  {
+   "word": "impressora,",
+   "start": 35.085,
+   "end": 35.645,
+   "clip": "teste"
+  },
+  {
+   "word": "espere",
+   "start": 36.205,
+   "end": 36.405,
+   "clip": "teste"
+  },
+  {
+   "word": "uns",
+   "start": 36.405,
+   "end": 36.625,
+   "clip": "teste"
+  },
+  {
+   "word": "cinco",
+   "start": 36.625,
+   "end": 36.865,
+   "clip": "teste"
+  },
+  {
+   "word": "segundos",
+   "start": 36.865,
+   "end": 37.305,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 37.305,
+   "end": 37.565,
+   "clip": "teste"
+  },
+  {
+   "word": "conecte",
+   "start": 37.565,
+   "end": 37.985,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 37.985,
+   "end": 38.185,
+   "clip": "teste"
+  },
+  {
+   "word": "novo.",
+   "start": 38.185,
+   "end": 38.725,
+   "clip": "teste"
+  },
+  {
+   "word": "Observe",
+   "start": 39.105,
+   "end": 39.485,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 39.485,
+   "end": 39.585,
+   "clip": "teste"
+  },
+  {
+   "word": "que",
+   "start": 39.585,
+   "end": 39.805,
+   "clip": "teste"
+  },
+  {
+   "word": "muda",
+   "start": 39.805,
+   "end": 40.025,
+   "clip": "teste"
+  },
+  {
+   "word": "na",
+   "start": 40.025,
+   "end": 40.205,
+   "clip": "teste"
+  },
+  {
+   "word": "lista.",
+   "start": 40.205,
+   "end": 40.585,
+   "clip": "teste"
+  },
+  {
+   "word": "Se",
+   "start": 41.205,
+   "end": 41.385,
+   "clip": "teste"
+  },
+  {
+   "word": "nada",
+   "start": 41.385,
+   "end": 41.625,
+   "clip": "teste"
+  },
+  {
+   "word": "muda,",
+   "start": 41.625,
+   "end": 42.025,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 42.165,
+   "end": 42.305,
+   "clip": "teste"
+  },
+  {
+   "word": "Windows",
+   "start": 42.305,
+   "end": 42.585,
+   "clip": "teste"
+  },
+  {
+   "word": "nem",
+   "start": 42.585,
+   "end": 43.025,
+   "clip": "teste"
+  },
+  {
+   "word": "percebeu",
+   "start": 43.025,
+   "end": 43.505,
+   "clip": "teste"
+  },
+  {
+   "word": "a",
+   "start": 43.505,
+   "end": 43.665,
+   "clip": "teste"
+  },
+  {
+   "word": "impressora,",
+   "start": 43.665,
+   "end": 44.185,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 44.545,
+   "end": 44.645,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 44.645,
+   "end": 44.825,
+   "clip": "teste"
+  },
+  {
+   "word": "problema",
+   "start": 44.825,
+   "end": 45.085,
+   "clip": "teste"
+  },
+  {
+   "word": "é",
+   "start": 45.085,
+   "end": 45.345,
+   "clip": "teste"
+  },
+  {
+   "word": "físico.",
+   "start": 45.345,
+   "end": 45.825,
+   "clip": "teste"
+  },
+  {
+   "word": "Se",
+   "start": 46.265,
+   "end": 46.485,
+   "clip": "teste"
+  },
+  {
+   "word": "aparece",
+   "start": 46.485,
+   "end": 46.905,
+   "clip": "teste"
+  },
+  {
+   "word": "Dispositivo",
+   "start": 46.905,
+   "end": 47.725,
+   "clip": "teste"
+  },
+  {
+   "word": "USB",
+   "start": 47.725,
+   "end": 48.385,
+   "clip": "teste"
+  },
+  {
+   "word": "desconhecido,",
+   "start": 48.385,
+   "end": 49.205,
+   "clip": "teste"
+  },
+  {
+   "word": "ele",
+   "start": 49.465,
+   "end": 49.745,
+   "clip": "teste"
+  },
+  {
+   "word": "percebeu,",
+   "start": 49.938,
+   "end": 50.132,
+   "clip": "teste"
+  },
+  {
+   "word": "mas",
+   "start": 50.132,
+   "end": 50.325,
+   "clip": "teste"
+  },
+  {
+   "word": "não",
+   "start": 50.325,
+   "end": 50.805,
+   "clip": "teste"
+  },
+  {
+   "word": "consegue",
+   "start": 50.805,
+   "end": 51.145,
+   "clip": "teste"
+  },
+  {
+   "word": "conversar",
+   "start": 51.145,
+   "end": 52.005,
+   "clip": "teste"
+  },
+  {
+   "word": "com",
+   "start": 52.005,
+   "end": 52.245,
+   "clip": "teste"
+  },
+  {
+   "word": "ela.",
+   "start": 52.245,
+   "end": 52.645,
+   "clip": "teste"
+  },
+  {
+   "word": "E",
+   "start": 53.285,
+   "end": 53.385,
+   "clip": "teste"
+  },
+  {
+   "word": "se",
+   "start": 53.385,
+   "end": 53.525,
+   "clip": "teste"
+  },
+  {
+   "word": "a",
+   "start": 53.525,
+   "end": 53.685,
+   "clip": "teste"
+  },
+  {
+   "word": "impressora",
+   "start": 53.685,
+   "end": 53.985,
+   "clip": "teste"
+  },
+  {
+   "word": "aparece",
+   "start": 53.985,
+   "end": 54.365,
+   "clip": "teste"
+  },
+  {
+   "word": "em",
+   "start": 54.365,
+   "end": 54.585,
+   "clip": "teste"
+  },
+  {
+   "word": "Filas",
+   "start": 54.585,
+   "end": 54.885,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 54.885,
+   "end": 55.085,
+   "clip": "teste"
+  },
+  {
+   "word": "impressão",
+   "start": 55.085,
+   "end": 55.545,
+   "clip": "teste"
+  },
+  {
+   "word": "ou",
+   "start": 55.545,
+   "end": 55.765,
+   "clip": "teste"
+  },
+  {
+   "word": "em",
+   "start": 55.765,
+   "end": 55.925,
+   "clip": "teste"
+  },
+  {
+   "word": "Portas",
+   "start": 55.925,
+   "end": 56.305,
+   "clip": "teste"
+  },
+  {
+   "word": "COM",
+   "start": 56.305,
+   "end": 56.565,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 56.565,
+   "end": 57.625,
+   "clip": "teste"
+  },
+  {
+   "word": "LPT,",
+   "start": 56.565,
+   "end": 57.625,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 57.825,
+   "end": 58.025,
+   "clip": "teste"
+  },
+  {
+   "word": "USB",
+   "start": 58.025,
+   "end": 58.465,
+   "clip": "teste"
+  },
+  {
+   "word": "está",
+   "start": 58.465,
+   "end": 58.645,
+   "clip": "teste"
+  },
+  {
+   "word": "funcionando,",
+   "start": 58.645,
+   "end": 59.345,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 59.345,
+   "end": 59.565,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 59.565,
+   "end": 59.745,
+   "clip": "teste"
+  },
+  {
+   "word": "problema",
+   "start": 59.745,
+   "end": 59.985,
+   "clip": "teste"
+  },
+  {
+   "word": "é",
+   "start": 59.985,
+   "end": 60.065,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 60.045,
+   "end": 60.225,
+   "clip": "teste"
+  },
+  {
+   "word": "driver,",
+   "start": 60.225,
+   "end": 60.685,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 61.045,
+   "end": 61.165,
+   "clip": "teste"
+  },
+  {
+   "word": "porta",
+   "start": 61.165,
+   "end": 61.385,
+   "clip": "teste"
+  },
+  {
+   "word": "ou",
+   "start": 61.385,
+   "end": 61.665,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 61.665,
+   "end": 61.925,
+   "clip": "teste"
+  },
+  {
+   "word": "fila.",
+   "start": 61.925,
+   "end": 62.045,
+   "clip": "teste"
+  },
+  {
+   "word": "Se",
+   "start": 62.581,
+   "end": 63.281,
+   "clip": "fisico"
+  },
+  {
+   "word": "nada",
+   "start": 63.281,
+   "end": 63.561,
+   "clip": "fisico"
+  },
+  {
+   "word": "muda,",
+   "start": 63.561,
+   "end": 64.041,
+   "clip": "fisico"
+  },
+  {
+   "word": "comece",
+   "start": 64.161,
+   "end": 64.421,
+   "clip": "fisico"
+  },
+  {
+   "word": "pelo",
+   "start": 64.421,
+   "end": 64.661,
+   "clip": "fisico"
+  },
+  {
+   "word": "físico.",
+   "start": 64.661,
+   "end": 65.761,
+   "clip": "fisico"
+  },
+  {
+   "word": "Primeiro,",
+   "start": 66.181,
+   "end": 66.501,
+   "clip": "fisico"
+  },
+  {
+   "word": "confira",
+   "start": 66.681,
+   "end": 66.861,
+   "clip": "fisico"
+  },
+  {
+   "word": "se",
+   "start": 66.861,
+   "end": 66.981,
+   "clip": "fisico"
+  },
+  {
+   "word": "a",
+   "start": 66.981,
+   "end": 67.141,
+   "clip": "fisico"
+  },
+  {
+   "word": "impressora",
+   "start": 67.141,
+   "end": 67.501,
+   "clip": "fisico"
+  },
+  {
+   "word": "está",
+   "start": 67.501,
+   "end": 67.781,
+   "clip": "fisico"
+  },
+  {
+   "word": "ligada",
+   "start": 67.781,
+   "end": 68.161,
+   "clip": "fisico"
+  },
+  {
+   "word": "na",
+   "start": 68.161,
+   "end": 68.361,
+   "clip": "fisico"
+  },
+  {
+   "word": "tomada",
+   "start": 68.361,
+   "end": 68.661,
+   "clip": "fisico"
+  },
+  {
+   "word": "pela",
+   "start": 68.661,
+   "end": 68.941,
+   "clip": "fisico"
+  },
+  {
+   "word": "fonte",
+   "start": 68.941,
+   "end": 69.321,
+   "clip": "fisico"
+  },
+  {
+   "word": "dela:",
+   "start": 69.321,
+   "end": 69.741,
+   "clip": "fisico"
+  },
+  {
+   "word": "a",
+   "start": 70.261,
+   "end": 70.341,
+   "clip": "fisico"
+  },
+  {
+   "word": "maioria",
+   "start": 70.301,
+   "end": 70.601,
+   "clip": "fisico"
+  },
+  {
+   "word": "das",
+   "start": 70.601,
+   "end": 70.981,
+   "clip": "fisico"
+  },
+  {
+   "word": "térmicas",
+   "start": 70.981,
+   "end": 71.421,
+   "clip": "fisico"
+  },
+  {
+   "word": "de",
+   "start": 71.421,
+   "end": 71.681,
+   "clip": "fisico"
+  },
+  {
+   "word": "PDV",
+   "start": 71.681,
+   "end": 72.361,
+   "clip": "fisico"
+  },
+  {
+   "word": "não",
+   "start": 72.361,
+   "end": 72.601,
+   "clip": "fisico"
+  },
+  {
+   "word": "liga",
+   "start": 72.601,
+   "end": 72.841,
+   "clip": "fisico"
+  },
+  {
+   "word": "só",
+   "start": 72.841,
+   "end": 73.101,
+   "clip": "fisico"
+  },
+  {
+   "word": "pelo",
+   "start": 73.101,
+   "end": 73.361,
+   "clip": "fisico"
+  },
+  {
+   "word": "cabo",
+   "start": 73.361,
+   "end": 73.681,
+   "clip": "fisico"
+  },
+  {
+   "word": "USB.",
+   "start": 73.681,
+   "end": 74.481,
+   "clip": "fisico"
+  },
+  {
+   "word": "Depois,",
+   "start": 74.901,
+   "end": 75.301,
+   "clip": "fisico"
+  },
+  {
+   "word": "troque",
+   "start": 75.481,
+   "end": 75.681,
+   "clip": "fisico"
+  },
+  {
+   "word": "o",
+   "start": 75.681,
+   "end": 75.901,
+   "clip": "fisico"
+  },
+  {
+   "word": "cabo",
+   "start": 75.901,
+   "end": 76.061,
+   "clip": "fisico"
+  },
+  {
+   "word": "por",
+   "start": 76.061,
+   "end": 76.321,
+   "clip": "fisico"
+  },
+  {
+   "word": "outro",
+   "start": 76.321,
+   "end": 76.521,
+   "clip": "fisico"
+  },
+  {
+   "word": "curto",
+   "start": 76.521,
+   "end": 77.061,
+   "clip": "fisico"
+  },
+  {
+   "word": "e",
+   "start": 77.061,
+   "end": 77.301,
+   "clip": "fisico"
+  },
+  {
+   "word": "bom,",
+   "start": 77.301,
+   "end": 77.461,
+   "clip": "fisico"
+  },
+  {
+   "word": "do",
+   "start": 77.461,
+   "end": 77.801,
+   "clip": "fisico"
+  },
+  {
+   "word": "tipo",
+   "start": 77.801,
+   "end": 78.041,
+   "clip": "fisico"
+  },
+  {
+   "word": "A",
+   "start": 78.041,
+   "end": 78.221,
+   "clip": "fisico"
+  },
+  {
+   "word": "para",
+   "start": 78.221,
+   "end": 78.301,
+   "clip": "fisico"
+  },
+  {
+   "word": "B,",
+   "start": 78.281,
+   "end": 78.921,
+   "clip": "fisico"
+  },
+  {
+   "word": "aquele",
+   "start": 79.181,
+   "end": 79.361,
+   "clip": "fisico"
+  },
+  {
+   "word": "de",
+   "start": 79.361,
+   "end": 79.681,
+   "clip": "fisico"
+  },
+  {
+   "word": "ponta",
+   "start": 79.681,
+   "end": 79.961,
+   "clip": "fisico"
+  },
+  {
+   "word": "quadrada.",
+   "start": 79.961,
+   "end": 80.561,
+   "clip": "fisico"
+  },
+  {
+   "word": "Ligue",
+   "start": 81.381,
+   "end": 81.481,
+   "clip": "fisico"
+  },
+  {
+   "word": "direto",
+   "start": 81.481,
+   "end": 81.821,
+   "clip": "fisico"
+  },
+  {
+   "word": "numa",
+   "start": 81.821,
+   "end": 82.081,
+   "clip": "fisico"
+  },
+  {
+   "word": "porta",
+   "start": 82.081,
+   "end": 82.541,
+   "clip": "fisico"
+  },
+  {
+   "word": "de",
+   "start": 82.541,
+   "end": 82.761,
+   "clip": "fisico"
+  },
+  {
+   "word": "trás",
+   "start": 82.761,
+   "end": 82.961,
+   "clip": "fisico"
+  },
+  {
+   "word": "do",
+   "start": 82.961,
+   "end": 83.181,
+   "clip": "fisico"
+  },
+  {
+   "word": "computador,",
+   "start": 83.181,
+   "end": 83.741,
+   "clip": "fisico"
+  },
+  {
+   "word": "ou",
+   "start": 83.741,
+   "end": 84.021,
+   "clip": "fisico"
+  },
+  {
+   "word": "direto",
+   "start": 84.021,
+   "end": 84.301,
+   "clip": "fisico"
+  },
+  {
+   "word": "no",
+   "start": 84.301,
+   "end": 84.461,
+   "clip": "fisico"
+  },
+  {
+   "word": "notebook,",
+   "start": 84.461,
+   "end": 85.061,
+   "clip": "fisico"
+  },
+  {
+   "word": "sem",
+   "start": 85.541,
+   "end": 85.641,
+   "clip": "fisico"
+  },
+  {
+   "word": "hub",
+   "start": 85.641,
+   "end": 86.201,
+   "clip": "fisico"
+  },
+  {
+   "word": "e",
+   "start": 86.881,
+   "end": 87.101,
+   "clip": "fisico"
+  },
+  {
+   "word": "sem",
+   "start": 87.101,
+   "end": 87.261,
+   "clip": "fisico"
+  },
+  {
+   "word": "extensão.",
+   "start": 87.261,
+   "end": 87.821,
+   "clip": "fisico"
+  },
+  {
+   "word": "E,",
+   "start": 88.461,
+   "end": 88.621,
+   "clip": "fisico"
+  },
+  {
+   "word": "se",
+   "start": 88.621,
+   "end": 88.741,
+   "clip": "fisico"
+  },
+  {
+   "word": "a",
+   "start": 88.741,
+   "end": 88.841,
+   "clip": "fisico"
+  },
+  {
+   "word": "impressora",
+   "start": 88.841,
+   "end": 89.221,
+   "clip": "fisico"
+  },
+  {
+   "word": "tiver",
+   "start": 89.221,
+   "end": 89.561,
+   "clip": "fisico"
+  },
+  {
+   "word": "seletor",
+   "start": 89.561,
+   "end": 90.001,
+   "clip": "fisico"
+  },
+  {
+   "word": "de",
+   "start": 90.001,
+   "end": 90.241,
+   "clip": "fisico"
+  },
+  {
+   "word": "interface,",
+   "start": 90.241,
+   "end": 90.761,
+   "clip": "fisico"
+  },
+  {
+   "word": "confirme",
+   "start": 90.761,
+   "end": 91.601,
+   "clip": "fisico"
+  },
+  {
+   "word": "que",
+   "start": 91.601,
+   "end": 91.781,
+   "clip": "fisico"
+  },
+  {
+   "word": "ele",
+   "start": 91.781,
+   "end": 92.001,
+   "clip": "fisico"
+  },
+  {
+   "word": "está",
+   "start": 92.001,
+   "end": 92.161,
+   "clip": "fisico"
+  },
+  {
+   "word": "em",
+   "start": 92.161,
+   "end": 92.421,
+   "clip": "fisico"
+  },
+  {
+   "word": "USB,",
+   "start": 92.421,
+   "end": 93.081,
+   "clip": "fisico"
+  },
+  {
+   "word": "e",
+   "start": 93.081,
+   "end": 93.701,
+   "clip": "fisico"
+  },
+  {
+   "word": "não",
+   "start": 93.701,
+   "end": 93.901,
+   "clip": "fisico"
+  },
+  {
+   "word": "em",
+   "start": 93.901,
+   "end": 94.201,
+   "clip": "fisico"
+  },
+  {
+   "word": "serial",
+   "start": 94.201,
+   "end": 94.381,
+   "clip": "fisico"
+  },
+  {
+   "word": "ou",
+   "start": 94.381,
+   "end": 94.621,
+   "clip": "fisico"
+  },
+  {
+   "word": "rede.",
+   "start": 94.621,
+   "end": 94.841,
+   "clip": "fisico"
+  },
+  {
+   "word": "Agora,",
+   "start": 95.511,
+   "end": 96.051,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "se",
+   "start": 96.531,
+   "end": 96.711,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "aparece",
+   "start": 96.711,
+   "end": 97.091,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "Dispositivo",
+   "start": 97.091,
+   "end": 97.951,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "USB",
+   "start": 97.951,
+   "end": 98.531,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "desconhecido,",
+   "start": 98.531,
+   "end": 99.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "às",
+   "start": 99.631,
+   "end": 99.751,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "vezes",
+   "start": 99.751,
+   "end": 99.971,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "com",
+   "start": 99.971,
+   "end": 100.131,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 100.131,
+   "end": 100.271,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "mensagem",
+   "start": 100.271,
+   "end": 100.631,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "falha",
+   "start": 100.631,
+   "end": 100.971,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "na",
+   "start": 100.971,
+   "end": 101.151,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "solicitação",
+   "start": 101.151,
+   "end": 101.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "de",
+   "start": 101.811,
+   "end": 102.071,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "descritor,",
+   "start": 102.071,
+   "end": 102.551,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 103.151,
+   "end": 103.291,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "driver",
+   "start": 103.291,
+   "end": 103.571,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "da",
+   "start": 103.571,
+   "end": 103.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "impressora",
+   "start": 103.811,
+   "end": 104.311,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "ainda",
+   "start": 104.311,
+   "end": 104.651,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "nem",
+   "start": 104.651,
+   "end": 104.931,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "entrou",
+   "start": 104.931,
+   "end": 105.131,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "em",
+   "start": 105.131,
+   "end": 105.331,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "jogo.",
+   "start": 105.331,
+   "end": 105.751,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "Por",
+   "start": 106.571,
+   "end": 106.691,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "isso,",
+   "start": 106.691,
+   "end": 107.071,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "reinstalar",
+   "start": 107.371,
+   "end": 107.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 107.811,
+   "end": 107.931,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "driver",
+   "start": 107.931,
+   "end": 108.291,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "não",
+   "start": 108.291,
+   "end": 108.591,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "resolve.",
+   "start": 108.591,
+   "end": 109.111,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "Faça",
+   "start": 109.831,
+   "end": 110.031,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "assim:",
+   "start": 110.031,
+   "end": 110.591,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "desligue",
+   "start": 111.231,
+   "end": 111.651,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 111.651,
+   "end": 111.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "impressora,",
+   "start": 111.811,
+   "end": 112.511,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "tire",
+   "start": 112.831,
+   "end": 112.951,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 112.951,
+   "end": 113.211,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "cabo,",
+   "start": 113.211,
+   "end": 113.411,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "espere",
+   "start": 113.711,
+   "end": 113.971,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "dez",
+   "start": 113.971,
+   "end": 114.271,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "segundos,",
+   "start": 114.271,
+   "end": 114.831,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "ligue",
+   "start": 115.051,
+   "end": 115.231,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 115.231,
+   "end": 115.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "impressora",
+   "start": 115.371,
+   "end": 115.831,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "e",
+   "start": 115.831,
+   "end": 115.971,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "só",
+   "start": 115.971,
+   "end": 116.191,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "então",
+   "start": 116.191,
+   "end": 116.451,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "reconecte",
+   "start": 116.451,
+   "end": 116.931,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 116.931,
+   "end": 117.131,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "cabo.",
+   "start": 117.131,
+   "end": 117.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "Se",
+   "start": 118.111,
+   "end": 118.311,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "continuar,",
+   "start": 118.311,
+   "end": 118.831,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "troque",
+   "start": 119.371,
+   "end": 119.551,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 119.551,
+   "end": 119.791,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "cabo",
+   "start": 119.791,
+   "end": 120.011,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "e",
+   "start": 120.011,
+   "end": 120.271,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 120.271,
+   "end": 120.431,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "porta",
+   "start": 120.431,
+   "end": 120.631,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "ao",
+   "start": 120.631,
+   "end": 120.851,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "mesmo",
+   "start": 120.851,
+   "end": 121.171,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "tempo.",
+   "start": 121.171,
+   "end": 121.651,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "E",
+   "start": 121.651,
+   "end": 122.051,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "se",
+   "start": 122.051,
+   "end": 122.251,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 122.251,
+   "end": 122.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "mesmo",
+   "start": 122.371,
+   "end": 122.671,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "erro",
+   "start": 122.671,
+   "end": 122.931,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "aparece",
+   "start": 122.931,
+   "end": 123.451,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "em",
+   "start": 123.451,
+   "end": 123.651,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "outro",
+   "start": 123.651,
+   "end": 123.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "computador,",
+   "start": 123.811,
+   "end": 124.511,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "com",
+   "start": 124.671,
+   "end": 124.811,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "outro",
+   "start": 124.811,
+   "end": 125.091,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "cabo,",
+   "start": 125.091,
+   "end": 125.411,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 125.691,
+   "end": 125.831,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "falha",
+   "start": 125.831,
+   "end": 126.051,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "provavelmente",
+   "start": 126.051,
+   "end": 126.751,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "está",
+   "start": 126.751,
+   "end": 126.931,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "na",
+   "start": 126.931,
+   "end": 127.131,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "placa",
+   "start": 127.131,
+   "end": 127.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "da",
+   "start": 127.371,
+   "end": 127.531,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "impressora,",
+   "start": 127.531,
+   "end": 128.071,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "e",
+   "start": 128.071,
+   "end": 128.371,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "o",
+   "start": 128.371,
+   "end": 128.511,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "caminho",
+   "start": 128.511,
+   "end": 128.791,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "é",
+   "start": 128.791,
+   "end": 129.131,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "a",
+   "start": 129.131,
+   "end": 129.351,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "assistência",
+   "start": 129.351,
+   "end": 129.791,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "técnica.",
+   "start": 129.791,
+   "end": 130.251,
+   "clip": "desconhecido"
+  },
+  {
+   "word": "Tem",
+   "start": 130.858,
+   "end": 131.058,
+   "clip": "energia"
+  },
+  {
+   "word": "um",
+   "start": 131.058,
+   "end": 131.198,
+   "clip": "energia"
+  },
+  {
+   "word": "caso",
+   "start": 131.198,
+   "end": 131.438,
+   "clip": "energia"
+  },
+  {
+   "word": "que",
+   "start": 131.438,
+   "end": 131.598,
+   "clip": "energia"
+  },
+  {
+   "word": "engana",
+   "start": 131.598,
+   "end": 131.898,
+   "clip": "energia"
+  },
+  {
+   "word": "muita",
+   "start": 131.898,
+   "end": 132.118,
+   "clip": "energia"
+  },
+  {
+   "word": "gente:",
+   "start": 132.118,
+   "end": 132.518,
+   "clip": "energia"
+  },
+  {
+   "word": "a",
+   "start": 132.658,
+   "end": 132.858,
+   "clip": "energia"
+  },
+  {
+   "word": "impressora",
+   "start": 132.858,
+   "end": 133.238,
+   "clip": "energia"
+  },
+  {
+   "word": "funciona,",
+   "start": 133.238,
+   "end": 133.798,
+   "clip": "energia"
+  },
+  {
+   "word": "mas",
+   "start": 134.038,
+   "end": 134.298,
+   "clip": "energia"
+  },
+  {
+   "word": "some",
+   "start": 134.298,
+   "end": 134.438,
+   "clip": "energia"
+  },
+  {
+   "word": "depois",
+   "start": 134.438,
+   "end": 134.838,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 134.838,
+   "end": 134.998,
+   "clip": "energia"
+  },
+  {
+   "word": "um",
+   "start": 134.998,
+   "end": 135.138,
+   "clip": "energia"
+  },
+  {
+   "word": "tempo",
+   "start": 135.138,
+   "end": 135.378,
+   "clip": "energia"
+  },
+  {
+   "word": "parada.",
+   "start": 135.378,
+   "end": 135.978,
+   "clip": "energia"
+  },
+  {
+   "word": "Isso",
+   "start": 136.138,
+   "end": 136.318,
+   "clip": "energia"
+  },
+  {
+   "word": "costuma",
+   "start": 136.318,
+   "end": 136.698,
+   "clip": "energia"
+  },
+  {
+   "word": "ser",
+   "start": 136.698,
+   "end": 136.898,
+   "clip": "energia"
+  },
+  {
+   "word": "a",
+   "start": 136.898,
+   "end": 137.038,
+   "clip": "energia"
+  },
+  {
+   "word": "economia",
+   "start": 137.038,
+   "end": 137.418,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 137.418,
+   "end": 137.598,
+   "clip": "energia"
+  },
+  {
+   "word": "energia",
+   "start": 137.598,
+   "end": 137.878,
+   "clip": "energia"
+  },
+  {
+   "word": "do",
+   "start": 137.878,
+   "end": 138.158,
+   "clip": "energia"
+  },
+  {
+   "word": "USB.",
+   "start": 138.158,
+   "end": 138.598,
+   "clip": "energia"
+  },
+  {
+   "word": "No",
+   "start": 138.978,
+   "end": 139.078,
+   "clip": "energia"
+  },
+  {
+   "word": "Gerenciador",
+   "start": 139.078,
+   "end": 139.658,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 139.658,
+   "end": 139.938,
+   "clip": "energia"
+  },
+  {
+   "word": "Dispositivos,",
+   "start": 139.938,
+   "end": 140.658,
+   "clip": "energia"
+  },
+  {
+   "word": "abra",
+   "start": 140.838,
+   "end": 140.998,
+   "clip": "energia"
+  },
+  {
+   "word": "Controladores",
+   "start": 140.998,
+   "end": 141.658,
+   "clip": "energia"
+  },
+  {
+   "word": "USB,",
+   "start": 141.658,
+   "end": 142.258,
+   "clip": "energia"
+  },
+  {
+   "word": "dê",
+   "start": 142.718,
+   "end": 142.858,
+   "clip": "energia"
+  },
+  {
+   "word": "dois",
+   "start": 142.858,
+   "end": 143.198,
+   "clip": "energia"
+  },
+  {
+   "word": "cliques",
+   "start": 143.198,
+   "end": 143.478,
+   "clip": "energia"
+  },
+  {
+   "word": "em",
+   "start": 143.478,
+   "end": 143.718,
+   "clip": "energia"
+  },
+  {
+   "word": "cada",
+   "start": 143.718,
+   "end": 143.978,
+   "clip": "energia"
+  },
+  {
+   "word": "Hub",
+   "start": 143.978,
+   "end": 144.238,
+   "clip": "energia"
+  },
+  {
+   "word": "USB",
+   "start": 144.238,
+   "end": 144.778,
+   "clip": "energia"
+  },
+  {
+   "word": "raiz,",
+   "start": 144.778,
+   "end": 145.518,
+   "clip": "energia"
+  },
+  {
+   "word": "vá",
+   "start": 145.738,
+   "end": 145.818,
+   "clip": "energia"
+  },
+  {
+   "word": "na",
+   "start": 145.818,
+   "end": 145.918,
+   "clip": "energia"
+  },
+  {
+   "word": "aba",
+   "start": 145.918,
+   "end": 146.138,
+   "clip": "energia"
+  },
+  {
+   "word": "Gerenciamento",
+   "start": 146.138,
+   "end": 146.718,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 146.718,
+   "end": 146.918,
+   "clip": "energia"
+  },
+  {
+   "word": "energia",
+   "start": 146.918,
+   "end": 147.218,
+   "clip": "energia"
+  },
+  {
+   "word": "e",
+   "start": 147.218,
+   "end": 147.358,
+   "clip": "energia"
+  },
+  {
+   "word": "desmarque",
+   "start": 147.358,
+   "end": 147.878,
+   "clip": "energia"
+  },
+  {
+   "word": "a",
+   "start": 147.878,
+   "end": 147.998,
+   "clip": "energia"
+  },
+  {
+   "word": "opção",
+   "start": 147.998,
+   "end": 148.318,
+   "clip": "energia"
+  },
+  {
+   "word": "Permitir",
+   "start": 148.318,
+   "end": 148.698,
+   "clip": "energia"
+  },
+  {
+   "word": "que",
+   "start": 148.698,
+   "end": 148.938,
+   "clip": "energia"
+  },
+  {
+   "word": "o",
+   "start": 148.938,
+   "end": 149.158,
+   "clip": "energia"
+  },
+  {
+   "word": "computador",
+   "start": 149.158,
+   "end": 149.578,
+   "clip": "energia"
+  },
+  {
+   "word": "desligue",
+   "start": 149.578,
+   "end": 150.058,
+   "clip": "energia"
+  },
+  {
+   "word": "este",
+   "start": 150.058,
+   "end": 150.298,
+   "clip": "energia"
+  },
+  {
+   "word": "dispositivo",
+   "start": 150.298,
+   "end": 150.898,
+   "clip": "energia"
+  },
+  {
+   "word": "para",
+   "start": 150.898,
+   "end": 151.118,
+   "clip": "energia"
+  },
+  {
+   "word": "economizar",
+   "start": 151.118,
+   "end": 151.558,
+   "clip": "energia"
+  },
+  {
+   "word": "energia.",
+   "start": 151.558,
+   "end": 152.038,
+   "clip": "energia"
+  },
+  {
+   "word": "Depois,",
+   "start": 152.418,
+   "end": 152.878,
+   "clip": "energia"
+  },
+  {
+   "word": "no",
+   "start": 152.918,
+   "end": 153.058,
+   "clip": "energia"
+  },
+  {
+   "word": "Painel",
+   "start": 153.058,
+   "end": 153.358,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 153.358,
+   "end": 153.678,
+   "clip": "energia"
+  },
+  {
+   "word": "Controle,",
+   "start": 153.678,
+   "end": 153.998,
+   "clip": "energia"
+  },
+  {
+   "word": "abra",
+   "start": 154.538,
+   "end": 154.658,
+   "clip": "energia"
+  },
+  {
+   "word": "Opções",
+   "start": 154.658,
+   "end": 155.078,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 155.078,
+   "end": 155.258,
+   "clip": "energia"
+  },
+  {
+   "word": "energia,",
+   "start": 155.258,
+   "end": 155.658,
+   "clip": "energia"
+  },
+  {
+   "word": "Alterar",
+   "start": 155.898,
+   "end": 156.298,
+   "clip": "energia"
+  },
+  {
+   "word": "configurações",
+   "start": 156.298,
+   "end": 156.858,
+   "clip": "energia"
+  },
+  {
+   "word": "do",
+   "start": 156.858,
+   "end": 157.098,
+   "clip": "energia"
+  },
+  {
+   "word": "plano,",
+   "start": 157.098,
+   "end": 157.358,
+   "clip": "energia"
+  },
+  {
+   "word": "e",
+   "start": 157.358,
+   "end": 157.918,
+   "clip": "energia"
+  },
+  {
+   "word": "Alterar",
+   "start": 157.918,
+   "end": 158.418,
+   "clip": "energia"
+  },
+  {
+   "word": "configurações",
+   "start": 158.418,
+   "end": 159.038,
+   "clip": "energia"
+  },
+  {
+   "word": "de",
+   "start": 159.038,
+   "end": 159.158,
+   "clip": "energia"
+  },
+  {
+   "word": "energia",
+   "start": 159.158,
+   "end": 159.438,
+   "clip": "energia"
+  },
+  {
+   "word": "avançadas.",
+   "start": 159.438,
+   "end": 160.218,
+   "clip": "energia"
+  },
+  {
+   "word": "Em",
+   "start": 160.518,
+   "end": 160.658,
+   "clip": "energia"
+  },
+  {
+   "word": "Configurações",
+   "start": 160.658,
+   "end": 161.318,
+   "clip": "energia"
+  },
+  {
+   "word": "USB,",
+   "start": 161.318,
+   "end": 161.938,
+   "clip": "energia"
+  },
+  {
+   "word": "deixe",
+   "start": 162.378,
+   "end": 162.618,
+   "clip": "energia"
+  },
+  {
+   "word": "a",
+   "start": 162.618,
+   "end": 162.798,
+   "clip": "energia"
+  },
+  {
+   "word": "suspensão",
+   "start": 162.798,
+   "end": 163.278,
+   "clip": "energia"
+  },
+  {
+   "word": "seletiva",
+   "start": 163.278,
+   "end": 163.918,
+   "clip": "energia"
+  },
+  {
+   "word": "USB",
+   "start": 163.918,
+   "end": 164.598,
+   "clip": "energia"
+  },
+  {
+   "word": "como",
+   "start": 164.598,
+   "end": 164.958,
+   "clip": "energia"
+  },
+  {
+   "word": "Desabilitado.",
+   "start": 164.958,
+   "end": 165.358,
+   "clip": "energia"
+  },
+  {
+   "word": "Em",
+   "start": 166.638,
+   "end": 166.738,
+   "clip": "energia"
+  },
+  {
+   "word": "alguns",
+   "start": 166.738,
+   "end": 167.018,
+   "clip": "energia"
+  },
+  {
+   "word": "notebooks",
+   "start": 167.018,
+   "end": 167.598,
+   "clip": "energia"
+  },
+  {
+   "word": "essa",
+   "start": 167.998,
+   "end": 168.078,
+   "clip": "energia"
+  },
+  {
+   "word": "opção",
+   "start": 168.078,
+   "end": 168.458,
+   "clip": "energia"
+  },
+  {
+   "word": "não",
+   "start": 168.458,
+   "end": 168.738,
+   "clip": "energia"
+  },
+  {
+   "word": "aparece,",
+   "start": 168.738,
+   "end": 169.198,
+   "clip": "energia"
+  },
+  {
+   "word": "e",
+   "start": 169.198,
+   "end": 169.478,
+   "clip": "energia"
+  },
+  {
+   "word": "tudo",
+   "start": 169.478,
+   "end": 169.678,
+   "clip": "energia"
+  },
+  {
+   "word": "bem:",
+   "start": 169.678,
+   "end": 169.958,
+   "clip": "energia"
+  },
+  {
+   "word": "o",
+   "start": 170.378,
+   "end": 170.458,
+   "clip": "energia"
+  },
+  {
+   "word": "primeiro",
+   "start": 170.378,
+   "end": 170.578,
+   "clip": "energia"
+  },
+  {
+   "word": "ajuste",
+   "start": 170.578,
+   "end": 170.998,
+   "clip": "energia"
+  },
+  {
+   "word": "já",
+   "start": 170.998,
+   "end": 171.238,
+   "clip": "energia"
+  },
+  {
+   "word": "ajuda.",
+   "start": 171.238,
+   "end": 171.518,
+   "clip": "energia"
+  },
+  {
+   "word": "Se",
+   "start": 172.12,
+   "end": 172.34,
+   "clip": "driver"
+  },
+  {
+   "word": "a",
+   "start": 172.34,
+   "end": 172.54,
+   "clip": "driver"
+  },
+  {
+   "word": "impressora",
+   "start": 172.54,
+   "end": 172.88,
+   "clip": "driver"
+  },
+  {
+   "word": "aparece",
+   "start": 172.88,
+   "end": 173.32,
+   "clip": "driver"
+  },
+  {
+   "word": "em",
+   "start": 173.32,
+   "end": 173.52,
+   "clip": "driver"
+  },
+  {
+   "word": "Outros",
+   "start": 173.52,
+   "end": 173.82,
+   "clip": "driver"
+  },
+  {
+   "word": "dispositivos,",
+   "start": 173.82,
+   "end": 174.72,
+   "clip": "driver"
+  },
+  {
+   "word": "com",
+   "start": 175.06,
+   "end": 175.14,
+   "clip": "driver"
+  },
+  {
+   "word": "um",
+   "start": 175.08,
+   "end": 175.28,
+   "clip": "driver"
+  },
+  {
+   "word": "triângulo",
+   "start": 175.28,
+   "end": 175.56,
+   "clip": "driver"
+  },
+  {
+   "word": "amarelo,",
+   "start": 175.56,
+   "end": 176.36,
+   "clip": "driver"
+  },
+  {
+   "word": "o",
+   "start": 176.6,
+   "end": 176.7,
+   "clip": "driver"
+  },
+  {
+   "word": "Windows",
+   "start": 176.7,
+   "end": 176.92,
+   "clip": "driver"
+  },
+  {
+   "word": "enxerga",
+   "start": 176.92,
+   "end": 177.36,
+   "clip": "driver"
+  },
+  {
+   "word": "o",
+   "start": 177.36,
+   "end": 177.52,
+   "clip": "driver"
+  },
+  {
+   "word": "equipamento,",
+   "start": 177.52,
+   "end": 178.2,
+   "clip": "driver"
+  },
+  {
+   "word": "mas",
+   "start": 178.5,
+   "end": 178.72,
+   "clip": "driver"
+  },
+  {
+   "word": "não",
+   "start": 178.72,
+   "end": 178.96,
+   "clip": "driver"
+  },
+  {
+   "word": "tem",
+   "start": 178.96,
+   "end": 179.04,
+   "clip": "driver"
+  },
+  {
+   "word": "o",
+   "start": 179.04,
+   "end": 179.2,
+   "clip": "driver"
+  },
+  {
+   "word": "driver",
+   "start": 179.2,
+   "end": 179.52,
+   "clip": "driver"
+  },
+  {
+   "word": "certo.",
+   "start": 179.52,
+   "end": 180.12,
+   "clip": "driver"
+  },
+  {
+   "word": "Instale",
+   "start": 180.7,
+   "end": 180.8,
+   "clip": "driver"
+  },
+  {
+   "word": "o",
+   "start": 180.8,
+   "end": 181.02,
+   "clip": "driver"
+  },
+  {
+   "word": "pacote",
+   "start": 181.02,
+   "end": 181.32,
+   "clip": "driver"
+  },
+  {
+   "word": "oficial",
+   "start": 181.32,
+   "end": 181.78,
+   "clip": "driver"
+  },
+  {
+   "word": "do",
+   "start": 181.78,
+   "end": 181.96,
+   "clip": "driver"
+  },
+  {
+   "word": "modelo",
+   "start": 181.96,
+   "end": 182.26,
+   "clip": "driver"
+  },
+  {
+   "word": "exato,",
+   "start": 182.26,
+   "end": 182.96,
+   "clip": "driver"
+  },
+  {
+   "word": "que",
+   "start": 183.28,
+   "end": 183.36,
+   "clip": "driver"
+  },
+  {
+   "word": "está",
+   "start": 183.34,
+   "end": 183.5,
+   "clip": "driver"
+  },
+  {
+   "word": "na",
+   "start": 183.5,
+   "end": 183.62,
+   "clip": "driver"
+  },
+  {
+   "word": "etiqueta",
+   "start": 183.62,
+   "end": 183.94,
+   "clip": "driver"
+  },
+  {
+   "word": "embaixo",
+   "start": 183.94,
+   "end": 184.34,
+   "clip": "driver"
+  },
+  {
+   "word": "ou",
+   "start": 184.34,
+   "end": 184.6,
+   "clip": "driver"
+  },
+  {
+   "word": "atrás",
+   "start": 184.6,
+   "end": 184.76,
+   "clip": "driver"
+  },
+  {
+   "word": "da",
+   "start": 184.76,
+   "end": 184.96,
+   "clip": "driver"
+  },
+  {
+   "word": "impressora.",
+   "start": 184.96,
+   "end": 185.56,
+   "clip": "driver"
+  },
+  {
+   "word": "Cuidado",
+   "start": 185.78,
+   "end": 186.04,
+   "clip": "driver"
+  },
+  {
+   "word": "com",
+   "start": 186.04,
+   "end": 186.26,
+   "clip": "driver"
+  },
+  {
+   "word": "modelos",
+   "start": 186.26,
+   "end": 186.62,
+   "clip": "driver"
+  },
+  {
+   "word": "parecidos:",
+   "start": 186.62,
+   "end": 187.42,
+   "clip": "driver"
+  },
+  {
+   "word": "uma",
+   "start": 188.14,
+   "end": 188.28,
+   "clip": "driver"
+  },
+  {
+   "word": "TM-T20",
+   "start": 188.28,
+   "end": 189.52,
+   "clip": "driver"
+  },
+  {
+   "word": "e",
+   "start": 192.9,
+   "end": 193.48,
+   "clip": "driver"
+  },
+  {
+   "word": "uma",
+   "start": 193.48,
+   "end": 193.86,
+   "clip": "driver"
+  },
+  {
+   "word": "TM-T20II,",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "ou",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "uma",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "MP-4200",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "TH",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "e",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "uma",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "MP-4200",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "HS,",
+   "start": 193.86,
+   "end": 195.86,
+   "clip": "driver"
+  },
+  {
+   "word": "usam",
+   "start": 195.86,
+   "end": 196.46,
+   "clip": "driver"
+  },
+  {
+   "word": "pacotes",
+   "start": 196.46,
+   "end": 196.96,
+   "clip": "driver"
+  },
+  {
+   "word": "diferentes.",
+   "start": 196.96,
+   "end": 197.64,
+   "clip": "driver"
+  },
+  {
+   "word": "No",
+   "start": 197.64,
+   "end": 198.7,
+   "clip": "driver"
+  },
+  {
+   "word": "PrinterAtlas,",
+   "start": 198.7,
+   "end": 199.02,
+   "clip": "driver"
+  },
+  {
+   "word": "cada",
+   "start": 199.7,
+   "end": 199.78,
+   "clip": "driver"
+  },
+  {
+   "word": "modelo",
+   "start": 199.76,
+   "end": 200.16,
+   "clip": "driver"
+  },
+  {
+   "word": "tem",
+   "start": 200.16,
+   "end": 200.48,
+   "clip": "driver"
+  },
+  {
+   "word": "a",
+   "start": 200.48,
+   "end": 200.6,
+   "clip": "driver"
+  },
+  {
+   "word": "sua",
+   "start": 200.6,
+   "end": 200.78,
+   "clip": "driver"
+  },
+  {
+   "word": "página",
+   "start": 200.78,
+   "end": 201.16,
+   "clip": "driver"
+  },
+  {
+   "word": "com",
+   "start": 201.16,
+   "end": 201.46,
+   "clip": "driver"
+  },
+  {
+   "word": "o",
+   "start": 201.46,
+   "end": 201.62,
+   "clip": "driver"
+  },
+  {
+   "word": "driver",
+   "start": 201.62,
+   "end": 201.86,
+   "clip": "driver"
+  },
+  {
+   "word": "oficial.",
+   "start": 201.86,
+   "end": 202.32,
+   "clip": "driver"
+  },
+  {
+   "word": "Se",
+   "start": 203.041,
+   "end": 203.241,
+   "clip": "limpeza"
+  },
+  {
+   "word": "você",
+   "start": 203.241,
+   "end": 203.461,
+   "clip": "limpeza"
+  },
+  {
+   "word": "já",
+   "start": 203.461,
+   "end": 203.661,
+   "clip": "limpeza"
+  },
+  {
+   "word": "tentou",
+   "start": 203.661,
+   "end": 203.841,
+   "clip": "limpeza"
+  },
+  {
+   "word": "instalar",
+   "start": 203.841,
+   "end": 204.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "várias",
+   "start": 204.221,
+   "end": 204.581,
+   "clip": "limpeza"
+  },
+  {
+   "word": "vezes,",
+   "start": 204.581,
+   "end": 205.101,
+   "clip": "limpeza"
+  },
+  {
+   "word": "limpe",
+   "start": 205.401,
+   "end": 205.681,
+   "clip": "limpeza"
+  },
+  {
+   "word": "antes",
+   "start": 205.681,
+   "end": 205.921,
+   "clip": "limpeza"
+  },
+  {
+   "word": "de",
+   "start": 205.921,
+   "end": 206.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "instalar",
+   "start": 206.221,
+   "end": 206.541,
+   "clip": "limpeza"
+  },
+  {
+   "word": "de",
+   "start": 206.541,
+   "end": 206.741,
+   "clip": "limpeza"
+  },
+  {
+   "word": "novo.",
+   "start": 206.741,
+   "end": 207.081,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Em",
+   "start": 207.961,
+   "end": 208.121,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Configurações,",
+   "start": 208.121,
+   "end": 208.881,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Impressoras",
+   "start": 209.061,
+   "end": 209.541,
+   "clip": "limpeza"
+  },
+  {
+   "word": "e",
+   "start": 209.541,
+   "end": 209.741,
+   "clip": "limpeza"
+  },
+  {
+   "word": "scanners,",
+   "start": 209.741,
+   "end": 210.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "remova",
+   "start": 210.501,
+   "end": 210.661,
+   "clip": "limpeza"
+  },
+  {
+   "word": "as",
+   "start": 210.661,
+   "end": 210.901,
+   "clip": "limpeza"
+  },
+  {
+   "word": "filas",
+   "start": 210.901,
+   "end": 211.141,
+   "clip": "limpeza"
+  },
+  {
+   "word": "antigas",
+   "start": 211.141,
+   "end": 211.581,
+   "clip": "limpeza"
+  },
+  {
+   "word": "dessa",
+   "start": 211.581,
+   "end": 211.881,
+   "clip": "limpeza"
+  },
+  {
+   "word": "impressora.",
+   "start": 211.881,
+   "end": 212.521,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Na",
+   "start": 213.341,
+   "end": 213.521,
+   "clip": "limpeza"
+  },
+  {
+   "word": "mesma",
+   "start": 213.521,
+   "end": 213.861,
+   "clip": "limpeza"
+  },
+  {
+   "word": "tela,",
+   "start": 213.861,
+   "end": 214.261,
+   "clip": "limpeza"
+  },
+  {
+   "word": "abra",
+   "start": 214.521,
+   "end": 214.681,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Propriedades",
+   "start": 214.681,
+   "end": 215.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "do",
+   "start": 215.221,
+   "end": 215.401,
+   "clip": "limpeza"
+  },
+  {
+   "word": "servidor",
+   "start": 215.401,
+   "end": 215.761,
+   "clip": "limpeza"
+  },
+  {
+   "word": "de",
+   "start": 215.761,
+   "end": 215.981,
+   "clip": "limpeza"
+  },
+  {
+   "word": "impressão,",
+   "start": 215.981,
+   "end": 216.501,
+   "clip": "limpeza"
+  },
+  {
+   "word": "aba",
+   "start": 217.001,
+   "end": 217.081,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Drivers,",
+   "start": 217.001,
+   "end": 217.601,
+   "clip": "limpeza"
+  },
+  {
+   "word": "e",
+   "start": 217.601,
+   "end": 217.901,
+   "clip": "limpeza"
+  },
+  {
+   "word": "remova",
+   "start": 217.901,
+   "end": 218.201,
+   "clip": "limpeza"
+  },
+  {
+   "word": "o",
+   "start": 218.201,
+   "end": 218.381,
+   "clip": "limpeza"
+  },
+  {
+   "word": "pacote",
+   "start": 218.381,
+   "end": 218.661,
+   "clip": "limpeza"
+  },
+  {
+   "word": "antigo.",
+   "start": 218.661,
+   "end": 219.241,
+   "clip": "limpeza"
+  },
+  {
+   "word": "No",
+   "start": 219.841,
+   "end": 219.981,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Gerenciador",
+   "start": 219.981,
+   "end": 220.461,
+   "clip": "limpeza"
+  },
+  {
+   "word": "de",
+   "start": 220.461,
+   "end": 220.741,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Dispositivos,",
+   "start": 220.741,
+   "end": 221.461,
+   "clip": "limpeza"
+  },
+  {
+   "word": "ative",
+   "start": 221.641,
+   "end": 221.861,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Exibir,",
+   "start": 221.861,
+   "end": 222.281,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Mostrar",
+   "start": 222.441,
+   "end": 222.661,
+   "clip": "limpeza"
+  },
+  {
+   "word": "dispositivos",
+   "start": 222.661,
+   "end": 223.261,
+   "clip": "limpeza"
+  },
+  {
+   "word": "ocultos,",
+   "start": 223.261,
+   "end": 223.941,
+   "clip": "limpeza"
+  },
+  {
+   "word": "e",
+   "start": 223.941,
+   "end": 224.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "desinstale",
+   "start": 224.221,
+   "end": 224.721,
+   "clip": "limpeza"
+  },
+  {
+   "word": "o",
+   "start": 224.721,
+   "end": 224.881,
+   "clip": "limpeza"
+  },
+  {
+   "word": "que",
+   "start": 224.881,
+   "end": 225.021,
+   "clip": "limpeza"
+  },
+  {
+   "word": "ficou",
+   "start": 225.021,
+   "end": 225.181,
+   "clip": "limpeza"
+  },
+  {
+   "word": "apagado",
+   "start": 225.181,
+   "end": 225.621,
+   "clip": "limpeza"
+  },
+  {
+   "word": "da",
+   "start": 225.621,
+   "end": 225.821,
+   "clip": "limpeza"
+  },
+  {
+   "word": "impressora.",
+   "start": 225.821,
+   "end": 226.401,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Reinicie",
+   "start": 226.921,
+   "end": 227.281,
+   "clip": "limpeza"
+  },
+  {
+   "word": "o",
+   "start": 227.281,
+   "end": 227.521,
+   "clip": "limpeza"
+  },
+  {
+   "word": "computador",
+   "start": 227.521,
+   "end": 228.001,
+   "clip": "limpeza"
+  },
+  {
+   "word": "e",
+   "start": 228.001,
+   "end": 228.261,
+   "clip": "limpeza"
+  },
+  {
+   "word": "instale",
+   "start": 228.261,
+   "end": 228.481,
+   "clip": "limpeza"
+  },
+  {
+   "word": "só",
+   "start": 228.481,
+   "end": 228.741,
+   "clip": "limpeza"
+  },
+  {
+   "word": "o",
+   "start": 228.741,
+   "end": 228.901,
+   "clip": "limpeza"
+  },
+  {
+   "word": "pacote",
+   "start": 228.901,
+   "end": 229.241,
+   "clip": "limpeza"
+  },
+  {
+   "word": "do",
+   "start": 229.241,
+   "end": 229.441,
+   "clip": "limpeza"
+  },
+  {
+   "word": "modelo",
+   "start": 229.441,
+   "end": 229.661,
+   "clip": "limpeza"
+  },
+  {
+   "word": "exato.",
+   "start": 229.661,
+   "end": 230.181,
+   "clip": "limpeza"
+  },
+  {
+   "word": "O",
+   "start": 230.181,
+   "end": 230.721,
+   "clip": "limpeza"
+  },
+  {
+   "word": "objetivo",
+   "start": 230.721,
+   "end": 231.061,
+   "clip": "limpeza"
+  },
+  {
+   "word": "é",
+   "start": 231.061,
+   "end": 231.261,
+   "clip": "limpeza"
+  },
+  {
+   "word": "sobrar",
+   "start": 231.261,
+   "end": 231.601,
+   "clip": "limpeza"
+  },
+  {
+   "word": "uma",
+   "start": 231.601,
+   "end": 231.901,
+   "clip": "limpeza"
+  },
+  {
+   "word": "única",
+   "start": 231.901,
+   "end": 232.221,
+   "clip": "limpeza"
+  },
+  {
+   "word": "fila",
+   "start": 232.221,
+   "end": 232.461,
+   "clip": "limpeza"
+  },
+  {
+   "word": "para",
+   "start": 232.461,
+   "end": 232.581,
+   "clip": "limpeza"
+  },
+  {
+   "word": "a",
+   "start": 232.581,
+   "end": 232.861,
+   "clip": "limpeza"
+  },
+  {
+   "word": "impressora.",
+   "start": 232.861,
+   "end": 233.161,
+   "clip": "limpeza"
+  },
+  {
+   "word": "Agora,",
+   "start": 233.847,
+   "end": 234.487,
+   "clip": "porta"
+  },
+  {
+   "word": "o",
+   "start": 234.947,
+   "end": 235.067,
+   "clip": "porta"
+  },
+  {
+   "word": "caso",
+   "start": 235.067,
+   "end": 235.287,
+   "clip": "porta"
+  },
+  {
+   "word": "mais",
+   "start": 235.287,
+   "end": 235.547,
+   "clip": "porta"
+  },
+  {
+   "word": "comum",
+   "start": 235.547,
+   "end": 235.887,
+   "clip": "porta"
+  },
+  {
+   "word": "depois",
+   "start": 235.887,
+   "end": 236.207,
+   "clip": "porta"
+  },
+  {
+   "word": "da",
+   "start": 236.207,
+   "end": 236.407,
+   "clip": "porta"
+  },
+  {
+   "word": "instalação:",
+   "start": 236.407,
+   "end": 237.207,
+   "clip": "porta"
+  },
+  {
+   "word": "você",
+   "start": 237.387,
+   "end": 237.707,
+   "clip": "porta"
+  },
+  {
+   "word": "troca",
+   "start": 237.707,
+   "end": 237.947,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 237.947,
+   "end": 238.067,
+   "clip": "porta"
+  },
+  {
+   "word": "impressora",
+   "start": 238.067,
+   "end": 238.407,
+   "clip": "porta"
+  },
+  {
+   "word": "de",
+   "start": 238.407,
+   "end": 238.667,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 238.667,
+   "end": 238.907,
+   "clip": "porta"
+  },
+  {
+   "word": "USB,",
+   "start": 238.907,
+   "end": 239.547,
+   "clip": "porta"
+  },
+  {
+   "word": "e",
+   "start": 239.547,
+   "end": 240.267,
+   "clip": "porta"
+  },
+  {
+   "word": "ela",
+   "start": 240.267,
+   "end": 240.507,
+   "clip": "porta"
+  },
+  {
+   "word": "para",
+   "start": 240.507,
+   "end": 240.627,
+   "clip": "porta"
+  },
+  {
+   "word": "de",
+   "start": 240.627,
+   "end": 240.867,
+   "clip": "porta"
+  },
+  {
+   "word": "imprimir.",
+   "start": 240.867,
+   "end": 241.787,
+   "clip": "porta"
+  },
+  {
+   "word": "O",
+   "start": 242.147,
+   "end": 242.227,
+   "clip": "porta"
+  },
+  {
+   "word": "Windows",
+   "start": 242.207,
+   "end": 242.507,
+   "clip": "porta"
+  },
+  {
+   "word": "cria",
+   "start": 242.507,
+   "end": 242.707,
+   "clip": "porta"
+  },
+  {
+   "word": "uma",
+   "start": 242.707,
+   "end": 242.987,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 242.987,
+   "end": 243.287,
+   "clip": "porta"
+  },
+  {
+   "word": "nova,",
+   "start": 243.287,
+   "end": 243.747,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 244.087,
+   "end": 244.267,
+   "clip": "porta"
+  },
+  {
+   "word": "USB002,",
+   "start": 244.267,
+   "end": 244.687,
+   "clip": "porta"
+  },
+  {
+   "word": "mas",
+   "start": 245.847,
+   "end": 246.047,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 246.047,
+   "end": 246.287,
+   "clip": "porta"
+  },
+  {
+   "word": "fila",
+   "start": 246.287,
+   "end": 246.507,
+   "clip": "porta"
+  },
+  {
+   "word": "continua",
+   "start": 246.507,
+   "end": 246.867,
+   "clip": "porta"
+  },
+  {
+   "word": "apontando",
+   "start": 246.867,
+   "end": 247.427,
+   "clip": "porta"
+  },
+  {
+   "word": "para",
+   "start": 247.427,
+   "end": 247.647,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 247.647,
+   "end": 247.867,
+   "clip": "porta"
+  },
+  {
+   "word": "antiga,",
+   "start": 247.867,
+   "end": 248.467,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 248.727,
+   "end": 248.987,
+   "clip": "porta"
+  },
+  {
+   "word": "USB001.",
+   "start": 248.987,
+   "end": 249.487,
+   "clip": "porta"
+  },
+  {
+   "word": "Para",
+   "start": 251.127,
+   "end": 251.307,
+   "clip": "porta"
+  },
+  {
+   "word": "conferir,",
+   "start": 251.307,
+   "end": 251.987,
+   "clip": "porta"
+  },
+  {
+   "word": "abra",
+   "start": 252.127,
+   "end": 252.247,
+   "clip": "porta"
+  },
+  {
+   "word": "Impressoras",
+   "start": 252.247,
+   "end": 252.927,
+   "clip": "porta"
+  },
+  {
+   "word": "e",
+   "start": 252.927,
+   "end": 253.167,
+   "clip": "porta"
+  },
+  {
+   "word": "scanners,",
+   "start": 253.167,
+   "end": 253.627,
+   "clip": "porta"
+  },
+  {
+   "word": "clique",
+   "start": 253.907,
+   "end": 254.047,
+   "clip": "porta"
+  },
+  {
+   "word": "na",
+   "start": 254.047,
+   "end": 254.267,
+   "clip": "porta"
+  },
+  {
+   "word": "impressora",
+   "start": 254.267,
+   "end": 254.747,
+   "clip": "porta"
+  },
+  {
+   "word": "e",
+   "start": 254.747,
+   "end": 254.987,
+   "clip": "porta"
+  },
+  {
+   "word": "em",
+   "start": 254.987,
+   "end": 255.127,
+   "clip": "porta"
+  },
+  {
+   "word": "Propriedades",
+   "start": 255.127,
+   "end": 255.607,
+   "clip": "porta"
+  },
+  {
+   "word": "da",
+   "start": 255.607,
+   "end": 255.827,
+   "clip": "porta"
+  },
+  {
+   "word": "impressora.",
+   "start": 255.827,
+   "end": 256.427,
+   "clip": "porta"
+  },
+  {
+   "word": "Na",
+   "start": 257.167,
+   "end": 257.287,
+   "clip": "porta"
+  },
+  {
+   "word": "aba",
+   "start": 257.287,
+   "end": 257.467,
+   "clip": "porta"
+  },
+  {
+   "word": "Portas,",
+   "start": 257.467,
+   "end": 257.887,
+   "clip": "porta"
+  },
+  {
+   "word": "veja",
+   "start": 258.007,
+   "end": 258.127,
+   "clip": "porta"
+  },
+  {
+   "word": "qual",
+   "start": 258.127,
+   "end": 258.307,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 258.307,
+   "end": 258.607,
+   "clip": "porta"
+  },
+  {
+   "word": "está",
+   "start": 258.607,
+   "end": 258.827,
+   "clip": "porta"
+  },
+  {
+   "word": "marcada.",
+   "start": 258.827,
+   "end": 259.787,
+   "clip": "porta"
+  },
+  {
+   "word": "Marque",
+   "start": 260.007,
+   "end": 260.227,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 260.227,
+   "end": 260.367,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 260.367,
+   "end": 260.587,
+   "clip": "porta"
+  },
+  {
+   "word": "virtual",
+   "start": 260.587,
+   "end": 260.987,
+   "clip": "porta"
+  },
+  {
+   "word": "para",
+   "start": 260.987,
+   "end": 261.247,
+   "clip": "porta"
+  },
+  {
+   "word": "USB",
+   "start": 261.467,
+   "end": 261.787,
+   "clip": "porta"
+  },
+  {
+   "word": "da",
+   "start": 261.787,
+   "end": 261.967,
+   "clip": "porta"
+  },
+  {
+   "word": "impressora",
+   "start": 261.967,
+   "end": 262.447,
+   "clip": "porta"
+  },
+  {
+   "word": "conectada.",
+   "start": 262.447,
+   "end": 263.167,
+   "clip": "porta"
+  },
+  {
+   "word": "Se",
+   "start": 263.167,
+   "end": 263.907,
+   "clip": "porta"
+  },
+  {
+   "word": "houver",
+   "start": 263.907,
+   "end": 264.147,
+   "clip": "porta"
+  },
+  {
+   "word": "mais",
+   "start": 264.147,
+   "end": 264.407,
+   "clip": "porta"
+  },
+  {
+   "word": "de",
+   "start": 264.407,
+   "end": 264.587,
+   "clip": "porta"
+  },
+  {
+   "word": "uma,",
+   "start": 264.587,
+   "end": 264.787,
+   "clip": "porta"
+  },
+  {
+   "word": "teste",
+   "start": 264.967,
+   "end": 265.127,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 265.127,
+   "end": 265.227,
+   "clip": "porta"
+  },
+  {
+   "word": "de",
+   "start": 265.227,
+   "end": 265.367,
+   "clip": "porta"
+  },
+  {
+   "word": "número",
+   "start": 265.367,
+   "end": 265.567,
+   "clip": "porta"
+  },
+  {
+   "word": "maior,",
+   "start": 265.567,
+   "end": 265.967,
+   "clip": "porta"
+  },
+  {
+   "word": "que",
+   "start": 266.147,
+   "end": 266.247,
+   "clip": "porta"
+  },
+  {
+   "word": "costuma",
+   "start": 266.247,
+   "end": 266.567,
+   "clip": "porta"
+  },
+  {
+   "word": "ser",
+   "start": 266.567,
+   "end": 266.787,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 266.787,
+   "end": 266.907,
+   "clip": "porta"
+  },
+  {
+   "word": "mais",
+   "start": 266.907,
+   "end": 267.087,
+   "clip": "porta"
+  },
+  {
+   "word": "recente.",
+   "start": 267.087,
+   "end": 268.087,
+   "clip": "porta"
+  },
+  {
+   "word": "Clique",
+   "start": 268.387,
+   "end": 268.527,
+   "clip": "porta"
+  },
+  {
+   "word": "em",
+   "start": 268.527,
+   "end": 268.687,
+   "clip": "porta"
+  },
+  {
+   "word": "Aplicar",
+   "start": 268.687,
+   "end": 269.327,
+   "clip": "porta"
+  },
+  {
+   "word": "e,",
+   "start": 269.327,
+   "end": 269.547,
+   "clip": "porta"
+  },
+  {
+   "word": "na",
+   "start": 269.647,
+   "end": 269.727,
+   "clip": "porta"
+  },
+  {
+   "word": "aba",
+   "start": 269.687,
+   "end": 269.907,
+   "clip": "porta"
+  },
+  {
+   "word": "Geral,",
+   "start": 269.907,
+   "end": 270.307,
+   "clip": "porta"
+  },
+  {
+   "word": "imprima",
+   "start": 270.607,
+   "end": 270.827,
+   "clip": "porta"
+  },
+  {
+   "word": "uma",
+   "start": 270.827,
+   "end": 271.027,
+   "clip": "porta"
+  },
+  {
+   "word": "página",
+   "start": 271.027,
+   "end": 271.367,
+   "clip": "porta"
+  },
+  {
+   "word": "de",
+   "start": 271.367,
+   "end": 271.707,
+   "clip": "porta"
+  },
+  {
+   "word": "teste.",
+   "start": 271.707,
+   "end": 272.027,
+   "clip": "porta"
+  },
+  {
+   "word": "Na",
+   "start": 273.007,
+   "end": 273.127,
+   "clip": "porta"
+  },
+  {
+   "word": "dúvida,",
+   "start": 273.127,
+   "end": 273.547,
+   "clip": "porta"
+  },
+  {
+   "word": "volte",
+   "start": 273.747,
+   "end": 273.907,
+   "clip": "porta"
+  },
+  {
+   "word": "o",
+   "start": 273.907,
+   "end": 274.107,
+   "clip": "porta"
+  },
+  {
+   "word": "cabo",
+   "start": 274.107,
+   "end": 274.267,
+   "clip": "porta"
+  },
+  {
+   "word": "para",
+   "start": 274.267,
+   "end": 274.587,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 274.587,
+   "end": 274.727,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 274.727,
+   "end": 274.927,
+   "clip": "porta"
+  },
+  {
+   "word": "USB",
+   "start": 274.927,
+   "end": 275.607,
+   "clip": "porta"
+  },
+  {
+   "word": "original.",
+   "start": 275.607,
+   "end": 276.027,
+   "clip": "porta"
+  },
+  {
+   "word": "Se",
+   "start": 276.677,
+   "end": 277.057,
+   "clip": "spooler"
+  },
+  {
+   "word": "a",
+   "start": 277.057,
+   "end": 277.237,
+   "clip": "spooler"
+  },
+  {
+   "word": "porta",
+   "start": 277.237,
+   "end": 277.437,
+   "clip": "spooler"
+  },
+  {
+   "word": "está",
+   "start": 277.437,
+   "end": 277.677,
+   "clip": "spooler"
+  },
+  {
+   "word": "certa,",
+   "start": 277.677,
+   "end": 278.197,
+   "clip": "spooler"
+  },
+  {
+   "word": "mas",
+   "start": 278.657,
+   "end": 278.797,
+   "clip": "spooler"
+  },
+  {
+   "word": "nada",
+   "start": 278.797,
+   "end": 279.077,
+   "clip": "spooler"
+  },
+  {
+   "word": "sai",
+   "start": 279.077,
+   "end": 279.397,
+   "clip": "spooler"
+  },
+  {
+   "word": "e",
+   "start": 279.397,
+   "end": 279.837,
+   "clip": "spooler"
+  },
+  {
+   "word": "a",
+   "start": 279.837,
+   "end": 279.997,
+   "clip": "spooler"
+  },
+  {
+   "word": "fila",
+   "start": 279.997,
+   "end": 280.137,
+   "clip": "spooler"
+  },
+  {
+   "word": "fica",
+   "start": 280.137,
+   "end": 280.437,
+   "clip": "spooler"
+  },
+  {
+   "word": "travada,",
+   "start": 280.437,
+   "end": 281.077,
+   "clip": "spooler"
+  },
+  {
+   "word": "reinicie",
+   "start": 281.337,
+   "end": 281.757,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 281.757,
+   "end": 282.017,
+   "clip": "spooler"
+  },
+  {
+   "word": "spooler,",
+   "start": 282.017,
+   "end": 282.517,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 282.757,
+   "end": 282.957,
+   "clip": "spooler"
+  },
+  {
+   "word": "serviço",
+   "start": 282.957,
+   "end": 283.237,
+   "clip": "spooler"
+  },
+  {
+   "word": "que",
+   "start": 283.237,
+   "end": 283.457,
+   "clip": "spooler"
+  },
+  {
+   "word": "cuida",
+   "start": 283.457,
+   "end": 283.637,
+   "clip": "spooler"
+  },
+  {
+   "word": "da",
+   "start": 283.637,
+   "end": 283.877,
+   "clip": "spooler"
+  },
+  {
+   "word": "fila",
+   "start": 283.877,
+   "end": 284.137,
+   "clip": "spooler"
+  },
+  {
+   "word": "de",
+   "start": 284.137,
+   "end": 284.337,
+   "clip": "spooler"
+  },
+  {
+   "word": "impressão.",
+   "start": 284.337,
+   "end": 285.377,
+   "clip": "spooler"
+  },
+  {
+   "word": "No",
+   "start": 285.757,
+   "end": 285.877,
+   "clip": "spooler"
+  },
+  {
+   "word": "menu",
+   "start": 285.877,
+   "end": 286.177,
+   "clip": "spooler"
+  },
+  {
+   "word": "Iniciar,",
+   "start": 286.177,
+   "end": 286.937,
+   "clip": "spooler"
+  },
+  {
+   "word": "pesquise",
+   "start": 287.137,
+   "end": 287.477,
+   "clip": "spooler"
+  },
+  {
+   "word": "Serviços",
+   "start": 287.477,
+   "end": 288.117,
+   "clip": "spooler"
+  },
+  {
+   "word": "e",
+   "start": 288.117,
+   "end": 288.357,
+   "clip": "spooler"
+  },
+  {
+   "word": "abra.",
+   "start": 288.357,
+   "end": 288.717,
+   "clip": "spooler"
+  },
+  {
+   "word": "Procure",
+   "start": 289.537,
+   "end": 289.877,
+   "clip": "spooler"
+  },
+  {
+   "word": "Spooler",
+   "start": 289.877,
+   "end": 290.397,
+   "clip": "spooler"
+  },
+  {
+   "word": "de",
+   "start": 290.397,
+   "end": 290.617,
+   "clip": "spooler"
+  },
+  {
+   "word": "impressão,",
+   "start": 290.617,
+   "end": 291.117,
+   "clip": "spooler"
+  },
+  {
+   "word": "clique",
+   "start": 291.237,
+   "end": 291.397,
+   "clip": "spooler"
+  },
+  {
+   "word": "com",
+   "start": 291.397,
+   "end": 291.557,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 291.557,
+   "end": 291.637,
+   "clip": "spooler"
+  },
+  {
+   "word": "botão",
+   "start": 291.557,
+   "end": 291.897,
+   "clip": "spooler"
+  },
+  {
+   "word": "direito",
+   "start": 291.897,
+   "end": 292.277,
+   "clip": "spooler"
+  },
+  {
+   "word": "e",
+   "start": 292.277,
+   "end": 292.617,
+   "clip": "spooler"
+  },
+  {
+   "word": "escolha",
+   "start": 292.617,
+   "end": 292.897,
+   "clip": "spooler"
+  },
+  {
+   "word": "Reiniciar.",
+   "start": 292.897,
+   "end": 294.137,
+   "clip": "spooler"
+  },
+  {
+   "word": "Confira",
+   "start": 294.377,
+   "end": 294.637,
+   "clip": "spooler"
+  },
+  {
+   "word": "se",
+   "start": 294.637,
+   "end": 294.757,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 294.757,
+   "end": 294.837,
+   "clip": "spooler"
+  },
+  {
+   "word": "tipo",
+   "start": 294.837,
+   "end": 295.197,
+   "clip": "spooler"
+  },
+  {
+   "word": "de",
+   "start": 295.197,
+   "end": 295.457,
+   "clip": "spooler"
+  },
+  {
+   "word": "inicialização",
+   "start": 295.457,
+   "end": 296.097,
+   "clip": "spooler"
+  },
+  {
+   "word": "está",
+   "start": 296.097,
+   "end": 296.417,
+   "clip": "spooler"
+  },
+  {
+   "word": "como",
+   "start": 296.417,
+   "end": 296.737,
+   "clip": "spooler"
+  },
+  {
+   "word": "Automático.",
+   "start": 296.737,
+   "end": 297.397,
+   "clip": "spooler"
+  },
+  {
+   "word": "Se",
+   "start": 298.137,
+   "end": 298.317,
+   "clip": "spooler"
+  },
+  {
+   "word": "a",
+   "start": 298.317,
+   "end": 298.457,
+   "clip": "spooler"
+  },
+  {
+   "word": "fila",
+   "start": 298.457,
+   "end": 298.677,
+   "clip": "spooler"
+  },
+  {
+   "word": "continuar",
+   "start": 298.677,
+   "end": 299.057,
+   "clip": "spooler"
+  },
+  {
+   "word": "travada,",
+   "start": 299.057,
+   "end": 299.697,
+   "clip": "spooler"
+  },
+  {
+   "word": "pare",
+   "start": 299.917,
+   "end": 299.997,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 299.917,
+   "end": 300.157,
+   "clip": "spooler"
+  },
+  {
+   "word": "serviço,",
+   "start": 300.157,
+   "end": 300.597,
+   "clip": "spooler"
+  },
+  {
+   "word": "apague",
+   "start": 300.757,
+   "end": 300.917,
+   "clip": "spooler"
+  },
+  {
+   "word": "os",
+   "start": 300.917,
+   "end": 301.157,
+   "clip": "spooler"
+  },
+  {
+   "word": "arquivos",
+   "start": 301.157,
+   "end": 301.417,
+   "clip": "spooler"
+  },
+  {
+   "word": "da",
+   "start": 301.417,
+   "end": 301.697,
+   "clip": "spooler"
+  },
+  {
+   "word": "pasta",
+   "start": 301.697,
+   "end": 301.917,
+   "clip": "spooler"
+  },
+  {
+   "word": "Windows,",
+   "start": 301.917,
+   "end": 302.497,
+   "clip": "spooler"
+  },
+  {
+   "word": "System32,",
+   "start": 302.497,
+   "end": 302.877,
+   "clip": "spooler"
+  },
+  {
+   "word": "spool,",
+   "start": 304.197,
+   "end": 304.557,
+   "clip": "spooler"
+  },
+  {
+   "word": "PRINTERS,",
+   "start": 304.897,
+   "end": 305.177,
+   "clip": "spooler"
+  },
+  {
+   "word": "e",
+   "start": 305.177,
+   "end": 305.497,
+   "clip": "spooler"
+  },
+  {
+   "word": "inicie",
+   "start": 305.497,
+   "end": 305.757,
+   "clip": "spooler"
+  },
+  {
+   "word": "o",
+   "start": 305.757,
+   "end": 305.897,
+   "clip": "spooler"
+  },
+  {
+   "word": "serviço",
+   "start": 305.897,
+   "end": 306.257,
+   "clip": "spooler"
+  },
+  {
+   "word": "de",
+   "start": 306.257,
+   "end": 306.417,
+   "clip": "spooler"
+  },
+  {
+   "word": "novo.",
+   "start": 306.417,
+   "end": 306.637,
+   "clip": "spooler"
+  },
+  {
+   "word": "Nas",
+   "start": 307.238,
+   "end": 307.858,
+   "clip": "termicas"
+  },
+  {
+   "word": "impressoras",
+   "start": 307.858,
+   "end": 308.498,
+   "clip": "termicas"
+  },
+  {
+   "word": "térmicas",
+   "start": 308.498,
+   "end": 309.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "de",
+   "start": 309.058,
+   "end": 309.318,
+   "clip": "termicas"
+  },
+  {
+   "word": "PDV,",
+   "start": 309.318,
+   "end": 310.018,
+   "clip": "termicas"
+  },
+  {
+   "word": "tem",
+   "start": 310.018,
+   "end": 310.218,
+   "clip": "termicas"
+  },
+  {
+   "word": "um",
+   "start": 310.218,
+   "end": 310.358,
+   "clip": "termicas"
+  },
+  {
+   "word": "detalhe",
+   "start": 310.358,
+   "end": 310.718,
+   "clip": "termicas"
+  },
+  {
+   "word": "a",
+   "start": 310.718,
+   "end": 310.858,
+   "clip": "termicas"
+  },
+  {
+   "word": "mais.",
+   "start": 310.858,
+   "end": 311.238,
+   "clip": "termicas"
+  },
+  {
+   "word": "Muitas",
+   "start": 311.818,
+   "end": 312.158,
+   "clip": "termicas"
+  },
+  {
+   "word": "podem",
+   "start": 312.158,
+   "end": 312.358,
+   "clip": "termicas"
+  },
+  {
+   "word": "trabalhar",
+   "start": 312.358,
+   "end": 312.818,
+   "clip": "termicas"
+  },
+  {
+   "word": "pela",
+   "start": 312.818,
+   "end": 313.098,
+   "clip": "termicas"
+  },
+  {
+   "word": "fila",
+   "start": 313.098,
+   "end": 313.338,
+   "clip": "termicas"
+  },
+  {
+   "word": "do",
+   "start": 313.338,
+   "end": 313.538,
+   "clip": "termicas"
+  },
+  {
+   "word": "Windows",
+   "start": 313.538,
+   "end": 313.918,
+   "clip": "termicas"
+  },
+  {
+   "word": "ou",
+   "start": 313.918,
+   "end": 314.218,
+   "clip": "termicas"
+  },
+  {
+   "word": "por",
+   "start": 314.218,
+   "end": 314.438,
+   "clip": "termicas"
+  },
+  {
+   "word": "uma",
+   "start": 314.438,
+   "end": 314.658,
+   "clip": "termicas"
+  },
+  {
+   "word": "porta",
+   "start": 314.658,
+   "end": 314.918,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM",
+   "start": 314.918,
+   "end": 315.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "virtual.",
+   "start": 315.058,
+   "end": 315.618,
+   "clip": "termicas"
+  },
+  {
+   "word": "Epson,",
+   "start": 316.438,
+   "end": 316.718,
+   "clip": "termicas"
+  },
+  {
+   "word": "Bematech",
+   "start": 316.878,
+   "end": 317.478,
+   "clip": "termicas"
+  },
+  {
+   "word": "e",
+   "start": 317.478,
+   "end": 317.718,
+   "clip": "termicas"
+  },
+  {
+   "word": "Elgin",
+   "start": 317.718,
+   "end": 318.078,
+   "clip": "termicas"
+  },
+  {
+   "word": "oferecem",
+   "start": 318.078,
+   "end": 318.678,
+   "clip": "termicas"
+  },
+  {
+   "word": "esses",
+   "start": 318.678,
+   "end": 318.958,
+   "clip": "termicas"
+  },
+  {
+   "word": "dois",
+   "start": 318.958,
+   "end": 319.258,
+   "clip": "termicas"
+  },
+  {
+   "word": "modos",
+   "start": 319.258,
+   "end": 319.598,
+   "clip": "termicas"
+  },
+  {
+   "word": "em",
+   "start": 319.598,
+   "end": 319.778,
+   "clip": "termicas"
+  },
+  {
+   "word": "vários",
+   "start": 319.778,
+   "end": 320.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "modelos.",
+   "start": 320.058,
+   "end": 321.158,
+   "clip": "termicas"
+  },
+  {
+   "word": "Se",
+   "start": 321.258,
+   "end": 321.398,
+   "clip": "termicas"
+  },
+  {
+   "word": "o",
+   "start": 321.398,
+   "end": 321.558,
+   "clip": "termicas"
+  },
+  {
+   "word": "seu",
+   "start": 321.558,
+   "end": 321.678,
+   "clip": "termicas"
+  },
+  {
+   "word": "sistema",
+   "start": 321.678,
+   "end": 321.938,
+   "clip": "termicas"
+  },
+  {
+   "word": "de",
+   "start": 321.938,
+   "end": 322.158,
+   "clip": "termicas"
+  },
+  {
+   "word": "vendas",
+   "start": 322.158,
+   "end": 322.458,
+   "clip": "termicas"
+  },
+  {
+   "word": "imprime",
+   "start": 322.458,
+   "end": 322.858,
+   "clip": "termicas"
+  },
+  {
+   "word": "por",
+   "start": 322.858,
+   "end": 323.198,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM,",
+   "start": 323.198,
+   "end": 323.458,
+   "clip": "termicas"
+  },
+  {
+   "word": "abra",
+   "start": 323.938,
+   "end": 324.118,
+   "clip": "termicas"
+  },
+  {
+   "word": "no",
+   "start": 324.118,
+   "end": 324.278,
+   "clip": "termicas"
+  },
+  {
+   "word": "Gerenciador",
+   "start": 324.278,
+   "end": 324.878,
+   "clip": "termicas"
+  },
+  {
+   "word": "de",
+   "start": 324.878,
+   "end": 325.258,
+   "clip": "termicas"
+  },
+  {
+   "word": "Dispositivos",
+   "start": 325.258,
+   "end": 325.878,
+   "clip": "termicas"
+  },
+  {
+   "word": "a",
+   "start": 325.878,
+   "end": 326.118,
+   "clip": "termicas"
+  },
+  {
+   "word": "categoria",
+   "start": 326.118,
+   "end": 326.538,
+   "clip": "termicas"
+  },
+  {
+   "word": "Portas",
+   "start": 326.538,
+   "end": 327.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM",
+   "start": 327.058,
+   "end": 327.418,
+   "clip": "termicas"
+  },
+  {
+   "word": "e",
+   "start": 327.418,
+   "end": 327.838,
+   "clip": "termicas"
+  },
+  {
+   "word": "LPT,",
+   "start": 327.838,
+   "end": 329.078,
+   "clip": "termicas"
+  },
+  {
+   "word": "veja",
+   "start": 329.258,
+   "end": 329.398,
+   "clip": "termicas"
+  },
+  {
+   "word": "o",
+   "start": 329.398,
+   "end": 329.538,
+   "clip": "termicas"
+  },
+  {
+   "word": "número",
+   "start": 329.538,
+   "end": 329.798,
+   "clip": "termicas"
+  },
+  {
+   "word": "que",
+   "start": 329.798,
+   "end": 329.998,
+   "clip": "termicas"
+  },
+  {
+   "word": "a",
+   "start": 329.998,
+   "end": 330.198,
+   "clip": "termicas"
+  },
+  {
+   "word": "impressora",
+   "start": 330.198,
+   "end": 330.578,
+   "clip": "termicas"
+  },
+  {
+   "word": "recebeu,",
+   "start": 330.578,
+   "end": 331.498,
+   "clip": "termicas"
+  },
+  {
+   "word": "por",
+   "start": 331.538,
+   "end": 331.738,
+   "clip": "termicas"
+  },
+  {
+   "word": "exemplo",
+   "start": 331.738,
+   "end": 332.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM3,",
+   "start": 332.058,
+   "end": 332.378,
+   "clip": "termicas"
+  },
+  {
+   "word": "e",
+   "start": 333.178,
+   "end": 333.418,
+   "clip": "termicas"
+  },
+  {
+   "word": "configure",
+   "start": 333.418,
+   "end": 333.698,
+   "clip": "termicas"
+  },
+  {
+   "word": "exatamente",
+   "start": 333.698,
+   "end": 334.278,
+   "clip": "termicas"
+  },
+  {
+   "word": "esse",
+   "start": 334.278,
+   "end": 334.478,
+   "clip": "termicas"
+  },
+  {
+   "word": "número",
+   "start": 334.478,
+   "end": 334.738,
+   "clip": "termicas"
+  },
+  {
+   "word": "no",
+   "start": 334.738,
+   "end": 334.918,
+   "clip": "termicas"
+  },
+  {
+   "word": "sistema.",
+   "start": 334.918,
+   "end": 335.278,
+   "clip": "termicas"
+  },
+  {
+   "word": "Se",
+   "start": 335.818,
+   "end": 336.178,
+   "clip": "termicas"
+  },
+  {
+   "word": "o",
+   "start": 336.178,
+   "end": 336.338,
+   "clip": "termicas"
+  },
+  {
+   "word": "driver",
+   "start": 336.338,
+   "end": 336.618,
+   "clip": "termicas"
+  },
+  {
+   "word": "criou",
+   "start": 336.618,
+   "end": 336.938,
+   "clip": "termicas"
+  },
+  {
+   "word": "a",
+   "start": 336.938,
+   "end": 337.098,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM7",
+   "start": 337.098,
+   "end": 337.278,
+   "clip": "termicas"
+  },
+  {
+   "word": "e",
+   "start": 337.698,
+   "end": 337.898,
+   "clip": "termicas"
+  },
+  {
+   "word": "o",
+   "start": 337.898,
+   "end": 338.038,
+   "clip": "termicas"
+  },
+  {
+   "word": "sistema",
+   "start": 338.038,
+   "end": 338.278,
+   "clip": "termicas"
+  },
+  {
+   "word": "está",
+   "start": 338.278,
+   "end": 338.498,
+   "clip": "termicas"
+  },
+  {
+   "word": "na",
+   "start": 338.498,
+   "end": 338.678,
+   "clip": "termicas"
+  },
+  {
+   "word": "COM3,",
+   "start": 338.678,
+   "end": 338.858,
+   "clip": "termicas"
+  },
+  {
+   "word": "parece",
+   "start": 339.738,
+   "end": 339.838,
+   "clip": "termicas"
+  },
+  {
+   "word": "que",
+   "start": 339.838,
+   "end": 340.038,
+   "clip": "termicas"
+  },
+  {
+   "word": "o",
+   "start": 340.038,
+   "end": 340.178,
+   "clip": "termicas"
+  },
+  {
+   "word": "USB",
+   "start": 340.178,
+   "end": 340.618,
+   "clip": "termicas"
+  },
+  {
+   "word": "não",
+   "start": 340.618,
+   "end": 340.898,
+   "clip": "termicas"
+  },
+  {
+   "word": "reconhece,",
+   "start": 340.898,
+   "end": 341.518,
+   "clip": "termicas"
+  },
+  {
+   "word": "mas",
+   "start": 341.658,
+   "end": 341.798,
+   "clip": "termicas"
+  },
+  {
+   "word": "é",
+   "start": 341.798,
+   "end": 341.918,
+   "clip": "termicas"
+  },
+  {
+   "word": "só",
+   "start": 341.918,
+   "end": 342.058,
+   "clip": "termicas"
+  },
+  {
+   "word": "a",
+   "start": 342.058,
+   "end": 342.158,
+   "clip": "termicas"
+  },
+  {
+   "word": "porta",
+   "start": 342.158,
+   "end": 342.338,
+   "clip": "termicas"
+  },
+  {
+   "word": "errada.",
+   "start": 342.338,
+   "end": 342.758,
+   "clip": "termicas"
+  },
+  {
+   "word": "Resumindo",
+   "start": 343.387,
+   "end": 344.287,
+   "clip": "resumo"
+  },
+  {
+   "word": "a",
+   "start": 344.287,
+   "end": 344.507,
+   "clip": "resumo"
+  },
+  {
+   "word": "ordem:",
+   "start": 344.507,
+   "end": 344.927,
+   "clip": "resumo"
+  },
+  {
+   "word": "o",
+   "start": 345.107,
+   "end": 345.187,
+   "clip": "resumo"
+  },
+  {
+   "word": "teste",
+   "start": 345.107,
+   "end": 345.387,
+   "clip": "resumo"
+  },
+  {
+   "word": "no",
+   "start": 345.387,
+   "end": 345.587,
+   "clip": "resumo"
+  },
+  {
+   "word": "Gerenciador",
+   "start": 345.587,
+   "end": 346.187,
+   "clip": "resumo"
+  },
+  {
+   "word": "de",
+   "start": 346.187,
+   "end": 346.487,
+   "clip": "resumo"
+  },
+  {
+   "word": "Dispositivos,",
+   "start": 346.487,
+   "end": 347.167,
+   "clip": "resumo"
+  },
+  {
+   "word": "depois",
+   "start": 347.387,
+   "end": 347.527,
+   "clip": "resumo"
+  },
+  {
+   "word": "cabo,",
+   "start": 347.527,
+   "end": 347.867,
+   "clip": "resumo"
+  },
+  {
+   "word": "porta",
+   "start": 348.047,
+   "end": 348.407,
+   "clip": "resumo"
+  },
+  {
+   "word": "e",
+   "start": 348.407,
+   "end": 348.747,
+   "clip": "resumo"
+  },
+  {
+   "word": "fonte,",
+   "start": 348.747,
+   "end": 349.027,
+   "clip": "resumo"
+  },
+  {
+   "word": "a",
+   "start": 349.227,
+   "end": 349.307,
+   "clip": "resumo"
+  },
+  {
+   "word": "economia",
+   "start": 349.307,
+   "end": 349.647,
+   "clip": "resumo"
+  },
+  {
+   "word": "de",
+   "start": 349.647,
+   "end": 349.827,
+   "clip": "resumo"
+  },
+  {
+   "word": "energia,",
+   "start": 349.827,
+   "end": 350.267,
+   "clip": "resumo"
+  },
+  {
+   "word": "o",
+   "start": 350.767,
+   "end": 350.907,
+   "clip": "resumo"
+  },
+  {
+   "word": "driver",
+   "start": 350.907,
+   "end": 351.147,
+   "clip": "resumo"
+  },
+  {
+   "word": "do",
+   "start": 351.147,
+   "end": 351.367,
+   "clip": "resumo"
+  },
+  {
+   "word": "modelo",
+   "start": 351.367,
+   "end": 351.687,
+   "clip": "resumo"
+  },
+  {
+   "word": "exato,",
+   "start": 351.687,
+   "end": 352.187,
+   "clip": "resumo"
+  },
+  {
+   "word": "a",
+   "start": 352.467,
+   "end": 352.587,
+   "clip": "resumo"
+  },
+  {
+   "word": "porta",
+   "start": 352.587,
+   "end": 352.807,
+   "clip": "resumo"
+  },
+  {
+   "word": "da",
+   "start": 352.807,
+   "end": 353.067,
+   "clip": "resumo"
+  },
+  {
+   "word": "impressora,",
+   "start": 353.067,
+   "end": 353.647,
+   "clip": "resumo"
+  },
+  {
+   "word": "o",
+   "start": 353.967,
+   "end": 354.247,
+   "clip": "resumo"
+  },
+  {
+   "word": "spooler",
+   "start": 354.247,
+   "end": 354.747,
+   "clip": "resumo"
+  },
+  {
+   "word": "e,",
+   "start": 354.747,
+   "end": 355.347,
+   "clip": "resumo"
+  },
+  {
+   "word": "nas",
+   "start": 355.407,
+   "end": 355.647,
+   "clip": "resumo"
+  },
+  {
+   "word": "térmicas,",
+   "start": 355.647,
+   "end": 356.147,
+   "clip": "resumo"
+  },
+  {
+   "word": "a",
+   "start": 356.327,
+   "end": 356.447,
+   "clip": "resumo"
+  },
+  {
+   "word": "porta",
+   "start": 356.447,
+   "end": 356.667,
+   "clip": "resumo"
+  },
+  {
+   "word": "COM",
+   "start": 356.667,
+   "end": 357.667,
+   "clip": "resumo"
+  },
+  {
+   "word": "certa.",
+   "start": 356.667,
+   "end": 357.667,
+   "clip": "resumo"
+  },
+  {
+   "word": "Seguindo",
+   "start": 358.227,
+   "end": 358.527,
+   "clip": "resumo"
+  },
+  {
+   "word": "essa",
+   "start": 358.527,
+   "end": 358.727,
+   "clip": "resumo"
+  },
+  {
+   "word": "sequência,",
+   "start": 358.727,
+   "end": 359.327,
+   "clip": "resumo"
+  },
+  {
+   "word": "você",
+   "start": 359.547,
+   "end": 359.667,
+   "clip": "resumo"
+  },
+  {
+   "word": "acha",
+   "start": 359.667,
+   "end": 359.947,
+   "clip": "resumo"
+  },
+  {
+   "word": "a",
+   "start": 359.947,
+   "end": 360.087,
+   "clip": "resumo"
+  },
+  {
+   "word": "causa",
+   "start": 360.087,
+   "end": 360.287,
+   "clip": "resumo"
+  },
+  {
+   "word": "sem",
+   "start": 360.287,
+   "end": 360.567,
+   "clip": "resumo"
+  },
+  {
+   "word": "ficar",
+   "start": 360.567,
+   "end": 360.887,
+   "clip": "resumo"
+  },
+  {
+   "word": "reinstalando",
+   "start": 360.887,
+   "end": 361.527,
+   "clip": "resumo"
+  },
+  {
+   "word": "tudo.",
+   "start": 361.527,
+   "end": 361.787,
+   "clip": "resumo"
+  },
+  {
+   "word": "O",
+   "start": 362.317,
+   "end": 362.677,
+   "clip": "fechamento"
+  },
+  {
+   "word": "passo",
+   "start": 362.677,
+   "end": 362.937,
+   "clip": "fechamento"
+  },
+  {
+   "word": "a",
+   "start": 362.937,
+   "end": 363.057,
+   "clip": "fechamento"
+  },
+  {
+   "word": "passo",
+   "start": 363.057,
+   "end": 363.257,
+   "clip": "fechamento"
+  },
+  {
+   "word": "completo,",
+   "start": 363.257,
+   "end": 363.777,
+   "clip": "fechamento"
+  },
+  {
+   "word": "com",
+   "start": 363.777,
+   "end": 364.177,
+   "clip": "fechamento"
+  },
+  {
+   "word": "os",
+   "start": 364.177,
+   "end": 364.357,
+   "clip": "fechamento"
+  },
+  {
+   "word": "links",
+   "start": 364.357,
+   "end": 364.517,
+   "clip": "fechamento"
+  },
+  {
+   "word": "dos",
+   "start": 364.517,
+   "end": 364.777,
+   "clip": "fechamento"
+  },
+  {
+   "word": "drivers",
+   "start": 364.777,
+   "end": 365.197,
+   "clip": "fechamento"
+  },
+  {
+   "word": "por",
+   "start": 365.197,
+   "end": 365.397,
+   "clip": "fechamento"
+  },
+  {
+   "word": "modelo,",
+   "start": 365.397,
+   "end": 365.877,
+   "clip": "fechamento"
+  },
+  {
+   "word": "está",
+   "start": 365.877,
+   "end": 366.477,
+   "clip": "fechamento"
+  },
+  {
+   "word": "no",
+   "start": 366.477,
+   "end": 366.657,
+   "clip": "fechamento"
+  },
+  {
+   "word": "site",
+   "start": 366.657,
+   "end": 366.977,
+   "clip": "fechamento"
+  },
+  {
+   "word": "printeratlas.com.",
+   "start": 366.977,
+   "end": 367.397,
+   "clip": "fechamento"
+  },
+  {
+   "word": "Se",
+   "start": 368.717,
+   "end": 368.997,
+   "clip": "fechamento"
+  },
+  {
+   "word": "ajudou,",
+   "start": 368.997,
+   "end": 369.417,
+   "clip": "fechamento"
+  },
+  {
+   "word": "deixe",
+   "start": 369.557,
+   "end": 369.737,
+   "clip": "fechamento"
+  },
+  {
+   "word": "seu",
+   "start": 369.737,
+   "end": 369.837,
+   "clip": "fechamento"
+  },
+  {
+   "word": "like",
+   "start": 369.837,
+   "end": 370.157,
+   "clip": "fechamento"
+  },
+  {
+   "word": "e",
+   "start": 370.157,
+   "end": 370.297,
+   "clip": "fechamento"
+  },
+  {
+   "word": "se",
+   "start": 370.297,
+   "end": 370.477,
+   "clip": "fechamento"
+  },
+  {
+   "word": "inscreva",
+   "start": 370.477,
+   "end": 370.797,
+   "clip": "fechamento"
+  },
+  {
+   "word": "para",
+   "start": 370.797,
+   "end": 370.957,
+   "clip": "fechamento"
+  },
+  {
+   "word": "ver",
+   "start": 370.957,
+   "end": 371.137,
+   "clip": "fechamento"
+  },
+  {
+   "word": "os",
+   "start": 371.137,
+   "end": 371.377,
+   "clip": "fechamento"
+  },
+  {
+   "word": "próximos",
+   "start": 371.377,
+   "end": 371.757,
+   "clip": "fechamento"
+  },
+  {
+   "word": "tutoriais.",
+   "start": 371.757,
+   "end": 372.437,
+   "clip": "fechamento"
+  }
+ ],
+ "clicks": [],
+ "whooshes": [
+  0.02,
+  23.765,
+  62.541,
+  95.471,
+  130.818,
+  172.08,
+  203.001,
+  233.807,
+  276.637,
+  307.198,
+  343.347,
+  362.277
+ ],
+ "audioFile": "audio/long-usb-nao-reconhece.m4a"
+}

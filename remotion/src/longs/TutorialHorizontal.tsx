@@ -6,11 +6,13 @@ import {Wipe} from '../shorts/vui';
 import type {ShortDef} from '../shorts/def';
 import type {ShortTimeline} from '../shorts/types';
 import {HCaption} from './hui';
+import {usbNaoReconheceLongo} from './defs/usb-nao-reconhece';
 
 const {fontFamily} = loadFont('normal', {weights: ['400', '500', '600', '700', '800', '900'], subsets: ['latin', 'latin-ext']});
 
 /** Vídeos longos 16:9 montados cena a cena em TSX (mesmo formato de def e timeline dos Shorts). */
 export const LONGS: Record<string, ShortDef & {wipes?: string[]}> = {
+  'usb-nao-reconhece': usbNaoReconheceLongo,
 };
 
 export const TutorialHorizontal: React.FC<{longId: string; timeline: ShortTimeline}> = ({longId, timeline}) => {

@@ -1,0 +1,64 @@
+{
+  "id": "usb-nao-reconhece",
+  "voicesDir": "public/audio/voices",
+  "voiceWords": "voice-words.json",
+  "gap": 0.5,
+  "tail": 2.0,
+  "maxDuration": 600,
+  "timelineOut": "long.timeline.json",
+  "audioOut": "long-usb-nao-reconhece.m4a",
+  "clips": [
+    {
+      "id": "abertura",
+      "voice": "01_abertura.mp3"
+    },
+    {
+      "id": "teste",
+      "voice": "02_teste.mp3"
+    },
+    {
+      "id": "fisico",
+      "voice": "03_fisico.mp3"
+    },
+    {
+      "id": "desconhecido",
+      "voice": "04_desconhecido.mp3"
+    },
+    {
+      "id": "energia",
+      "voice": "05_energia.mp3"
+    },
+    {
+      "id": "driver",
+      "voice": "06_driver.mp3"
+    },
+    {
+      "id": "limpeza",
+      "voice": "07_limpeza.mp3"
+    },
+    {
+      "id": "porta",
+      "voice": "08_porta.mp3"
+    },
+    {
+      "id": "spooler",
+      "voice": "09_spooler.mp3"
+    },
+    {
+      "id": "termicas",
+      "voice": "10_termicas.mp3"
+    },
+    {
+      "id": "resumo",
+      "voice": "11_resumo.mp3"
+    },
+    {
+      "id": "fechamento",
+      "voice": "12_fechamento.mp3"
+    }
+  ],
+  "sfx": {
+    "clicks": [],
+    "whooshes": []
+  }
+}
