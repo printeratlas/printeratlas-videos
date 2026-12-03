@@ -27,7 +27,7 @@ Objetivo: sotaque neutro/paranaense, com **S sibilante (sem chiado)** e vogais a
 
 ### Palavras do roteiro afetadas pela regra do S
 
-Nesste, desscobrir, vess, esscuro, Vamoss, tésste, mósstra, esstá, Depoiss, dicass, impressorass, térmicass, Disspositivoss, dessconecte, esspére, lissta, Disspositivo, dessconhecido, mass, Filass, Pórtass, dass, tráss, esstensão, àss, vezess, desscritor, dessligue, déss, segundoss, mêssmo, assisstência, cosstuma, doiss, raiss, dessmarque, esste, Opçõess, configuraçõess, avançadass, susspensão, ajusste, Outross, atráss, modêloss, parecidoss, pacotess, diferentess, Atlass, váriass, antess, esscâners, ass, antigass, mêssma, Propriedadess, Mosstrar, disspositivos, ocultoss, maiss, pessquise, esscolha, arquivoss, passta, sísstem, Muitass, essess, várioss, sisstema, trêss, nass, oss, doss, próximoss, tutoriaiss
+Nesste, desscobrir, vess, Vamoss, tésste, mósstra, esstá, Depoiss, dicass, impressorass, térmicass, Disspositivoss, dessconecte, esspére, lissta, Disspositivo, dessconhecido, mass, Filass, Pórtass, dass, tráss, esstensão, àss, vezess, desscritor, dessligue, déss, segundoss, mêssmo, assisstência, cosstuma, doiss, raiss, dessmarque, esste, Opçõess, configuraçõess, avançadass, susspensão, ajusste, Outross, atráss, modêloss, parecidoss, pacotess, diferentess, Atlass, váriass, antess, esscâners, ass, antigass, mêssma, Propriedadess, Mosstrar, disspositivos, ocultoss, maiss, pessquise, esscolha, arquivoss, passta, sísstem, Muitass, essess, várioss, sisstema, trêss, nass, oss, doss, próximoss, tutoriaiss
 
 ## Vogais abertas (é/ó) e fechadas (ê/ô)
 
@@ -111,3 +111,19 @@ Nesste, desscobrir, vess, esscuro, Vamoss, tésste, mósstra, esstá, Depoiss, d
 
 - Toda troca falada tem que ser só de pronúncia, nunca de palavra. Exemplos: Faça → "Fássa", e não "Faz"; hub → "râb", e não "concentrador de portas".
 - Depois de gerar a voz, rodar `voice_words.py`, que alinha as palavras pelo whisper, e comparar legenda com whisper trecho a trecho. As únicas diferenças aceitas são de grafia (USB001 × "USB 001", printeratlas.com × "printer atlas .com").
+
+## Outros ajustes que a medição mostrou
+
+- **Ritmo.** No modo somente timbre o modelo fala uns 12% mais devagar. Por isso os trechos passam por `atempo=1.12` no ffmpeg, que acelera sem mudar o tom. O Short ficou com 52,6 s.
+- **Elisão do "e" final antes de "a".** "desligue a impressora" e "ligue a impressora" saem como "desliga a" e "liga a", e aí a fala não bate com a legenda. Nesses casos, testar variantes e escolher pela comparação com o whisper.
+- **"várias vezes".** Com "ss" nas duas palavras ("váriass vezess"), o modelo embola a fala. O whisper ouve "VZs".
+- **"no escuro".** "esscuro" saía "escro". O roteiro passou a dizer "no chute", e a legenda acompanhou.
+- **Spooler.** "o spúler" é ouvido pelo whisper como "os puller", porque o S de "spúler" se cola ao "o". O som é o mesmo e a fala está certa; é só limitação da transcrição.
+
+## Checklist ao gerar uma voz nova
+
+1. Montar o texto falado com `textos.py`: legenda, depois vogais, siglas e regra do S.
+2. Gerar no modo somente timbre (`VOZ_MODO="somente timbre"`).
+3. Converter para MP3 com `atempo=1.12`.
+4. Rodar `voice_words.py` e comparar legenda com whisper. Divergência de palavra real exige regerar o trecho; divergência só de grafia pode ficar.
+5. Para conferir, medir F1 de "porta"/"resolve" e o centróide do S com praat-parselmouth.
