@@ -134,17 +134,19 @@ export const VLabel: React.FC<{
   question: string;
   chips: LabelChip[];
   note: {text: string; at: T};
-  artCaption: string;
+  /** sem artCaption, não mostra a ilustração e os chips ocupam a largura toda */
+  artCaption?: string;
   chipH?: number;
 }> = ({step, title, question, chips, note, artCaption, chipH = 84}) => {
   const clock = useClock();
   const {frame, fps} = useLocalTime();
   const art = springAt(frame, fps, 0.25, {stiffness: 110, damping: 16});
   const gap = 14;
-  const colX = 440;
+  const colX = artCaption === undefined ? PAD_X : 440;
   const colW = PAD_X + CONTENT_W - colX;
   return (
     <VScene step={step} title={title}>
+      {artCaption !== undefined && (
       <div
         style={{
           position: 'absolute',
@@ -158,6 +160,7 @@ export const VLabel: React.FC<{
         <Img src={staticFile('images/printer-termica-ilustracao-crop.png')} style={{width: 330, filter: 'drop-shadow(0 18px 26px rgba(15,23,42,0.2))'}} />
         <div style={{fontSize: 21, color: colors.muted, lineHeight: 1.3, marginTop: 8, fontWeight: 600}}>{artCaption}</div>
       </div>
+      )}
       <Pop at={0.3} from="right" style={{position: 'absolute', left: colX, top: STAGE_Y + 6, width: colW, fontSize: 40, fontWeight: 800, color: colors.muted, lineHeight: 1.1}}>
         {question}
       </Pop>

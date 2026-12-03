@@ -1,0 +1,9 @@
+{
+ "01_abertura.mp3": "Sua Elgin L42 Pro Full não imprime no Windows? Em menos de um minuto, você instala o driver certo.",
+ "02_passo1.mp3": "Primeiro, um aviso: não use o driver da L42DT, nem o da Pro. A Pro Full tem um pacote só dela.",
+ "03_passo2.mp3": "Entre na página da L42 Pro Full no PrinterAtlas e clique em Baixar driver Windows. É o driver oficial, versão 2022.1.",
+ "04_passo3.mp3": "Execute o instalador. Depois, ligue a impressora direto na porta USB do computador, sem concentrador de portas.",
+ "05_passo4.mp3": "Com as etiquetas no lugar, calibre o sensor: segure o botão FEED até a luz verde piscar duas vezes, e solte.",
+ "06_passo5.mp3": "Por fim, imprima uma etiqueta de teste pelo driver. Deve sair uma por vez, parando no ponto de corte.",
+ "09_fechamento.mp3": "Funcionou? O guia completo está no site printeratlas.com."
+}

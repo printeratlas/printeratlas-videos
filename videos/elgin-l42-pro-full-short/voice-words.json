@@ -1,0 +1,674 @@
+{
+ "01_abertura.mp3": {
+  "duration": 6.791,
+  "whisper": "Sua Elgin L42 Pro Full não imprime no Windows. Em menos de um minuto você instala o driver certo.",
+  "words": [
+   {
+    "word": "Sua",
+    "start": 0,
+    "end": 0.58
+   },
+   {
+    "word": "Elgin",
+    "start": 0.58,
+    "end": 0.88
+   },
+   {
+    "word": "L42",
+    "start": 0.88,
+    "end": 1.64
+   },
+   {
+    "word": "Pro",
+    "start": 1.64,
+    "end": 1.96
+   },
+   {
+    "word": "Full",
+    "start": 1.96,
+    "end": 2.24
+   },
+   {
+    "word": "não",
+    "start": 2.24,
+    "end": 2.58
+   },
+   {
+    "word": "imprime",
+    "start": 2.58,
+    "end": 2.92
+   },
+   {
+    "word": "no",
+    "start": 2.92,
+    "end": 3.1
+   },
+   {
+    "word": "Windows?",
+    "start": 3.1,
+    "end": 3.44
+   },
+   {
+    "word": "Em",
+    "start": 4.28,
+    "end": 4.42
+   },
+   {
+    "word": "menos",
+    "start": 4.42,
+    "end": 4.64
+   },
+   {
+    "word": "de",
+    "start": 4.64,
+    "end": 4.78
+   },
+   {
+    "word": "um",
+    "start": 4.78,
+    "end": 4.96
+   },
+   {
+    "word": "minuto,",
+    "start": 4.96,
+    "end": 5.26
+   },
+   {
+    "word": "você",
+    "start": 5.26,
+    "end": 5.6
+   },
+   {
+    "word": "instala",
+    "start": 5.6,
+    "end": 5.82
+   },
+   {
+    "word": "o",
+    "start": 5.82,
+    "end": 6.0
+   },
+   {
+    "word": "driver",
+    "start": 6.0,
+    "end": 6.3
+   },
+   {
+    "word": "certo.",
+    "start": 6.3,
+    "end": 6.68
+   }
+  ]
+ },
+ "02_passo1.mp3": {
+  "duration": 6.968,
+  "whisper": "Primeiro, um aviso, não usa o driver da L42DT nem o da Pro. A Pro Full tem um pacote só dela.",
+  "words": [
+   {
+    "word": "Primeiro,",
+    "start": 0.5,
+    "end": 0.9
+   },
+   {
+    "word": "um",
+    "start": 1.02,
+    "end": 1.14
+   },
+   {
+    "word": "aviso:",
+    "start": 1.14,
+    "end": 1.56
+   },
+   {
+    "word": "não",
+    "start": 1.74,
+    "end": 1.82
+   },
+   {
+    "word": "use",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "word": "o",
+    "start": 1.98,
+    "end": 2.1
+   },
+   {
+    "word": "driver",
+    "start": 2.1,
+    "end": 2.4
+   },
+   {
+    "word": "da",
+    "start": 2.4,
+    "end": 2.66
+   },
+   {
+    "word": "L42DT,",
+    "start": 2.66,
+    "end": 3.98
+   },
+   {
+    "word": "nem",
+    "start": 3.98,
+    "end": 4.14
+   },
+   {
+    "word": "o",
+    "start": 4.14,
+    "end": 4.26
+   },
+   {
+    "word": "da",
+    "start": 4.26,
+    "end": 4.46
+   },
+   {
+    "word": "Pro.",
+    "start": 4.46,
+    "end": 4.68
+   },
+   {
+    "word": "A",
+    "start": 5.14,
+    "end": 5.34
+   },
+   {
+    "word": "Pro",
+    "start": 5.34,
+    "end": 5.48
+   },
+   {
+    "word": "Full",
+    "start": 5.48,
+    "end": 5.64
+   },
+   {
+    "word": "tem",
+    "start": 5.64,
+    "end": 5.82
+   },
+   {
+    "word": "um",
+    "start": 5.82,
+    "end": 6.02
+   },
+   {
+    "word": "pacote",
+    "start": 6.02,
+    "end": 6.34
+   },
+   {
+    "word": "só",
+    "start": 6.34,
+    "end": 6.58
+   },
+   {
+    "word": "dela.",
+    "start": 6.58,
+    "end": 6.8
+   }
+  ]
+ },
+ "03_passo2.mp3": {
+  "duration": 9.34,
+  "whisper": "Entra na página da L42 Pro FULL no Preter Atlas e clica em Baixar Driver Windows. É o driver oficial versão 2022 .1",
+  "words": [
+   {
+    "word": "Entre",
+    "start": 0,
+    "end": 0.36
+   },
+   {
+    "word": "na",
+    "start": 0.36,
+    "end": 0.54
+   },
+   {
+    "word": "página",
+    "start": 0.54,
+    "end": 0.9
+   },
+   {
+    "word": "da",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "word": "L42",
+    "start": 1.2,
+    "end": 2.06
+   },
+   {
+    "word": "Pro",
+    "start": 2.06,
+    "end": 2.44
+   },
+   {
+    "word": "Full",
+    "start": 2.44,
+    "end": 2.68
+   },
+   {
+    "word": "no",
+    "start": 2.68,
+    "end": 2.82
+   },
+   {
+    "word": "PrinterAtlas",
+    "start": 2.82,
+    "end": 3.12
+   },
+   {
+    "word": "e",
+    "start": 3.46,
+    "end": 3.84
+   },
+   {
+    "word": "clique",
+    "start": 3.84,
+    "end": 4.12
+   },
+   {
+    "word": "em",
+    "start": 4.12,
+    "end": 4.32
+   },
+   {
+    "word": "Baixar",
+    "start": 4.32,
+    "end": 4.78
+   },
+   {
+    "word": "driver",
+    "start": 4.78,
+    "end": 5.22
+   },
+   {
+    "word": "Windows.",
+    "start": 5.22,
+    "end": 5.76
+   },
+   {
+    "word": "É",
+    "start": 6.26,
+    "end": 6.4
+   },
+   {
+    "word": "o",
+    "start": 6.4,
+    "end": 6.54
+   },
+   {
+    "word": "driver",
+    "start": 6.54,
+    "end": 6.78
+   },
+   {
+    "word": "oficial,",
+    "start": 6.78,
+    "end": 7.36
+   },
+   {
+    "word": "versão",
+    "start": 7.36,
+    "end": 7.86
+   },
+   {
+    "word": "2022.1.",
+    "start": 7.86,
+    "end": 8.7
+   }
+  ]
+ },
+ "04_passo3.mp3": {
+  "duration": 7.28,
+  "whisper": "executa o instalador. Depois, liga a impressora direto na porta USB do computador sem concentrador de portas.",
+  "words": [
+   {
+    "word": "Execute",
+    "start": 0,
+    "end": 0.6
+   },
+   {
+    "word": "o",
+    "start": 0.6,
+    "end": 0.74
+   },
+   {
+    "word": "instalador.",
+    "start": 0.74,
+    "end": 1.34
+   },
+   {
+    "word": "Depois,",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "word": "ligue",
+    "start": 2.24,
+    "end": 2.46
+   },
+   {
+    "word": "a",
+    "start": 2.46,
+    "end": 2.58
+   },
+   {
+    "word": "impressora",
+    "start": 2.58,
+    "end": 2.96
+   },
+   {
+    "word": "direto",
+    "start": 2.96,
+    "end": 3.34
+   },
+   {
+    "word": "na",
+    "start": 3.34,
+    "end": 3.56
+   },
+   {
+    "word": "porta",
+    "start": 3.56,
+    "end": 3.92
+   },
+   {
+    "word": "USB",
+    "start": 3.92,
+    "end": 4.66
+   },
+   {
+    "word": "do",
+    "start": 4.66,
+    "end": 4.92
+   },
+   {
+    "word": "computador,",
+    "start": 4.92,
+    "end": 5.54
+   },
+   {
+    "word": "sem",
+    "start": 5.54,
+    "end": 5.82
+   },
+   {
+    "word": "concentrador",
+    "start": 5.82,
+    "end": 6.46
+   },
+   {
+    "word": "de",
+    "start": 6.46,
+    "end": 6.72
+   },
+   {
+    "word": "portas.",
+    "start": 6.72,
+    "end": 7.14
+   }
+  ]
+ },
+ "05_passo4.mp3": {
+  "duration": 6.86,
+  "whisper": "Com as etiquetas no lugar, calibra o sensor. Segure o botão FID até a luz verde piscar duas vezes e solta.",
+  "words": [
+   {
+    "word": "Com",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "word": "as",
+    "start": 0.56,
+    "end": 0.72
+   },
+   {
+    "word": "etiquetas",
+    "start": 0.72,
+    "end": 1.08
+   },
+   {
+    "word": "no",
+    "start": 1.08,
+    "end": 1.22
+   },
+   {
+    "word": "lugar,",
+    "start": 1.22,
+    "end": 1.58
+   },
+   {
+    "word": "calibre",
+    "start": 1.94,
+    "end": 2.14
+   },
+   {
+    "word": "o",
+    "start": 2.14,
+    "end": 2.3
+   },
+   {
+    "word": "sensor:",
+    "start": 2.3,
+    "end": 2.76
+   },
+   {
+    "word": "segure",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "word": "o",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "word": "botão",
+    "start": 3.58,
+    "end": 3.98
+   },
+   {
+    "word": "FEED",
+    "start": 3.98,
+    "end": 4.14
+   },
+   {
+    "word": "até",
+    "start": 4.14,
+    "end": 4.36
+   },
+   {
+    "word": "a",
+    "start": 4.36,
+    "end": 4.54
+   },
+   {
+    "word": "luz",
+    "start": 4.54,
+    "end": 4.68
+   },
+   {
+    "word": "verde",
+    "start": 4.68,
+    "end": 4.96
+   },
+   {
+    "word": "piscar",
+    "start": 4.96,
+    "end": 5.48
+   },
+   {
+    "word": "duas",
+    "start": 5.48,
+    "end": 5.76
+   },
+   {
+    "word": "vezes,",
+    "start": 5.76,
+    "end": 6.1
+   },
+   {
+    "word": "e",
+    "start": 6.1,
+    "end": 6.5
+   },
+   {
+    "word": "solte.",
+    "start": 6.5,
+    "end": 6.78
+   }
+  ]
+ },
+ "06_passo5.mp3": {
+  "duration": 6.349,
+  "whisper": "Por fim, imprime uma etiqueta de teste pelo driver. Deve sair uma por vez parando no ponto de corte.",
+  "words": [
+   {
+    "word": "Por",
+    "start": 0,
+    "end": 0.3
+   },
+   {
+    "word": "fim,",
+    "start": 0.3,
+    "end": 0.54
+   },
+   {
+    "word": "imprima",
+    "start": 0.78,
+    "end": 1.04
+   },
+   {
+    "word": "uma",
+    "start": 1.04,
+    "end": 1.24
+   },
+   {
+    "word": "etiqueta",
+    "start": 1.24,
+    "end": 1.7
+   },
+   {
+    "word": "de",
+    "start": 1.7,
+    "end": 1.92
+   },
+   {
+    "word": "teste",
+    "start": 1.92,
+    "end": 2.12
+   },
+   {
+    "word": "pelo",
+    "start": 2.12,
+    "end": 2.36
+   },
+   {
+    "word": "driver.",
+    "start": 2.36,
+    "end": 2.94
+   },
+   {
+    "word": "Deve",
+    "start": 3.76,
+    "end": 4.0
+   },
+   {
+    "word": "sair",
+    "start": 4.0,
+    "end": 4.2
+   },
+   {
+    "word": "uma",
+    "start": 4.2,
+    "end": 4.44
+   },
+   {
+    "word": "por",
+    "start": 4.44,
+    "end": 4.72
+   },
+   {
+    "word": "vez,",
+    "start": 4.72,
+    "end": 4.9
+   },
+   {
+    "word": "parando",
+    "start": 4.9,
+    "end": 5.28
+   },
+   {
+    "word": "no",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "word": "ponto",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "word": "de",
+    "start": 5.68,
+    "end": 5.96
+   },
+   {
+    "word": "corte.",
+    "start": 5.96,
+    "end": 6.26
+   }
+  ]
+ },
+ "09_fechamento.mp3": {
+  "duration": 4.045,
+  "whisper": "funcionou, o guia completo está no site printeratlas .com",
+  "words": [
+   {
+    "word": "Funcionou?",
+    "start": 0,
+    "end": 0.84
+   },
+   {
+    "word": "O",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "word": "guia",
+    "start": 1.18,
+    "end": 1.46
+   },
+   {
+    "word": "completo",
+    "start": 1.46,
+    "end": 1.86
+   },
+   {
+    "word": "está",
+    "start": 1.86,
+    "end": 2.18
+   },
+   {
+    "word": "no",
+    "start": 2.18,
+    "end": 2.38
+   },
+   {
+    "word": "site",
+    "start": 2.38,
+    "end": 2.66
+   },
+   {
+    "word": "printeratlas.com.",
+    "start": 2.66,
+    "end": 3.38
+   }
+  ]
+ }
+}
