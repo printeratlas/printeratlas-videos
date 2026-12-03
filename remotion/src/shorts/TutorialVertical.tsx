@@ -7,6 +7,7 @@ import {elgin} from './defs/elgin';
 import {elginI8} from './defs/elgin-i8';
 import {elginL42ProFull} from './defs/elgin-l42-pro-full';
 import {epson} from './defs/epson';
+import {usbNaoReconheceShort} from './defs/usb-nao-reconhece';
 import type {ShortDef} from './def';
 import type {ShortTimeline} from './types';
 
@@ -17,6 +18,7 @@ export const SHORTS: Record<string, ShortDef> = {
   'elgin-i8': elginI8,
   'elgin-l42-pro-full': elginL42ProFull,
   'epson-tm-t20': epson,
+  'usb-nao-reconhece': usbNaoReconheceShort,
 };
 
 export const TutorialVertical: React.FC<{shortId: string; timeline: ShortTimeline}> = ({shortId, timeline}) => {

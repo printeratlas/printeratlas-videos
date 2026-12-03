@@ -4,7 +4,7 @@
  *
  *   node scripts/render.mjs <slug> [--out ../out] [--concurrency 3] [--browser /caminho/chrome] [--frames 0-89]
  *
- * - lê videos/<slug>/meta.json (kind: "long" 16:9 | "short" 9:16)
+ * - lê videos/<slug>/meta.json (kind: "long" 16:9 | "long-def" 16:9 em TSX | "short" 9:16)
  * - monta uma pasta pública temporária = public-shared/ + videos/<slug>/public/
  * - monta as props (dados do vídeo) e chama `remotion render`
  * Não publica nada em lugar nenhum.
@@ -61,6 +61,10 @@ if (meta.kind === 'long') {
 } else if (meta.kind === 'short') {
   composition = 'TutorialVertical';
   props = {shortId: meta.shortId, timeline: readJson(path.join(vdir, 'short.timeline.json'))};
+} else if (meta.kind === 'long-def') {
+  // longo 16:9 montado cena a cena em TSX (src/longs/defs), com timeline no mesmo formato dos Shorts
+  composition = 'TutorialHorizontal';
+  props = {longId: meta.longId, timeline: readJson(path.join(vdir, 'long.timeline.json'))};
 } else {
   console.error(`kind inválido em meta.json: ${meta.kind}`);
   process.exit(2);

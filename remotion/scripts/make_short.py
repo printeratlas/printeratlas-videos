@@ -15,8 +15,10 @@ short.spec.json:
   "voiceWords": "voice-words.json",              # relativo a videos/<slug>/ (de voice_words.py)
   "gap": 0.26, "tail": 1.3,
   "clips": [ {"id": "hook", "voice": "01_abertura.mp3", "in": 0, "out": 2.4}, ... ],
-  "sfx": {"clicks": [ {"clip": "baixar", "t": 3.04} ]}     # t = segundo dentro do MP3 de origem
+  "sfx": {"clicks": [ {"clip": "baixar", "t": 3.04} ]},    # t = segundo dentro do MP3 de origem
+  "audioOut": "short-<id>.m4a", "timelineOut": "short.timeline.json", "maxDuration": 60   # opcionais
 }
+Também serve para vídeo longo montado em TSX (kind "long-def"): use timelineOut "long.timeline.json".
 Saída: videos/<slug>/public/audio/short-<id>.m4a e videos/<slug>/short.timeline.json
 """
 from __future__ import annotations
@@ -122,7 +124,8 @@ def main():
     music = find_music()
     click = SFX / "click.wav"
     whoosh = SFX / "whoosh.wav"
-    inputs = ["-i", str(narration), "-i", str(music)]
+    # -stream_loop -1: repete a música quando o vídeo é mais longo que a faixa (vídeos longos)
+    inputs = ["-i", str(narration), "-stream_loop", "-1", "-i", str(music)]
     fo_start = max(0.0, total - 1.0)
     fc = (
         f"[1:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=-13dB,afade=t=out:st={fo_start:.3f}:d=1.0[bg];"
@@ -147,19 +150,20 @@ def main():
     mixed = work / "mixed.wav"
     run(["ffmpeg", "-y", *inputs, "-filter_complex", fc, "-map", "[a]", "-c:a", "pcm_s16le",
          "-ar", "48000", "-ac", "2", "-t", f"{total:.3f}", str(mixed)])
-    aac = out_audio / f"short-{sid}.m4a"
+    audio_name = spec.get("audioOut", f"short-{sid}.m4a")
+    aac = out_audio / audio_name
     run(["ffmpeg", "-y", "-i", str(mixed), "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(aac)])
 
     fps = 30
     frames = int(round(total * fps))
     tl = {"id": sid, "duration": round(total, 4), "fps": fps, "frames": frames, "clips": clips,
           "words": words, "clicks": clicks, "whooshes": [round(x, 3) for x in whooshes],
-          "audioFile": f"audio/short-{sid}.m4a"}
-    dest = args.spec.parent / "short.timeline.json"
+          "audioFile": f"audio/{audio_name}"}
+    dest = args.spec.parent / spec.get("timelineOut", "short.timeline.json")
     dest.write_text(json.dumps(tl, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(json.dumps({"id": sid, "duration": tl["duration"], "frames": frames, "clips": [(c["id"], c["start"], c["end"]) for c in clips], "m4a": str(aac)}, ensure_ascii=False, indent=1))
-    if total > 60:
-        print("ATENÇÃO: passou de 60 s")
+    if total > float(spec.get("maxDuration", 60)):
+        print(f"ATENÇÃO: passou de {spec.get('maxDuration', 60)} s")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,20 @@
+[01_abertura.mp3]
+Impressora u esse bê não é reconhecida no Windows? Faz este teste antes de reinstalar o dráiver.
+
+[02_teste.mp3]
+Abra o Gerenciador de Dispositivos, desconecte o cabo e conecte de novo. Veja o que muda.
+
+[03_nada.mp3]
+Se nada muda, é físico: fonte ligada, outro cabo e uma porta de trás, sem concentrador de portas.
+
+[04_desconhecido.mp3]
+Se aparece Dispositivo u esse bê desconhecido, desligue tudo, ligue a impressora e só depois o cabo. Dráiver não resolve isso.
+
+[05_porta.mp3]
+Se ela aparece, mas não imprime, abra Propriedades da impressora, aba Portas, e marque a porta u esse bê certa. Depois, reinicie o Spúler de impressão.
+
+[06_energia.mp3]
+E se ela some depois de um tempo parada, desative a economia de energia do u esse bê.
+
+[09_fechamento.mp3]
+O passo a passo completo está no site printer atlas ponto com.
