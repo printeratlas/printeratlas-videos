@@ -4,7 +4,7 @@
 - **Página (CTA):** https://printeratlas.com/impressoras-termicas/elgin/i8/
 - **Driver (conferido na página em 02/12/2026):** Elgin i8 Windows Driver v7.1.7, arquivo `Elgin_i8_Windows_Driver_v7.1.7.zip`
 - **Atenção:** a página manda NÃO usar o driver da i9 (v1.8.0) nem o da i7 Plus. As telas do instalador da i9 não valem para este vídeo.
-- **Status:** roteiro e configuração prontos. **Falta a narração** e as telas reais do instalador da i8.
+- **Status:** narração pronta (voz do Aleksey, Qwen3-TTS; pronúncia Elgin + dráiver). **Ainda faltam as telas reais do instalador v7.1.7** — o Short usa cenas genéricas e a captura da página, sem telas da i9.
 
 ## Trechos (um MP3 por trecho em `public/audio/voices/`)
 
