@@ -1,0 +1,42 @@
+{
+  "id": "usb-nao-reconhece",
+  "voicesDir": "public/audio/voices",
+  "voiceWords": "voice-words.json",
+  "gap": 0.26,
+  "tail": 1.3,
+  "maxDuration": 59.5,
+  "clips": [
+    {
+      "id": "hook",
+      "voice": "01_abertura.mp3"
+    },
+    {
+      "id": "teste",
+      "voice": "02_teste.mp3"
+    },
+    {
+      "id": "nada",
+      "voice": "03_nada.mp3"
+    },
+    {
+      "id": "desconhecido",
+      "voice": "04_desconhecido.mp3"
+    },
+    {
+      "id": "porta",
+      "voice": "05_porta.mp3"
+    },
+    {
+      "id": "energia",
+      "voice": "06_energia.mp3"
+    },
+    {
+      "id": "cta",
+      "voice": "09_fechamento.mp3"
+    }
+  ],
+  "sfx": {
+    "clicks": [],
+    "whooshes": []
+  }
+}

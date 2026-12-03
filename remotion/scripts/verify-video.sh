@@ -5,7 +5,7 @@ set -euo pipefail
 MP4="$1"; SLUG="$2"
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 KIND=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/meta.json'))['kind'])")
-if [ "$KIND" = long ]; then W=1920; H=1080; EXP=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/timeline.json'))['duration'])"); else W=1080; H=1920; EXP=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/short.timeline.json'))['duration'])"); fi
+if [ "$KIND" = long ]; then W=1920; H=1080; EXP=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/timeline.json'))['duration'])"); elif [ "$KIND" = long-def ]; then W=1920; H=1080; EXP=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/long.timeline.json'))['duration'])"); else W=1080; H=1920; EXP=$(python3 -c "import json;print(json.load(open('$ROOT/videos/$SLUG/short.timeline.json'))['duration'])"); fi
 read -r VW VH FPS <<<"$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate -of csv=p=0 "$MP4" | awk -F, '{split($3,a,"/"); print $1,$2,a[1]/a[2]}')"
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$MP4")
 HAS_AUDIO=$(ffprobe -v error -select_streams a:0 -show_entries stream=codec_name -of csv=p=0 "$MP4")

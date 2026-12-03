@@ -12,10 +12,26 @@ export type Clock = {
 
 const Ctx = createContext<Clock | null>(null);
 
+const norm = (s: string) =>
+  s
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]/g, '');
+
 export const makeClock = (timeline: ShortTimeline, sceneStartAbs: number): Clock => {
   const abs = (r: Ref) => {
     const c = timeline.clips.find((x) => x.id === r.c);
     if (!c) throw new Error(`clip desconhecido: ${r.c}`);
+    if (r.w) {
+      // palavra exata (sem acento/pontuação); com * no fim, vale como prefixo
+      const pre = r.w.endsWith('*');
+      const key = norm(r.w);
+      const hits = timeline.words.filter((x) => x.clip === r.c && (pre ? norm(x.word).startsWith(key) : norm(x.word) === key));
+      const hit = hits[(r.n ?? 1) - 1];
+      if (!hit) throw new Error(`palavra "${r.w}" (#${r.n ?? 1}) não encontrada no trecho ${r.c}`);
+      return hit.start + r.t;
+    }
     return c.start + (r.t - c.in);
   };
   return {
