@@ -8,7 +8,7 @@ Este é o **único** guia de pronúncia do repositório (ele juntou o antigo `pr
 - Modelo: Qwen3-TTS 1.7B Base, clonagem no modo **completo** (áudio mais texto da referência). O modo "somente timbre" foi reprovado: deixa a voz robótica.
 - A voz tem que manter a **dinâmica humana**, com ritmo um pouco rápido e natural. Na escolha das tomadas vale primeiro a naturalidade e o ritmo, depois a medição.
 - **Sotaque neutro/paranaense:** sem S chiado (estilo carioca/Portugal) e com vogais abertas onde cabem ("resólve", "pórta"). Isso se consegue com a referência certa e escolhendo a tomada, **não** com acentos no texto.
-- **Texto falado = texto normal.** Com a referência v2, palavras como "Windows", "porta", "resolve" e "USB" já saem certas sem acento nem troca de letra. Exemplo: o F1 do "ó" de porta/resolve fica entre 415 e 500 Hz, ou seja, aberto. A grafia "Uíndous" foi testada e ficou pior que "Windows".
+- **Texto falado = texto normal.** Com a referência v2, palavras como "Windows", "porta", "resolve" e "USB" já saem certas sem acento nem troca de letra. Exemplo: o F1 do "ó" de porta/resolve fica entre 415 e 500 Hz, ou seja, aberto. (Exceção posterior: em 04/12/2026 o Aleksey ouviu "Windows" com sotaque de Portugal e passou a valer **uíndols**; ver tabela.)
 - **Nada de acentuação ou troca de letras em massa.** Só se altera uma palavra pontual quando o Aleksey ouvir um erro, e só nas frases que têm essa palavra. (Quando se tentou em massa, saiu "dispositivós" e a voz ficou pior.)
 
 ## Alterações pontuais aprovadas (referência v2)
@@ -17,9 +17,10 @@ Este é o **único** guia de pronúncia do repositório (ele juntou o antigo `pr
 |---|---|---|
 | driver / drivers | **drá-iver / drá-ivers** | deve soar "Drá-i-ver": três sílabas, á aberto e tônico. Sem a grafia sai "draiver". Testamos também dráiver, drá iver, drá-i-ver, dráever e drá-i-vêr: "drá-iver" deu o á mais longo e aberto e manteve o "ver" no fim (drá-i-ver e drá-i-vêr viraram "dráivi") |
 | notebook / notebooks | **nôutibúqui / nôutibúquis** | 04/12/2026: com "nôutibuk" o Aleksey ainda ouviu sotaque de Portugal (K final engolido). "nôutibúqui" (vogal final explícita) deu oclusão do K (~110 ms) seguida de vogal final (~110 ms) em 6 sementes; "nôutibúque" saiu com vogal final mais curta (60–90 ms). Antes: "noubuk" sem grafia; "nôutibuks" = Portugal |
-| megas | **mégas** | 04/12/2026: "megas" soava Portugal (é fechado/átonas reduzidas). Só na frase em que aparece |
+| megas | **evitar** (frase reescrita: "É um arquivo pequeno.") | 04/12/2026: "megas" soou Portugal e "mégas" saiu nasal ("megãs"). Testadas mé-gas, mégass, mégaz, "méga s": nenhuma confirmada limpa; "mégaz" teve o F1 mais alto (menos nasal) e fica como plano B |
+| Windows | **uíndols** | 04/12/2026: "Windows" soava Portugal ("wind'sh"). O Aleksey fala "windols". Testadas uíndous e uíndols (3 sementes cada) em todas as frases; ficou uíndols. Legenda continua "Windows" |
 | Painel de Controle (só no longo, 2:24) | **Painel de Contrôle** | o "o" de "Controle" saía fechado ou puxado para Portugal. O `narracao-fish.txt` guarda "Controle"; o acento é só dica na hora de gerar |
-| hub | **râbi** (antes "râb") | **só nos pedaços em que a tomada engolia o "hub"** (aconteceu num pedaço da seção de energia do longo). Nos demais, "hub" normal |
+| hub | **râbi** (deve soar "râb", nunca "ubi") | **só nos pedaços em que a tomada engolia o "hub"** (aconteceu num pedaço da seção de energia do longo). Nos demais, "hub" normal |
 | USB | **USB** (normal) | com a referência v2 sai certo. A grafia **ú ésse bê** é o plano B (era necessária com a referência v1): use só se alguém ouvir "usb" errado |
 
 ## Evitar sotaque de Portugal (04/12/2026)
@@ -28,10 +29,13 @@ O português europeu (PE) **reduz ou engole as vogais átonas** e os finais de p
 
 Regras para o texto falado (só na palavra que o Aleksey ouvir errado, nunca em massa):
 1. **Estrangeirismo terminado em consoante** (book, hub, ping, zip, like…): escreva a vogal de apoio no fim: `nôutibúqui`, `râbi`. Sem isso o modelo tende a cortar a consoante, que é o traço de PE mais audível.
-2. **Vogal tônica que deve ser aberta** e sai fechada: acento agudo (`mégas`, `pórta`, `resólve`).
+2. **Vogal tônica que deve ser aberta** e sai fechada: acento agudo (`pórta`, `resólve`). Cuidado: em `mégas` o acento não resolveu (saiu nasal, "megãs").
 3. **"e" átono entre consoantes** que some: confira a palavra no Whisper e na energia; se encurtar, gere mais sementes antes de mexer na grafia.
 4. Conferir: Whisper (palavra certa) **e** a medida do fim da palavra (`parselmouth`): oclusão curta (80–150 ms) seguida de trecho vozeado (≥ 80 ms) = consoante + vogal final presentes.
 5. Sempre mandar a frase corrigida para o Aleksey ouvir antes de publicar.
+6. **Emenda em vez de regravar tudo:** quando só uma palavra da frase está errada e o resto foi aprovado, corte a take aprovada num silêncio (energia < -60 dB) antes da palavra e cole a parte nova a partir do silêncio equivalente da outra take (07_porta: notebook aprovado + "sem hub" novo). Confirmar com Whisper.
+7. **Palavra que não sai limpa** em nenhuma grafia: reescreva a frase sem ela (ex.: "três megas" → "É um arquivo pequeno.") e ajuste a legenda.
+8. **Nome em inglês terminado em "-ows"** (Windows): escreva como o brasileiro fala, `uíndols` (í forte, final "dols"), para não sair o "wind-sh" de Portugal.
 
 Fontes: Instituto Camões, "A Pronúncia do Português Europeu"; Wikipédia, "Fonologia da língua portuguesa"; linguagem.pt, "Diferenças entre o PE e o PB".
 
