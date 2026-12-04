@@ -1,0 +1,76 @@
+{
+  "id": "elgin-i8",
+  "voicesDir": "public/audio/voices",
+  "voiceWords": "voice-words.json",
+  "gap": 0.5,
+  "tail": 2.0,
+  "maxDuration": 600,
+  "timelineOut": "long.timeline.json",
+  "audioOut": "long-elgin-i8.m4a",
+  "clips": [
+    {
+      "id": "abertura",
+      "voice": "01_abertura.mp3"
+    },
+    {
+      "id": "modelo",
+      "voice": "02_modelo.mp3"
+    },
+    {
+      "id": "baixar",
+      "voice": "03_baixar.mp3"
+    },
+    {
+      "id": "extrair",
+      "voice": "04_extrair.mp3"
+    },
+    {
+      "id": "assistente",
+      "voice": "05_assistente.mp3"
+    },
+    {
+      "id": "config",
+      "voice": "06_config.mp3"
+    },
+    {
+      "id": "porta",
+      "voice": "07_porta.mp3"
+    },
+    {
+      "id": "instalar",
+      "voice": "08_instalar.mp3"
+    },
+    {
+      "id": "teste",
+      "voice": "09_teste.mp3"
+    },
+    {
+      "id": "autoteste",
+      "voice": "10_autoteste.mp3"
+    },
+    {
+      "id": "papel",
+      "voice": "11_papel.mp3"
+    },
+    {
+      "id": "problemas",
+      "voice": "12_problemas.mp3"
+    },
+    {
+      "id": "sistema",
+      "voice": "13_sistema.mp3"
+    },
+    {
+      "id": "resumo",
+      "voice": "14_resumo.mp3"
+    },
+    {
+      "id": "fechamento",
+      "voice": "15_fechamento.mp3"
+    }
+  ],
+  "sfx": {
+    "clicks": [],
+    "whooshes": []
+  }
+}

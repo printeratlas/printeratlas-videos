@@ -1,0 +1,44 @@
+[01_abertura.mp3]
+Sua Eujim i oito não imprime no Windows? Neste vídeo, você vai instalar o drá-iver oficial do jeito certo, configurar a porta USB e imprimir a página de teste. E, se mesmo assim não imprimir, você vai saber onde procurar o problema.
+
+[02_modelo.mp3]
+Antes de tudo, confira na etiqueta da impressora se o modelo é mesmo a i oito. A i nove e a i sete Plus parecem com ela, mas usam outros pacotes, e misturar drá-iver de modelo é uma causa comum de impressora que não imprime. A i oito tem USB, rede e serial. Aqui vamos instalar pelo USB, que é o jeito mais comum no caixa.
+
+[03_baixar.mp3]
+Entre na página da Eujim i oito no Printer Atlas, o link está na descrição, e clique em Baixar drá-iver Windows. É o pacote oficial da Eujim para a i oito, versão sete ponto um ponto sete, com pouco mais de três megas.
+
+[04_extrair.mp3]
+Na pasta Downloads, clique com o botão direito no arquivo zip e escolha Extrair tudo. Dentro dele vem um único instalador, com a versão sete ponto dezessete no nome. É a mesma versão sete ponto um ponto sete, só escrita de outro jeito. Não rode o instalador de dentro do zip: extraia primeiro.
+
+[05_assistente.mp3]
+Agora clique com o botão direito no instalador e escolha Executar como administrador. Se o Windows pedir permissão, clique em Sim. O assistente é em inglês, mas é simples. Na licença, marque a opção de aceitar e clique em Next. Deixe a pasta de instalação como está e clique em Next de novo. O atalho na área de trabalho é opcional: clique em Next e depois em Install. No final, deixe a caixinha do configurador marcada e clique em Finish.
+
+[06_config.mp3]
+Aí abre a janela de configuração da instalação. É nela que o drá-iver é instalado de verdade. Em sistema, ele já marca o Windows dez. No Windows onze, deixe assim mesmo, porque a lista vai só até o dez. Na interface, deixe USB. Na série da impressora, marque Eujim i oito. Essa opção vem desmarcada, então não esqueça. E, se ela for a única impressora do caixa, marque também a opção de impressora padrão.
+
+[07_porta.mp3]
+Antes de instalar, ligue a i oito e conecte o cabo USB. Use uma porta de trás do computador, ou direto no nôutibuk, sem hub e sem extensão. Aí clique no botão da esquerda, que confere a porta USB. Se aparecer o aviso de que nenhuma impressora USB foi encontrada, o Windows não está vendo a i oito. Confira se ela está ligada, troque o cabo ou a porta e confira de novo, antes de seguir.
+
+[08_instalar.mp3]
+Com a impressora encontrada, clique no botão do meio, de instalar agora. Quando aparecer a mensagem de sucesso, o drá-iver está instalado. Ele ainda pergunta se você quer configurar a impressora agora. Pode responder que não, porque o teste a gente faz direto pelo Windows.
+
+[09_teste.mp3]
+Abra as Configurações do Windows, Bluetooth e dispositivos, e Impressoras e scanners. A impressora aparece com o nome Eujim i oito. Clique nela e escolha Imprimir uma página de teste. No Windows dez, o caminho é Configurações, Dispositivos, Impressoras e scanners. Se a página saiu, está pronto. Agora é só escolher essa mesma impressora no sistema do caixa.
+
+[10_autoteste.mp3]
+E se não imprimiu? Primeiro, descubra se o problema está na impressora ou no computador, com o autoteste. Desligue a i oito, segure o botão amarelo de avanço e ligue. Solte depois de uns dois segundos. Se o autoteste sair, a impressora está boa, e o problema está no drá-iver, no cabo, na porta ou no sistema. O autoteste também mostra o endereço i pê, que você vai usar se ligar a i oito na rede.
+
+[11_papel.mp3]
+Se o papel saiu em branco, o mais comum é a bobina invertida. O lado térmico tem que ficar virado para você quando coloca o papel, e a i oito usa bobina de oitenta milímetros. Para saber qual é o lado térmico, risque o papel com a unha: o lado que escurece é o que imprime.
+
+[12_problemas.mp3]
+Se o Windows não achar a i oito no USB, troque o cabo e a porta, sempre sem hub. Se ela imprimia e parou depois que você trocou o cabo de porta, abra as Propriedades da impressora, aba Portas, e marque a porta USB nova, geralmente a de número maior, como USB zero zero dois. Tenho um vídeo só sobre isso no canal. E não instale o drá-iver da i nove ou da i sete Plus para tentar resolver. Se já instalou, remova a impressora errada e deixe só a Eujim i oito.
+
+[13_sistema.mp3]
+Se a página de teste sai, mas o sistema do caixa não imprime, o problema está na configuração do sistema. Veja se ele está mandando para a impressora Eujim i oito, e não para outra impressora ou uma porta antiga. Se o sistema usa porta cóm ou imprime pela rede, na página da i oito no Printer Atlas tem o passo a passo de rede, com i pê fixo e teste de ping, e também o da serial.
+
+[14_resumo.mp3]
+Resumindo: baixe o drá-iver sete ponto um ponto sete da i oito, extraia o zip, execute como administrador, marque Eujim i oito na configuração, confira a porta USB, instale e imprima a página de teste.
+
+[15_fechamento.mp3]
+O link do drá-iver e o guia completo estão no site printer atlas ponto com. Se esse vídeo ajudou, deixe o seu like e se inscreva no canal.
