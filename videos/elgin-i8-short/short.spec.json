@@ -1,25 +1,42 @@
 {
   "id": "elgin-i8",
-  "_nota": "Hook = só a 1ª frase (até 'Windows 11?'). CTA = a partir de 'O guia completo'. Clique só no botão real da página (sem telas do instalador da i9).",
   "voicesDir": "public/audio/voices",
   "voiceWords": "voice-words.json",
   "gap": 0.26,
   "tail": 1.3,
+  "maxDuration": 59.5,
   "clips": [
-    {"id": "hook", "voice": "01_abertura.mp3", "in": 0, "out": 3.1},
-    {"id": "aviso", "voice": "02_passo1.mp3"},
-    {"id": "baixar", "voice": "03_passo2.mp3"},
-    {"id": "extrair", "voice": "04_passo3.mp3"},
-    {"id": "admin", "voice": "05_passo4.mp3"},
-    {"id": "usb", "voice": "06_passo5.mp3"},
-    {"id": "cta", "voice": "09_fechamento.mp3", "in": 1.05, "out": 4.045}
+    {
+      "id": "hook",
+      "voice": "01_abertura.mp3"
+    },
+    {
+      "id": "baixar",
+      "voice": "02_baixar.mp3"
+    },
+    {
+      "id": "instalar",
+      "voice": "03_instalar.mp3"
+    },
+    {
+      "id": "config",
+      "voice": "04_config.mp3"
+    },
+    {
+      "id": "porta",
+      "voice": "05_porta.mp3"
+    },
+    {
+      "id": "teste",
+      "voice": "06_teste.mp3"
+    },
+    {
+      "id": "cta",
+      "voice": "09_fechamento.mp3"
+    }
   ],
   "sfx": {
-    "clicks": [
-      {"clip": "baixar", "t": 3.6},
-      {"clip": "admin", "t": 1.3},
-      {"clip": "admin", "t": 3.9}
-    ],
+    "clicks": [],
     "whooshes": []
   }
 }
