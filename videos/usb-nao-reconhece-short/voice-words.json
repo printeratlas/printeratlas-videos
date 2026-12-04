@@ -1,6 +1,6 @@
 {
  "01_abertura.mp3": {
-  "duration": 6.179,
+  "duration": 6.589,
   "whisper": "Impressora USB não é reconhecida no Windows. Faça este teste antes de reinstalar o driver.",
   "words": [
    {
@@ -11,11 +11,11 @@
    {
     "word": "USB",
     "start": 0.9,
-    "end": 1.42
+    "end": 1.48
    },
    {
     "word": "não",
-    "start": 1.42,
+    "start": 1.48,
     "end": 1.86
    },
    {
@@ -41,42 +41,42 @@
    {
     "word": "Faça",
     "start": 3.76,
-    "end": 4.02
+    "end": 4.04
    },
    {
     "word": "este",
-    "start": 4.02,
+    "start": 4.04,
     "end": 4.26
    },
    {
     "word": "teste",
     "start": 4.26,
-    "end": 4.66
+    "end": 4.72
    },
    {
     "word": "antes",
-    "start": 4.66,
-    "end": 5.08
+    "start": 4.72,
+    "end": 5.16
    },
    {
     "word": "de",
-    "start": 5.08,
-    "end": 5.2
+    "start": 5.16,
+    "end": 5.32
    },
    {
     "word": "reinstalar",
-    "start": 5.2,
-    "end": 5.64
+    "start": 5.32,
+    "end": 5.88
    },
    {
     "word": "o",
-    "start": 5.64,
-    "end": 5.72
+    "start": 5.88,
+    "end": 6.04
    },
    {
     "word": "driver.",
-    "start": 5.72,
-    "end": 6.02
+    "start": 6.04,
+    "end": 6.4
    }
   ]
  },
@@ -253,7 +253,7 @@
   ]
  },
  "04_desconhecido.mp3": {
-  "duration": 7.672,
+  "duration": 8.017,
   "whisper": "Se aparece dispositivo USB desconhecido, desligue tudo. Ligue a impressora e só depois o cabo. Driver não resolve isso.",
   "words": [
    {
@@ -279,7 +279,7 @@
    {
     "word": "desconhecido,",
     "start": 1.82,
-    "end": 2.66
+    "end": 2.68
    },
    {
     "word": "desligue",
@@ -289,7 +289,7 @@
    {
     "word": "tudo,",
     "start": 3.26,
-    "end": 3.78
+    "end": 3.76
    },
    {
     "word": "ligue",
@@ -304,11 +304,11 @@
    {
     "word": "impressora",
     "start": 4.46,
-    "end": 4.94
+    "end": 4.96
    },
    {
     "word": "e",
-    "start": 4.94,
+    "start": 4.96,
     "end": 5.22
    },
    {
@@ -333,23 +333,23 @@
    },
    {
     "word": "Driver",
-    "start": 6.38,
-    "end": 6.68
-   },
-   {
-    "word": "não",
-    "start": 6.68,
+    "start": 6.46,
     "end": 6.94
    },
    {
-    "word": "resolve",
+    "word": "não",
     "start": 6.94,
-    "end": 7.24
+    "end": 7.3
+   },
+   {
+    "word": "resolve",
+    "start": 7.3,
+    "end": 7.66
    },
    {
     "word": "isso.",
-    "start": 7.24,
-    "end": 7.62
+    "start": 7.66,
+    "end": 8.02
    }
   ]
  },
