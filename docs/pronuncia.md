@@ -1,47 +1,41 @@
 # Guia de pronúncia da narração (voz clonada, Qwen3-TTS)
 
-## Regra principal (decisão do Aleksey, 03/12/2026)
+## Configuração padrão (decisão do Aleksey, 03/12/2026)
 
-- A voz tem que manter a **dinâmica humana**, com ritmo um pouco rápido e natural. Por isso a clonagem é no modo **completo**: áudio de referência mais o texto da referência.
-- **Nada de acentuação ou troca de letras em massa.** O texto falado usa a grafia normal do português. Testamos acentuar tudo e trocar todo S de fim de sílaba por "ss", e o resultado ficou artificial ("dispositivós").
-- Só se altera uma palavra **pontual** quando o Aleksey ouvir um erro, e só nas frases que têm essa palavra.
-- Na escolha das tomadas vale primeiro a naturalidade e o ritmo, com duração próxima da versão aprovada. A medição vem depois.
+- **Referência padrão: v2.** É a gravação nova do Aleksey, lendo um texto sobre impressora USB, de onde sai o trecho contínuo `referencia_aleksey_v2_trecho` (30,7 s), com a transcrição corrigida à mão como texto da referência. O trecho tem "resolver", "USB", "Windows", "porta", "dispositivo" e "driver". O áudio fica **fora do repositório** e nunca é commitado.
+- Modelo: Qwen3-TTS 1.7B Base, clonagem no modo **completo** (áudio mais texto da referência). O modo "somente timbre" foi reprovado porque deixa a voz robótica.
+- A voz tem que manter a **dinâmica humana**, com ritmo um pouco rápido e natural. Na escolha das tomadas vale primeiro a naturalidade e o ritmo, depois a medição.
+- **Texto falado = texto normal.** Com a referência v2, palavras como "Windows", "porta", "resolve" e "USB" já saem certas sem acento nem troca de letra. Exemplo: o F1 do "ó" de porta/resolve fica entre 415 e 500 Hz, ou seja, aberto. A grafia "Uíndous" foi testada e ficou pior que "Windows".
+- **Nada de acentuação ou troca de letras em massa.** Só se altera uma palavra pontual quando o Aleksey ouvir um erro, e só nas frases que têm essa palavra.
 
-## Alterações pontuais aprovadas
+## Alterações pontuais aprovadas (referência v2)
 
 | palavra | texto falado | motivo |
 |---|---|---|
-| resolve | resólve | saía com o fechado |
-| porta / portas | pórta / pórtas | saía com o fechado |
-| USB | ú ésse bê | soletrado em português, com o "é" de "ésse" aberto |
-| solta | sólta | saía com o fechado (regra pronta, ainda não usada) |
+| driver / drivers | **drá-iver / drá-ivers** | deve soar "Drá-i-ver": três sílabas, á aberto e tônico. Sem a grafia sai "draiver". Também testamos dráiver, drá iver, drá-i-ver, dráever e drá-i-vêr: "drá-iver" deu o á mais longo e aberto e manteve o "ver" no fim (drá-i-ver e drá-i-vêr viraram "dráivi"). |
 
-## Termos estrangeiros e siglas (só a pronúncia, a palavra não muda)
+## Siglas e números (só a forma falada, a legenda não muda)
 
-| texto | falado |
+| legenda | falado |
 |---|---|
-| driver / drivers | dráiver / dráivers |
-| Spooler | spúler |
-| hub (Hub USB raiz) | râb (râb ú ésse bê raiz) |
-| printeratlas.com / PrinterAtlas | printer atlas ponto com / Printer Atlas |
-| USB001 / USB002 | ú ésse bê zero zero um / dois |
 | PDV | pê dê vê |
-| COM, COM3, COM7 / COM e LPT | cóm, cóm três, cóm sete / cóm e éle pê tê |
-| Epson / Bematech | Épson / Bematéc |
+| COM, COM3, COM7 / Portas COM e LPT | cóm, cóm três, cóm sete / Portas cóm e éle pê tê |
+| USB001 / USB002 | USB zero zero um / USB zero zero dois |
 | TM-T20 / TM-T20II | tê eme tê vinte / tê eme tê vinte dois |
-| MP-4200 TH / HS | ême pê quarenta e dois zero zero tê agá / agá ésse |
-| System32 | sístem trinta e dois |
-| scanners / like | escâners / láique |
+| MP-4200 TH / HS | ême pê quarenta e dois zero zero, tê agá / agá ésse |
+| System32 | System trinta e dois |
 | tipo A para B | tipo á para bê |
+| printeratlas.com / PrinterAtlas | printer atlas ponto com / Printer Atlas |
+
+Ficam com a grafia normal: Spooler, hub, Epson, Bematech, scanners e like. Se o Aleksey ouvir algum deles errado, entra na tabela de alterações pontuais.
 
 ## Legenda = fala
 
-- A legenda mostra a grafia correta e tem as **mesmas palavras, na mesma ordem**, do que é falado. Nunca trocar uma palavra só no áudio (exemplo errado: legenda "Faça", fala "Faz").
-- Depois de gerar, rodar `remotion/scripts/voice_words.py`, que usa o whisper para alinhar palavra a palavra, e comparar legenda com transcrição trecho a trecho. Se uma palavra foi trocada ou engolida, regerar o trecho com outra semente.
-- Diferenças só de grafia ficam como estão: "USB 001", "printer atlas .com", "os puller" para "o spúler", "conserta" para "COM certa".
+- A legenda mostra a grafia correta e tem as **mesmas palavras, na mesma ordem**, do que é falado. Nunca trocar uma palavra só no áudio.
+- Depois de gerar, alinhar com o whisper (`remotion/scripts/voice_words.py`) e comparar legenda com transcrição trecho a trecho. Se uma palavra foi trocada ou engolida, regerar o trecho com outra semente.
+- Diferenças só de grafia ficam como estão: "os pullers" para "o Spooler", "printeratlas .com", "USB 001".
 
-## Histórico das medições (para referência)
+## Histórico
 
-- A altura do S foi medida em kHz: S sibilante fica perto de 5 kHz, S chiado perto de 3 kHz. O F1 é o formante que separa vogal aberta de fechada: ó aberto tem F1 maior.
-- No modo "somente timbre", sem o texto da referência, o S chiava menos (≈ 4 a 4,5 kHz contra 3,1 a 3,3 kHz) e o ó abria mais (F1 de "pórta" ≈ 430 a 500 Hz contra ≈ 346 Hz do controle fechado "pôrta").
-- Mas nesse modo a fala ficou lenta e sem dinâmica, e o Aleksey preferiu a naturalidade do modo completo.
+- Referência v1, de 14 s com texto bíblico: precisava de grafias como resólve, pórta e ú ésse bê para abrir as vogais. Foi substituída pela v2.
+- O F1 é o formante que separa vogal aberta de fechada: ó aberto tem F1 maior (cerca de 450 a 550 Hz). Com a v1 o ó saía fechado (cerca de 350 Hz).

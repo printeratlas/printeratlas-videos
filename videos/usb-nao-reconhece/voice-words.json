@@ -1,4798 +1,4798 @@
 {
  "01_abertura.mp3": {
-  "duration": 23.859,
-  "whisper": "Sua impressora USB não é reconhecida no Windows? Neste vídeo você vai descobrir a causa em vez de re -instalar o driver no escuro. Vamos seguir uma ordem lógica. Primeiro um teste que mostra onde está o problema. Depois a parte física, a energia do USB, o driver, a porta da impressora e os puller. No final tem dicas para as impressoras térmicas de PDV.",
+  "duration": 24.126,
+  "whisper": "Sua impressora USB não é reconhecida no Windows. Neste vídeo você vai descobrir a causa, em vez de reinstalar o driver no escuro. Vamos seguir uma ordem lógica, primeiro um teste que mostra onde está o problema, depois a parte física, a energia do USB, o driver, a porta da impressora e o spooler. No final, tem dicas para as impressoras térmicas de PDV.",
   "words": [
    {
     "word": "Sua",
     "start": 0,
-    "end": 0.54
-   },
-   {
-    "word": "impressora",
-    "start": 0.54,
-    "end": 0.94
-   },
-   {
-    "word": "USB",
-    "start": 0.94,
-    "end": 1.5
-   },
-   {
-    "word": "não",
-    "start": 1.5,
-    "end": 1.9
-   },
-   {
-    "word": "é",
-    "start": 1.9,
-    "end": 2.06
-   },
-   {
-    "word": "reconhecida",
-    "start": 2.06,
-    "end": 2.48
-   },
-   {
-    "word": "no",
-    "start": 2.48,
-    "end": 2.64
-   },
-   {
-    "word": "Windows?",
-    "start": 2.64,
-    "end": 3.22
-   },
-   {
-    "word": "Neste",
-    "start": 4.58,
-    "end": 4.82
-   },
-   {
-    "word": "vídeo,",
-    "start": 4.82,
-    "end": 5.06
-   },
-   {
-    "word": "você",
-    "start": 5.06,
-    "end": 5.3
-   },
-   {
-    "word": "vai",
-    "start": 5.3,
-    "end": 5.52
-   },
-   {
-    "word": "descobrir",
-    "start": 5.52,
-    "end": 5.86
-   },
-   {
-    "word": "a",
-    "start": 5.86,
-    "end": 6.08
-   },
-   {
-    "word": "causa,",
-    "start": 6.08,
-    "end": 6.44
-   },
-   {
-    "word": "em",
-    "start": 6.44,
-    "end": 6.78
-   },
-   {
-    "word": "vez",
-    "start": 6.78,
-    "end": 6.92
-   },
-   {
-    "word": "de",
-    "start": 6.92,
-    "end": 7.04
-   },
-   {
-    "word": "reinstalar",
-    "start": 7.04,
-    "end": 7.16
-   },
-   {
-    "word": "o",
-    "start": 7.5,
-    "end": 7.66
-   },
-   {
-    "word": "driver",
-    "start": 7.66,
-    "end": 7.94
-   },
-   {
-    "word": "no",
-    "start": 7.94,
-    "end": 8.22
-   },
-   {
-    "word": "escuro.",
-    "start": 8.22,
-    "end": 8.86
-   },
-   {
-    "word": "Vamos",
-    "start": 9.46,
-    "end": 9.58
-   },
-   {
-    "word": "seguir",
-    "start": 9.58,
-    "end": 9.9
-   },
-   {
-    "word": "uma",
-    "start": 9.9,
-    "end": 10.1
-   },
-   {
-    "word": "ordem",
-    "start": 10.1,
-    "end": 10.42
-   },
-   {
-    "word": "lógica:",
-    "start": 10.42,
-    "end": 10.98
-   },
-   {
-    "word": "primeiro,",
-    "start": 11.28,
-    "end": 11.66
-   },
-   {
-    "word": "um",
-    "start": 11.66,
-    "end": 11.92
-   },
-   {
-    "word": "teste",
-    "start": 11.92,
-    "end": 12.24
-   },
-   {
-    "word": "que",
-    "start": 12.24,
-    "end": 12.5
-   },
-   {
-    "word": "mostra",
-    "start": 12.5,
-    "end": 12.82
-   },
-   {
-    "word": "onde",
-    "start": 12.82,
-    "end": 13.04
-   },
-   {
-    "word": "está",
-    "start": 13.04,
-    "end": 13.22
-   },
-   {
-    "word": "o",
-    "start": 13.22,
-    "end": 13.48
-   },
-   {
-    "word": "problema.",
-    "start": 13.48,
-    "end": 13.84
-   },
-   {
-    "word": "Depois,",
-    "start": 14.28,
-    "end": 14.82
-   },
-   {
-    "word": "a",
-    "start": 14.82,
-    "end": 15.06
-   },
-   {
-    "word": "parte",
-    "start": 15.06,
-    "end": 15.4
-   },
-   {
-    "word": "física,",
-    "start": 15.4,
-    "end": 15.76
-   },
-   {
-    "word": "a",
-    "start": 15.9,
-    "end": 15.98
-   },
-   {
-    "word": "energia",
-    "start": 15.96,
-    "end": 16.28
-   },
-   {
-    "word": "do",
-    "start": 16.28,
-    "end": 16.5
-   },
-   {
-    "word": "USB,",
-    "start": 16.5,
-    "end": 17.0
-   },
-   {
-    "word": "o",
-    "start": 17.3,
-    "end": 17.4
-   },
-   {
-    "word": "driver,",
-    "start": 17.4,
-    "end": 17.84
-   },
-   {
-    "word": "a",
-    "start": 18.12,
-    "end": 18.22
-   },
-   {
-    "word": "porta",
-    "start": 18.22,
-    "end": 18.42
-   },
-   {
-    "word": "da",
-    "start": 18.42,
-    "end": 18.64
-   },
-   {
-    "word": "impressora",
-    "start": 18.64,
-    "end": 19.18
-   },
-   {
-    "word": "e",
-    "start": 19.18,
-    "end": 19.34
-   },
-   {
-    "word": "o",
-    "start": 19.34,
-    "end": 19.56
-   },
-   {
-    "word": "spooler.",
-    "start": 19.56,
-    "end": 20.22
-   },
-   {
-    "word": "No",
-    "start": 20.46,
-    "end": 20.6
-   },
-   {
-    "word": "final,",
-    "start": 20.6,
-    "end": 20.84
-   },
-   {
-    "word": "tem",
-    "start": 20.84,
-    "end": 21.12
-   },
-   {
-    "word": "dicas",
-    "start": 21.12,
-    "end": 21.48
-   },
-   {
-    "word": "para",
-    "start": 21.48,
-    "end": 21.72
-   },
-   {
-    "word": "as",
-    "start": 21.72,
-    "end": 21.88
-   },
-   {
-    "word": "impressoras",
-    "start": 21.88,
-    "end": 22.3
-   },
-   {
-    "word": "térmicas",
-    "start": 22.3,
-    "end": 22.8
-   },
-   {
-    "word": "de",
-    "start": 22.8,
-    "end": 23.14
-   },
-   {
-    "word": "PDV.",
-    "start": 23.14,
-    "end": 23.76
-   }
-  ]
- },
- "02_teste.mp3": {
-  "duration": 38.388,
-  "whisper": "Comece pelo teste decisivo. Clique com o botão direito no menu Iniciar e abra o gerenciador de dispositivos. Deixe a janela aberta, desconecte o cabo USB da impressora, espere uns 5 segundos e conecte de novo. Observe o que muda na lista. Se nada muda, o Windows nem percebeu a impressora. E o problema é físico. Se aparece dispositivo USB desconhecido, ele não percebeu, mas não consegue conversar com ela. E se a impressora aparece em filas de impressão ou em portas com e LPT, o USB está funcionando, e o problema é de driver, de porta ou de fila.",
-  "words": [
-   {
-    "word": "Comece",
-    "start": 0,
-    "end": 0.76
-   },
-   {
-    "word": "pelo",
-    "start": 0.76,
-    "end": 1.04
-   },
-   {
-    "word": "teste",
-    "start": 1.04,
-    "end": 1.56
-   },
-   {
-    "word": "decisivo.",
-    "start": 1.56,
-    "end": 2.64
-   },
-   {
-    "word": "Clique",
-    "start": 2.9,
-    "end": 3.12
-   },
-   {
-    "word": "com",
-    "start": 3.12,
-    "end": 3.32
-   },
-   {
-    "word": "o",
-    "start": 3.32,
-    "end": 3.4
-   },
-   {
-    "word": "botão",
-    "start": 3.32,
-    "end": 3.68
-   },
-   {
-    "word": "direito",
-    "start": 3.68,
-    "end": 4.0
-   },
-   {
-    "word": "no",
-    "start": 4.0,
-    "end": 4.14
-   },
-   {
-    "word": "menu",
-    "start": 4.14,
-    "end": 4.4
-   },
-   {
-    "word": "Iniciar",
-    "start": 4.4,
-    "end": 4.98
-   },
-   {
-    "word": "e",
-    "start": 4.98,
-    "end": 5.2
-   },
-   {
-    "word": "abra",
-    "start": 5.2,
-    "end": 5.4
-   },
-   {
-    "word": "o",
-    "start": 5.4,
-    "end": 5.58
-   },
-   {
-    "word": "Gerenciador",
-    "start": 5.58,
-    "end": 6.16
-   },
-   {
-    "word": "de",
-    "start": 6.16,
-    "end": 6.46
-   },
-   {
-    "word": "Dispositivos.",
-    "start": 6.46,
-    "end": 7.62
-   },
-   {
-    "word": "Deixe",
-    "start": 8.1,
-    "end": 8.3
-   },
-   {
-    "word": "a",
-    "start": 8.3,
-    "end": 8.44
-   },
-   {
-    "word": "janela",
-    "start": 8.44,
-    "end": 8.78
-   },
-   {
-    "word": "aberta,",
-    "start": 8.78,
-    "end": 9.28
-   },
-   {
-    "word": "desconecte",
-    "start": 9.52,
-    "end": 9.92
-   },
-   {
-    "word": "o",
-    "start": 9.92,
-    "end": 10.1
-   },
-   {
-    "word": "cabo",
-    "start": 10.1,
-    "end": 10.32
-   },
-   {
-    "word": "USB",
-    "start": 10.32,
-    "end": 11.0
-   },
-   {
-    "word": "da",
-    "start": 11.0,
-    "end": 11.28
-   },
-   {
-    "word": "impressora,",
-    "start": 11.28,
-    "end": 11.84
-   },
-   {
-    "word": "espere",
-    "start": 12.4,
-    "end": 12.6
-   },
-   {
-    "word": "uns",
-    "start": 12.6,
-    "end": 12.82
-   },
-   {
-    "word": "cinco",
-    "start": 12.82,
-    "end": 13.06
-   },
-   {
-    "word": "segundos",
-    "start": 13.06,
-    "end": 13.5
-   },
-   {
-    "word": "e",
-    "start": 13.5,
-    "end": 13.76
-   },
-   {
-    "word": "conecte",
-    "start": 13.76,
-    "end": 14.18
-   },
-   {
-    "word": "de",
-    "start": 14.18,
-    "end": 14.38
-   },
-   {
-    "word": "novo.",
-    "start": 14.38,
-    "end": 14.7
-   },
-   {
-    "word": "Observe",
-    "start": 15.3,
-    "end": 15.68
-   },
-   {
-    "word": "o",
-    "start": 15.68,
-    "end": 15.78
-   },
-   {
-    "word": "que",
-    "start": 15.78,
-    "end": 16.02
-   },
-   {
-    "word": "muda",
-    "start": 16.02,
-    "end": 16.22
-   },
-   {
-    "word": "na",
-    "start": 16.22,
-    "end": 16.38
-   },
-   {
-    "word": "lista.",
-    "start": 16.38,
-    "end": 16.78
-   },
-   {
-    "word": "Se",
-    "start": 17.4,
-    "end": 17.58
-   },
-   {
-    "word": "nada",
-    "start": 17.58,
-    "end": 17.82
-   },
-   {
-    "word": "muda,",
-    "start": 17.82,
-    "end": 18.22
-   },
-   {
-    "word": "o",
-    "start": 18.36,
-    "end": 18.5
-   },
-   {
-    "word": "Windows",
-    "start": 18.5,
-    "end": 18.78
-   },
-   {
-    "word": "nem",
-    "start": 18.78,
-    "end": 19.22
-   },
-   {
-    "word": "percebeu",
-    "start": 19.22,
-    "end": 19.7
-   },
-   {
-    "word": "a",
-    "start": 19.7,
-    "end": 19.86
-   },
-   {
-    "word": "impressora,",
-    "start": 19.86,
-    "end": 20.38
-   },
-   {
-    "word": "e",
-    "start": 20.74,
-    "end": 20.84
-   },
-   {
-    "word": "o",
-    "start": 20.84,
-    "end": 21.04
-   },
-   {
-    "word": "problema",
-    "start": 21.04,
-    "end": 21.28
-   },
-   {
-    "word": "é",
-    "start": 21.28,
-    "end": 21.54
-   },
-   {
-    "word": "físico.",
-    "start": 21.54,
-    "end": 22.02
-   },
-   {
-    "word": "Se",
-    "start": 22.46,
-    "end": 22.68
-   },
-   {
-    "word": "aparece",
-    "start": 22.68,
-    "end": 23.08
-   },
-   {
-    "word": "Dispositivo",
-    "start": 23.08,
-    "end": 23.92
-   },
-   {
-    "word": "USB",
-    "start": 23.92,
-    "end": 24.58
-   },
-   {
-    "word": "desconhecido,",
-    "start": 24.58,
-    "end": 25.4
-   },
-   {
-    "word": "ele",
-    "start": 25.66,
-    "end": 25.94
-   },
-   {
-    "word": "percebeu,",
-    "start": 25.94,
-    "end": 26.66
-   },
-   {
-    "word": "mas",
-    "start": 26.72,
-    "end": 26.92
-   },
-   {
-    "word": "não",
-    "start": 26.92,
-    "end": 27.16
-   },
-   {
-    "word": "consegue",
-    "start": 27.16,
-    "end": 27.56
-   },
-   {
-    "word": "conversar",
-    "start": 27.56,
-    "end": 28.22
-   },
-   {
-    "word": "com",
-    "start": 28.22,
-    "end": 28.46
-   },
-   {
-    "word": "ela.",
-    "start": 28.46,
-    "end": 28.84
-   },
-   {
-    "word": "E",
-    "start": 29.34,
-    "end": 29.46
-   },
-   {
-    "word": "se",
-    "start": 29.46,
-    "end": 29.58
-   },
-   {
-    "word": "a",
-    "start": 29.58,
-    "end": 29.7
-   },
-   {
-    "word": "impressora",
-    "start": 29.7,
-    "end": 30.06
-   },
-   {
-    "word": "aparece",
-    "start": 30.06,
-    "end": 30.44
-   },
-   {
-    "word": "em",
-    "start": 30.44,
-    "end": 30.62
-   },
-   {
-    "word": "Filas",
-    "start": 30.62,
-    "end": 30.9
-   },
-   {
-    "word": "de",
-    "start": 30.9,
-    "end": 31.06
-   },
-   {
-    "word": "impressão",
-    "start": 31.06,
-    "end": 31.48
-   },
-   {
-    "word": "ou",
-    "start": 31.48,
-    "end": 31.64
-   },
-   {
-    "word": "em",
-    "start": 31.64,
-    "end": 31.74
-   },
-   {
-    "word": "Portas",
-    "start": 31.74,
-    "end": 32.14
-   },
-   {
-    "word": "COM",
-    "start": 32.14,
-    "end": 32.32
-   },
-   {
-    "word": "e",
-    "start": 32.32,
-    "end": 32.48
-   },
-   {
-    "word": "LPT,",
-    "start": 32.48,
-    "end": 33.2
-   },
-   {
-    "word": "o",
-    "start": 33.42,
-    "end": 33.6
-   },
-   {
-    "word": "USB",
-    "start": 33.6,
-    "end": 34.18
-   },
-   {
-    "word": "está",
-    "start": 34.18,
-    "end": 34.46
-   },
-   {
-    "word": "funcionando,",
-    "start": 34.46,
-    "end": 35.26
-   },
-   {
-    "word": "e",
-    "start": 35.56,
-    "end": 35.64
-   },
-   {
-    "word": "o",
-    "start": 35.62,
-    "end": 35.76
-   },
-   {
-    "word": "problema",
-    "start": 35.76,
-    "end": 36.1
-   },
-   {
-    "word": "é",
-    "start": 36.1,
-    "end": 36.26
-   },
-   {
-    "word": "de",
-    "start": 36.26,
-    "end": 36.46
-   },
-   {
-    "word": "driver,",
-    "start": 36.46,
-    "end": 36.9
-   },
-   {
-    "word": "de",
-    "start": 37.2,
-    "end": 37.36
-   },
-   {
-    "word": "porta",
-    "start": 37.36,
-    "end": 37.58
-   },
-   {
-    "word": "ou",
-    "start": 37.58,
-    "end": 37.88
-   },
-   {
-    "word": "de",
-    "start": 37.88,
-    "end": 38.1
-   },
-   {
-    "word": "fila.",
-    "start": 38.1,
-    "end": 38.28
-   }
-  ]
- },
- "03_fisico.mp3": {
-  "duration": 32.592,
-  "whisper": "Se nada muda, comece pelo físico. Primeiro, confira se a impressora está ligada na tomada pela fonte dela. A maioria das térmicas de PDV não liga só pelo cabo USB. Depois, troque o cabo por outro curto e bom, do tipo A para B, aquele de ponta quadrada. Ligue direto numa porta de trás do computador ou direto no notebook, sem hub e sem extensão. E se a impressora tiver seletor de interface, confirme que ele está em USB e não em serial ou rede.",
-  "words": [
-   {
-    "word": "Se",
-    "start": 0,
-    "end": 0.68
-   },
-   {
-    "word": "nada",
-    "start": 0.68,
-    "end": 0.98
-   },
-   {
-    "word": "muda,",
-    "start": 0.98,
-    "end": 1.46
-   },
-   {
-    "word": "comece",
-    "start": 1.56,
-    "end": 1.84
-   },
-   {
-    "word": "pelo",
-    "start": 1.84,
-    "end": 2.08
-   },
-   {
-    "word": "físico.",
-    "start": 2.08,
-    "end": 3.32
-   },
-   {
-    "word": "Primeiro,",
-    "start": 3.58,
-    "end": 3.92
-   },
-   {
-    "word": "confira",
-    "start": 4.08,
-    "end": 4.28
-   },
-   {
-    "word": "se",
-    "start": 4.28,
-    "end": 4.4
-   },
-   {
-    "word": "a",
-    "start": 4.4,
-    "end": 4.56
-   },
-   {
-    "word": "impressora",
-    "start": 4.56,
-    "end": 4.92
-   },
-   {
-    "word": "está",
-    "start": 4.92,
-    "end": 5.2
-   },
-   {
-    "word": "ligada",
-    "start": 5.2,
-    "end": 5.58
-   },
-   {
-    "word": "na",
-    "start": 5.58,
-    "end": 5.78
-   },
-   {
-    "word": "tomada",
-    "start": 5.78,
-    "end": 6.08
-   },
-   {
-    "word": "pela",
-    "start": 6.08,
-    "end": 6.36
-   },
-   {
-    "word": "fonte",
-    "start": 6.36,
-    "end": 6.74
-   },
-   {
-    "word": "dela:",
-    "start": 6.74,
-    "end": 7.16
-   },
-   {
-    "word": "a",
-    "start": 7.68,
-    "end": 7.76
-   },
-   {
-    "word": "maioria",
-    "start": 7.74,
-    "end": 8.02
-   },
-   {
-    "word": "das",
-    "start": 8.02,
-    "end": 8.4
-   },
-   {
-    "word": "térmicas",
-    "start": 8.4,
-    "end": 8.84
-   },
-   {
-    "word": "de",
-    "start": 8.84,
-    "end": 9.1
-   },
-   {
-    "word": "PDV",
-    "start": 9.1,
-    "end": 9.76
-   },
-   {
-    "word": "não",
-    "start": 9.76,
-    "end": 10.02
-   },
-   {
-    "word": "liga",
-    "start": 10.02,
-    "end": 10.26
-   },
-   {
-    "word": "só",
-    "start": 10.26,
-    "end": 10.52
-   },
-   {
-    "word": "pelo",
-    "start": 10.52,
-    "end": 10.78
-   },
-   {
-    "word": "cabo",
-    "start": 10.78,
-    "end": 11.08
-   },
-   {
-    "word": "USB.",
-    "start": 11.08,
-    "end": 11.92
-   },
-   {
-    "word": "Depois,",
-    "start": 12.72,
-    "end": 13.2
-   },
-   {
-    "word": "troque",
-    "start": 13.5,
-    "end": 13.64
-   },
-   {
-    "word": "o",
-    "start": 13.64,
-    "end": 13.88
-   },
-   {
-    "word": "cabo",
-    "start": 13.88,
-    "end": 14.04
-   },
-   {
-    "word": "por",
-    "start": 14.04,
-    "end": 14.34
-   },
-   {
-    "word": "outro",
-    "start": 14.34,
-    "end": 14.54
-   },
-   {
-    "word": "curto",
-    "start": 14.54,
-    "end": 14.94
-   },
-   {
-    "word": "e",
-    "start": 14.94,
-    "end": 15.14
-   },
-   {
-    "word": "bom,",
-    "start": 15.14,
-    "end": 15.32
-   },
-   {
-    "word": "do",
-    "start": 15.54,
-    "end": 15.64
-   },
-   {
-    "word": "tipo",
-    "start": 15.64,
-    "end": 15.84
-   },
-   {
-    "word": "A",
-    "start": 15.84,
-    "end": 16.04
-   },
-   {
-    "word": "para",
-    "start": 16.04,
-    "end": 16.12
-   },
-   {
-    "word": "B,",
-    "start": 16.12,
-    "end": 16.6
-   },
-   {
-    "word": "aquele",
-    "start": 16.72,
-    "end": 16.94
-   },
-   {
-    "word": "de",
-    "start": 16.94,
-    "end": 17.24
-   },
-   {
-    "word": "ponta",
-    "start": 17.24,
-    "end": 17.56
-   },
-   {
-    "word": "quadrada.",
-    "start": 17.56,
-    "end": 18.18
-   },
-   {
-    "word": "Ligue",
-    "start": 19.24,
-    "end": 19.4
-   },
-   {
-    "word": "direto",
-    "start": 19.4,
-    "end": 19.86
-   },
-   {
-    "word": "numa",
-    "start": 19.86,
-    "end": 20.12
-   },
-   {
-    "word": "porta",
-    "start": 20.12,
-    "end": 20.54
-   },
-   {
-    "word": "de",
-    "start": 20.54,
-    "end": 20.74
-   },
-   {
-    "word": "trás",
-    "start": 20.74,
-    "end": 20.94
-   },
-   {
-    "word": "do",
-    "start": 20.94,
-    "end": 21.16
-   },
-   {
-    "word": "computador,",
-    "start": 21.16,
-    "end": 21.76
-   },
-   {
-    "word": "ou",
-    "start": 21.76,
-    "end": 22.06
-   },
-   {
-    "word": "direto",
-    "start": 22.06,
-    "end": 22.56
-   },
-   {
-    "word": "no",
-    "start": 22.56,
-    "end": 22.74
-   },
-   {
-    "word": "notebook,",
-    "start": 22.74,
-    "end": 23.4
-   },
-   {
-    "word": "sem",
-    "start": 23.92,
-    "end": 24.04
-   },
-   {
-    "word": "hub",
-    "start": 24.04,
-    "end": 24.38
-   },
-   {
-    "word": "e",
-    "start": 24.38,
-    "end": 24.64
-   },
-   {
-    "word": "sem",
-    "start": 24.64,
-    "end": 24.78
-   },
-   {
-    "word": "extensão.",
-    "start": 24.78,
-    "end": 25.36
-   },
-   {
-    "word": "E,",
-    "start": 25.36,
-    "end": 26.2
-   },
-   {
-    "word": "se",
-    "start": 26.2,
-    "end": 26.34
-   },
-   {
-    "word": "a",
-    "start": 26.34,
-    "end": 26.42
-   },
-   {
-    "word": "impressora",
-    "start": 26.42,
-    "end": 26.82
-   },
-   {
-    "word": "tiver",
-    "start": 26.82,
-    "end": 27.12
-   },
-   {
-    "word": "seletor",
-    "start": 27.12,
-    "end": 27.58
-   },
-   {
-    "word": "de",
-    "start": 27.58,
-    "end": 27.82
-   },
-   {
-    "word": "interface,",
-    "start": 27.82,
-    "end": 28.32
-   },
-   {
-    "word": "confirme",
-    "start": 28.9,
-    "end": 29.18
-   },
-   {
-    "word": "que",
-    "start": 29.18,
-    "end": 29.36
-   },
-   {
-    "word": "ele",
-    "start": 29.36,
-    "end": 29.56
-   },
-   {
-    "word": "está",
-    "start": 29.56,
-    "end": 29.72
-   },
-   {
-    "word": "em",
-    "start": 29.72,
-    "end": 29.94
-   },
-   {
-    "word": "USB,",
-    "start": 29.94,
-    "end": 30.66
-   },
-   {
-    "word": "e",
-    "start": 30.66,
-    "end": 31.28
-   },
-   {
-    "word": "não",
-    "start": 31.28,
-    "end": 31.48
-   },
-   {
-    "word": "em",
-    "start": 31.48,
-    "end": 31.72
-   },
-   {
-    "word": "serial",
-    "start": 31.72,
-    "end": 31.92
-   },
-   {
-    "word": "ou",
-    "start": 31.92,
-    "end": 32.2
-   },
-   {
-    "word": "rede.",
-    "start": 32.2,
-    "end": 32.42
-   }
-  ]
- },
- "04_desconhecido.mp3": {
-  "duration": 34.721,
-  "whisper": "Agora, se aparece dispositivo USB desconhecido, as vezes com a mensagem falha na solicitação de descritor, o driver da impressora ainda nem entrou em jogo. Por isso, reinstalar o driver não resolve. Faça assim. Desligue a impressora, tire o cabo, espere 10 segundos, ligue a impressora e só então reconecte o cabo. Se continuar, troque o cabo e a porta ao mesmo tempo. E se o mesmo erro aparece em outro computador, com outro cabo, a falha provavelmente está na placa da impressora e o caminho é a assistência técnica.",
-  "words": [
-   {
-    "word": "Agora,",
-    "start": 0,
-    "end": 0.98
-   },
-   {
-    "word": "se",
-    "start": 1.28,
-    "end": 1.48
-   },
-   {
-    "word": "aparece",
-    "start": 1.48,
-    "end": 1.78
-   },
-   {
-    "word": "Dispositivo",
-    "start": 1.78,
-    "end": 2.66
-   },
-   {
-    "word": "USB",
-    "start": 2.66,
-    "end": 3.24
-   },
-   {
-    "word": "desconhecido,",
-    "start": 3.24,
-    "end": 4.24
-   },
-   {
-    "word": "às",
-    "start": 4.62,
-    "end": 4.74
-   },
-   {
-    "word": "vezes",
-    "start": 4.74,
-    "end": 4.92
-   },
-   {
-    "word": "com",
-    "start": 4.92,
-    "end": 5.08
-   },
-   {
-    "word": "a",
-    "start": 5.08,
-    "end": 5.22
-   },
-   {
-    "word": "mensagem",
-    "start": 5.22,
-    "end": 5.64
-   },
-   {
-    "word": "falha",
-    "start": 5.64,
-    "end": 5.98
-   },
-   {
-    "word": "na",
-    "start": 5.98,
-    "end": 6.16
-   },
-   {
-    "word": "solicitação",
-    "start": 6.16,
-    "end": 6.86
-   },
-   {
-    "word": "de",
-    "start": 6.86,
-    "end": 7.12
-   },
-   {
-    "word": "descritor,",
-    "start": 7.12,
-    "end": 7.64
-   },
-   {
-    "word": "o",
-    "start": 8.02,
-    "end": 8.16
-   },
-   {
-    "word": "driver",
-    "start": 8.16,
-    "end": 8.46
-   },
-   {
-    "word": "da",
-    "start": 8.46,
-    "end": 8.68
-   },
-   {
-    "word": "impressora",
-    "start": 8.68,
-    "end": 9.12
-   },
-   {
-    "word": "ainda",
-    "start": 9.12,
-    "end": 9.4
-   },
-   {
-    "word": "nem",
-    "start": 9.4,
-    "end": 9.72
-   },
-   {
-    "word": "entrou",
-    "start": 9.72,
-    "end": 9.96
-   },
-   {
-    "word": "em",
-    "start": 9.96,
-    "end": 10.16
-   },
-   {
-    "word": "jogo.",
-    "start": 10.16,
-    "end": 10.56
-   },
-   {
-    "word": "Por",
-    "start": 11.28,
-    "end": 11.44
-   },
-   {
-    "word": "isso,",
-    "start": 11.44,
-    "end": 11.76
-   },
-   {
-    "word": "reinstalar",
-    "start": 12.0,
-    "end": 12.36
-   },
-   {
-    "word": "o",
-    "start": 12.36,
-    "end": 12.5
-   },
-   {
-    "word": "driver",
-    "start": 12.5,
-    "end": 12.92
-   },
-   {
-    "word": "não",
-    "start": 12.92,
-    "end": 13.26
-   },
-   {
-    "word": "resolve.",
-    "start": 13.26,
-    "end": 13.76
-   },
-   {
-    "word": "Faça",
-    "start": 14.1,
-    "end": 14.46
-   },
-   {
-    "word": "assim:",
-    "start": 14.46,
-    "end": 14.88
-   },
-   {
-    "word": "desligue",
-    "start": 15.22,
-    "end": 15.66
-   },
-   {
-    "word": "a",
-    "start": 15.66,
-    "end": 15.8
-   },
-   {
-    "word": "impressora,",
-    "start": 15.8,
-    "end": 16.38
-   },
-   {
-    "word": "tire",
-    "start": 16.6,
-    "end": 16.72
-   },
-   {
-    "word": "o",
-    "start": 16.72,
-    "end": 16.98
-   },
-   {
-    "word": "cabo,",
-    "start": 16.98,
-    "end": 17.22
-   },
-   {
-    "word": "espere",
-    "start": 17.74,
-    "end": 17.98
-   },
-   {
-    "word": "dez",
-    "start": 17.98,
-    "end": 18.28
-   },
-   {
-    "word": "segundos,",
-    "start": 18.28,
-    "end": 18.84
-   },
-   {
-    "word": "ligue",
-    "start": 19.16,
-    "end": 19.3
-   },
-   {
-    "word": "a",
-    "start": 19.3,
-    "end": 19.42
-   },
-   {
-    "word": "impressora",
-    "start": 19.42,
-    "end": 19.94
-   },
-   {
-    "word": "e",
-    "start": 19.94,
-    "end": 20.34
-   },
-   {
-    "word": "só",
-    "start": 20.34,
-    "end": 20.54
-   },
-   {
-    "word": "então",
-    "start": 20.54,
-    "end": 20.86
-   },
-   {
-    "word": "reconecte",
-    "start": 20.86,
-    "end": 21.38
-   },
-   {
-    "word": "o",
-    "start": 21.38,
-    "end": 21.6
-   },
-   {
-    "word": "cabo.",
-    "start": 21.6,
-    "end": 21.84
-   },
-   {
-    "word": "Se",
-    "start": 22.86,
-    "end": 23.08
-   },
-   {
-    "word": "continuar,",
-    "start": 23.08,
-    "end": 23.6
-   },
-   {
-    "word": "troque",
-    "start": 23.88,
-    "end": 24.04
-   },
-   {
-    "word": "o",
-    "start": 24.04,
-    "end": 24.26
-   },
-   {
-    "word": "cabo",
-    "start": 24.26,
-    "end": 24.42
-   },
-   {
-    "word": "e",
-    "start": 24.42,
-    "end": 24.66
-   },
-   {
-    "word": "a",
-    "start": 24.66,
-    "end": 24.86
-   },
-   {
-    "word": "porta",
-    "start": 24.86,
-    "end": 25.12
-   },
-   {
-    "word": "ao",
-    "start": 25.12,
-    "end": 25.32
-   },
-   {
-    "word": "mesmo",
-    "start": 25.32,
-    "end": 25.6
-   },
-   {
-    "word": "tempo.",
-    "start": 25.6,
-    "end": 26.0
-   },
-   {
-    "word": "E",
-    "start": 26.0,
-    "end": 26.4
-   },
-   {
-    "word": "se",
-    "start": 26.4,
-    "end": 26.62
-   },
-   {
-    "word": "o",
-    "start": 26.62,
-    "end": 26.74
-   },
-   {
-    "word": "mesmo",
-    "start": 26.74,
-    "end": 27.04
-   },
-   {
-    "word": "erro",
-    "start": 27.04,
-    "end": 27.3
-   },
-   {
-    "word": "aparece",
-    "start": 27.3,
-    "end": 27.8
-   },
-   {
-    "word": "em",
-    "start": 27.8,
-    "end": 28.02
-   },
-   {
-    "word": "outro",
-    "start": 28.02,
-    "end": 28.18
-   },
-   {
-    "word": "computador,",
-    "start": 28.18,
-    "end": 28.86
-   },
-   {
-    "word": "com",
-    "start": 29.04,
-    "end": 29.16
-   },
-   {
-    "word": "outro",
-    "start": 29.16,
-    "end": 29.44
-   },
-   {
-    "word": "cabo,",
-    "start": 29.44,
-    "end": 29.78
-   },
-   {
-    "word": "a",
-    "start": 30.04,
-    "end": 30.2
-   },
-   {
-    "word": "falha",
-    "start": 30.2,
-    "end": 30.4
-   },
-   {
-    "word": "provavelmente",
-    "start": 30.4,
-    "end": 31.12
-   },
-   {
-    "word": "está",
-    "start": 31.12,
-    "end": 31.3
-   },
-   {
-    "word": "na",
-    "start": 31.3,
-    "end": 31.5
-   },
-   {
-    "word": "placa",
-    "start": 31.5,
-    "end": 31.74
-   },
-   {
-    "word": "da",
-    "start": 31.74,
-    "end": 31.9
-   },
-   {
-    "word": "impressora,",
-    "start": 31.9,
-    "end": 32.44
-   },
-   {
-    "word": "e",
-    "start": 32.44,
-    "end": 32.72
-   },
-   {
-    "word": "o",
-    "start": 32.72,
-    "end": 32.88
-   },
-   {
-    "word": "caminho",
-    "start": 32.88,
-    "end": 33.14
-   },
-   {
-    "word": "é",
-    "start": 33.14,
-    "end": 33.52
-   },
-   {
-    "word": "a",
-    "start": 33.52,
-    "end": 33.72
-   },
-   {
-    "word": "assistência",
-    "start": 33.72,
-    "end": 34.16
-   },
-   {
-    "word": "técnica.",
-    "start": 34.16,
-    "end": 34.62
-   }
-  ]
- },
- "05_energia.mp3": {
-  "duration": 40.762,
-  "whisper": "Tem um caso que engana muita gente. A impressora funciona, mas some depois de um tempo parada. Isso costuma ser a economia de energia do USB. No gerenciador de dispositivos, abra controladores USB. Dê dois cliques em cada hub USB raiz, vá na aba gerenciamento de energia e desmarque a opção permitir que o computador desligue este dispositivo para economizar energia. Depois, no painel de controle, abra opções de energia, alterar configurações do plano e alterar configurações de energia avançadas. Em configurações USB, deixe a suspensão seletiva USB como desabilitado. Em alguns notebooks, essa opção não aparece e tudo bem, o primeiro ajuste já ajuda.",
-  "words": [
-   {
-    "word": "Tem",
-    "start": 0,
-    "end": 0.2
-   },
-   {
-    "word": "um",
-    "start": 0.2,
-    "end": 0.34
-   },
-   {
-    "word": "caso",
-    "start": 0.34,
-    "end": 0.58
-   },
-   {
-    "word": "que",
-    "start": 0.58,
-    "end": 0.74
-   },
-   {
-    "word": "engana",
-    "start": 0.74,
-    "end": 1.04
-   },
-   {
-    "word": "muita",
-    "start": 1.04,
-    "end": 1.26
-   },
-   {
-    "word": "gente:",
-    "start": 1.26,
-    "end": 1.66
-   },
-   {
-    "word": "a",
-    "start": 1.8,
-    "end": 2.0
-   },
-   {
-    "word": "impressora",
-    "start": 2.0,
-    "end": 2.38
-   },
-   {
-    "word": "funciona,",
-    "start": 2.38,
-    "end": 2.94
-   },
-   {
-    "word": "mas",
-    "start": 3.18,
-    "end": 3.44
-   },
-   {
-    "word": "some",
-    "start": 3.44,
-    "end": 3.58
-   },
-   {
-    "word": "depois",
-    "start": 3.58,
-    "end": 3.98
-   },
-   {
-    "word": "de",
-    "start": 3.98,
-    "end": 4.14
-   },
-   {
-    "word": "um",
-    "start": 4.14,
-    "end": 4.28
-   },
-   {
-    "word": "tempo",
-    "start": 4.28,
-    "end": 4.52
-   },
-   {
-    "word": "parada.",
-    "start": 4.52,
-    "end": 5.12
-   },
-   {
-    "word": "Isso",
-    "start": 5.28,
-    "end": 5.46
-   },
-   {
-    "word": "costuma",
-    "start": 5.46,
-    "end": 5.84
-   },
-   {
-    "word": "ser",
-    "start": 5.84,
-    "end": 6.04
-   },
-   {
-    "word": "a",
-    "start": 6.04,
-    "end": 6.18
-   },
-   {
-    "word": "economia",
-    "start": 6.18,
-    "end": 6.56
-   },
-   {
-    "word": "de",
-    "start": 6.56,
-    "end": 6.74
-   },
-   {
-    "word": "energia",
-    "start": 6.74,
-    "end": 7.02
-   },
-   {
-    "word": "do",
-    "start": 7.02,
-    "end": 7.3
-   },
-   {
-    "word": "USB.",
-    "start": 7.3,
-    "end": 7.74
-   },
-   {
-    "word": "No",
-    "start": 8.12,
-    "end": 8.22
-   },
-   {
-    "word": "Gerenciador",
-    "start": 8.22,
-    "end": 8.8
-   },
-   {
-    "word": "de",
-    "start": 8.8,
-    "end": 9.08
-   },
-   {
-    "word": "Dispositivos,",
-    "start": 9.08,
-    "end": 9.8
-   },
-   {
-    "word": "abra",
-    "start": 9.98,
-    "end": 10.14
-   },
-   {
-    "word": "Controladores",
-    "start": 10.14,
-    "end": 10.8
-   },
-   {
-    "word": "USB,",
-    "start": 10.8,
-    "end": 11.4
-   },
-   {
-    "word": "dê",
-    "start": 11.86,
-    "end": 12.0
-   },
-   {
-    "word": "dois",
-    "start": 12.0,
-    "end": 12.34
-   },
-   {
-    "word": "cliques",
-    "start": 12.34,
-    "end": 12.62
-   },
-   {
-    "word": "em",
-    "start": 12.62,
-    "end": 12.86
-   },
-   {
-    "word": "cada",
-    "start": 12.86,
-    "end": 13.12
-   },
-   {
-    "word": "Hub",
-    "start": 13.12,
-    "end": 13.38
-   },
-   {
-    "word": "USB",
-    "start": 13.38,
-    "end": 13.92
-   },
-   {
-    "word": "raiz,",
-    "start": 13.92,
-    "end": 14.66
-   },
-   {
-    "word": "vá",
-    "start": 14.88,
-    "end": 14.96
-   },
-   {
-    "word": "na",
-    "start": 14.96,
-    "end": 15.06
-   },
-   {
-    "word": "aba",
-    "start": 15.06,
-    "end": 15.28
-   },
-   {
-    "word": "Gerenciamento",
-    "start": 15.28,
-    "end": 15.86
-   },
-   {
-    "word": "de",
-    "start": 15.86,
-    "end": 16.06
-   },
-   {
-    "word": "energia",
-    "start": 16.06,
-    "end": 16.36
-   },
-   {
-    "word": "e",
-    "start": 16.36,
-    "end": 16.5
-   },
-   {
-    "word": "desmarque",
-    "start": 16.5,
-    "end": 17.02
-   },
-   {
-    "word": "a",
-    "start": 17.02,
-    "end": 17.14
-   },
-   {
-    "word": "opção",
-    "start": 17.14,
-    "end": 17.46
-   },
-   {
-    "word": "Permitir",
-    "start": 17.46,
-    "end": 17.84
-   },
-   {
-    "word": "que",
-    "start": 17.84,
-    "end": 18.08
-   },
-   {
-    "word": "o",
-    "start": 18.08,
-    "end": 18.3
-   },
-   {
-    "word": "computador",
-    "start": 18.3,
-    "end": 18.72
-   },
-   {
-    "word": "desligue",
-    "start": 18.72,
-    "end": 19.2
-   },
-   {
-    "word": "este",
-    "start": 19.2,
-    "end": 19.44
-   },
-   {
-    "word": "dispositivo",
-    "start": 19.44,
-    "end": 20.04
-   },
-   {
-    "word": "para",
-    "start": 20.04,
-    "end": 20.26
-   },
-   {
-    "word": "economizar",
-    "start": 20.26,
-    "end": 20.7
-   },
-   {
-    "word": "energia.",
-    "start": 20.7,
-    "end": 21.18
-   },
-   {
-    "word": "Depois,",
-    "start": 21.56,
-    "end": 22.02
-   },
-   {
-    "word": "no",
-    "start": 22.06,
-    "end": 22.2
-   },
-   {
-    "word": "Painel",
-    "start": 22.2,
-    "end": 22.5
-   },
-   {
-    "word": "de",
-    "start": 22.5,
-    "end": 22.82
-   },
-   {
-    "word": "Controle,",
-    "start": 22.82,
-    "end": 23.14
-   },
-   {
-    "word": "abra",
-    "start": 23.68,
-    "end": 23.8
-   },
-   {
-    "word": "Opções",
-    "start": 23.8,
-    "end": 24.22
-   },
-   {
-    "word": "de",
-    "start": 24.22,
-    "end": 24.4
-   },
-   {
-    "word": "energia,",
-    "start": 24.4,
-    "end": 24.8
-   },
-   {
-    "word": "Alterar",
-    "start": 25.04,
-    "end": 25.44
-   },
-   {
-    "word": "configurações",
-    "start": 25.44,
-    "end": 26.0
-   },
-   {
-    "word": "do",
-    "start": 26.0,
-    "end": 26.24
-   },
-   {
-    "word": "plano,",
-    "start": 26.24,
-    "end": 26.5
-   },
-   {
-    "word": "e",
-    "start": 26.5,
-    "end": 27.08
-   },
-   {
-    "word": "Alterar",
-    "start": 27.08,
-    "end": 27.56
-   },
-   {
-    "word": "configurações",
-    "start": 27.56,
-    "end": 28.18
-   },
-   {
-    "word": "de",
-    "start": 28.18,
-    "end": 28.28
-   },
-   {
-    "word": "energia",
-    "start": 28.28,
-    "end": 28.58
-   },
-   {
-    "word": "avançadas.",
-    "start": 28.58,
-    "end": 29.36
-   },
-   {
-    "word": "Em",
-    "start": 29.66,
-    "end": 29.8
-   },
-   {
-    "word": "Configurações",
-    "start": 29.8,
-    "end": 30.46
-   },
-   {
-    "word": "USB,",
-    "start": 30.46,
-    "end": 31.08
-   },
-   {
-    "word": "deixe",
-    "start": 31.52,
-    "end": 31.76
-   },
-   {
-    "word": "a",
-    "start": 31.76,
-    "end": 31.96
-   },
-   {
-    "word": "suspensão",
-    "start": 31.96,
-    "end": 32.42
-   },
-   {
-    "word": "seletiva",
-    "start": 32.42,
-    "end": 33.06
-   },
-   {
-    "word": "USB",
-    "start": 33.06,
-    "end": 33.74
-   },
-   {
-    "word": "como",
-    "start": 33.74,
-    "end": 34.1
-   },
-   {
-    "word": "Desabilitado.",
-    "start": 34.1,
-    "end": 34.5
-   },
-   {
-    "word": "Em",
-    "start": 35.78,
-    "end": 35.88
-   },
-   {
-    "word": "alguns",
-    "start": 35.88,
-    "end": 36.16
-   },
-   {
-    "word": "notebooks",
-    "start": 36.16,
-    "end": 36.74
-   },
-   {
-    "word": "essa",
-    "start": 37.14,
-    "end": 37.22
-   },
-   {
-    "word": "opção",
-    "start": 37.22,
-    "end": 37.6
-   },
-   {
-    "word": "não",
-    "start": 37.6,
-    "end": 37.88
-   },
-   {
-    "word": "aparece,",
-    "start": 37.88,
-    "end": 38.34
-   },
-   {
-    "word": "e",
-    "start": 38.34,
-    "end": 38.62
-   },
-   {
-    "word": "tudo",
-    "start": 38.62,
-    "end": 38.82
-   },
-   {
-    "word": "bem:",
-    "start": 38.82,
-    "end": 39.1
-   },
-   {
-    "word": "o",
-    "start": 39.52,
-    "end": 39.6
-   },
-   {
-    "word": "primeiro",
-    "start": 39.52,
-    "end": 39.72
-   },
-   {
-    "word": "ajuste",
-    "start": 39.72,
-    "end": 40.14
-   },
-   {
-    "word": "já",
-    "start": 40.14,
-    "end": 40.38
-   },
-   {
-    "word": "ajuda.",
-    "start": 40.38,
-    "end": 40.66
-   }
-  ]
- },
- "06_driver.mp3": {
-  "duration": 30.492,
-  "whisper": "Se a impressora aparece em outros dispositivos, com o triângulo amarelo, o Windows enxerga o equipamento, mas não tem o driver certo. Instale o pacote oficial do modelo exato, que está na etiqueta embaixo ou atrás da impressora. Cuidado com modelos parecidos. A TM -T20 e a TM -T22 usam pacotes diferentes, e a MP4200TH e a MP4200HS também. No Printer Atlas, cada modelo tem a sua página com o driver oficial.",
-  "words": [
-   {
-    "word": "Se",
-    "start": 0,
-    "end": 0.22
-   },
-   {
-    "word": "a",
-    "start": 0.22,
-    "end": 0.4
-   },
-   {
-    "word": "impressora",
-    "start": 0.4,
-    "end": 0.76
-   },
-   {
-    "word": "aparece",
-    "start": 0.76,
-    "end": 1.2
-   },
-   {
-    "word": "em",
-    "start": 1.2,
-    "end": 1.4
-   },
-   {
-    "word": "Outros",
-    "start": 1.4,
-    "end": 1.7
-   },
-   {
-    "word": "dispositivos,",
-    "start": 1.7,
-    "end": 2.62
-   },
-   {
-    "word": "com",
-    "start": 2.94,
-    "end": 3.02
-   },
-   {
-    "word": "um",
-    "start": 2.96,
-    "end": 3.16
-   },
-   {
-    "word": "triângulo",
-    "start": 3.16,
-    "end": 3.44
-   },
-   {
-    "word": "amarelo,",
-    "start": 3.44,
-    "end": 4.24
-   },
-   {
-    "word": "o",
-    "start": 4.48,
-    "end": 4.58
-   },
-   {
-    "word": "Windows",
-    "start": 4.58,
-    "end": 4.78
-   },
-   {
-    "word": "enxerga",
-    "start": 4.78,
-    "end": 5.24
-   },
-   {
-    "word": "o",
-    "start": 5.24,
-    "end": 5.4
-   },
-   {
-    "word": "equipamento,",
-    "start": 5.4,
-    "end": 6.08
-   },
-   {
-    "word": "mas",
-    "start": 6.38,
-    "end": 6.6
-   },
-   {
-    "word": "não",
-    "start": 6.6,
-    "end": 6.84
-   },
-   {
-    "word": "tem",
-    "start": 6.84,
-    "end": 6.92
-   },
-   {
-    "word": "o",
-    "start": 6.92,
-    "end": 7.08
-   },
-   {
-    "word": "driver",
-    "start": 7.08,
-    "end": 7.4
-   },
-   {
-    "word": "certo.",
-    "start": 7.4,
-    "end": 8.0
-   },
-   {
-    "word": "Instale",
-    "start": 8.56,
-    "end": 8.68
-   },
-   {
-    "word": "o",
-    "start": 8.68,
-    "end": 8.88
-   },
-   {
-    "word": "pacote",
-    "start": 8.88,
-    "end": 9.22
-   },
-   {
-    "word": "oficial",
-    "start": 9.22,
-    "end": 9.66
-   },
-   {
-    "word": "do",
-    "start": 9.66,
-    "end": 9.84
-   },
-   {
-    "word": "modelo",
-    "start": 9.84,
-    "end": 10.14
-   },
-   {
-    "word": "exato,",
-    "start": 10.14,
-    "end": 10.84
-   },
-   {
-    "word": "que",
-    "start": 11.14,
-    "end": 11.22
-   },
-   {
-    "word": "está",
-    "start": 11.22,
-    "end": 11.38
-   },
-   {
-    "word": "na",
-    "start": 11.38,
-    "end": 11.5
-   },
-   {
-    "word": "etiqueta",
-    "start": 11.5,
-    "end": 11.82
-   },
-   {
-    "word": "embaixo",
-    "start": 11.82,
-    "end": 12.24
-   },
-   {
-    "word": "ou",
-    "start": 12.24,
-    "end": 12.48
-   },
-   {
-    "word": "atrás",
-    "start": 12.48,
-    "end": 12.64
-   },
-   {
-    "word": "da",
-    "start": 12.64,
-    "end": 12.86
-   },
-   {
-    "word": "impressora.",
-    "start": 12.86,
-    "end": 13.44
-   },
-   {
-    "word": "Cuidado",
-    "start": 13.66,
-    "end": 13.92
-   },
-   {
-    "word": "com",
-    "start": 13.92,
-    "end": 14.14
-   },
-   {
-    "word": "modelos",
-    "start": 14.14,
-    "end": 14.48
-   },
-   {
-    "word": "parecidos:",
-    "start": 14.48,
-    "end": 15.3
-   },
-   {
-    "word": "a",
-    "start": 15.92,
-    "end": 16.16
-   },
-   {
-    "word": "TM-T20",
-    "start": 16.16,
-    "end": 16.42
-   },
-   {
-    "word": "e",
-    "start": 17.22,
-    "end": 17.38
-   },
-   {
-    "word": "a",
-    "start": 17.38,
-    "end": 17.56
-   },
-   {
-    "word": "TM-T20II",
-    "start": 17.56,
-    "end": 17.8
-   },
-   {
-    "word": "usam",
-    "start": 18.74,
-    "end": 19.14
-   },
-   {
-    "word": "pacotes",
-    "start": 19.14,
-    "end": 19.62
-   },
-   {
-    "word": "diferentes,",
-    "start": 19.62,
-    "end": 20.3
-   },
-   {
-    "word": "e",
-    "start": 20.52,
-    "end": 20.7
-   },
-   {
-    "word": "a",
-    "start": 20.7,
-    "end": 20.82
-   },
-   {
-    "word": "MP-4200",
-    "start": 20.82,
-    "end": 22.78
-   },
-   {
-    "word": "TH",
-    "start": 20.82,
-    "end": 22.78
-   },
-   {
-    "word": "e",
-    "start": 22.78,
-    "end": 23.14
-   },
-   {
-    "word": "a",
-    "start": 23.14,
-    "end": 23.44
-   },
-   {
-    "word": "MP-4200",
-    "start": 23.44,
-    "end": 25.2
-   },
-   {
-    "word": "HS",
-    "start": 23.44,
-    "end": 25.2
-   },
-   {
-    "word": "também.",
-    "start": 25.2,
-    "end": 25.64
-   },
-   {
-    "word": "No",
-    "start": 25.64,
-    "end": 26.66
-   },
-   {
-    "word": "PrinterAtlas,",
-    "start": 26.66,
-    "end": 26.96
-   },
-   {
-    "word": "cada",
-    "start": 27.62,
-    "end": 27.72
-   },
-   {
-    "word": "modelo",
-    "start": 27.72,
-    "end": 28.1
-   },
-   {
-    "word": "tem",
-    "start": 28.1,
-    "end": 28.44
-   },
-   {
-    "word": "a",
-    "start": 28.44,
-    "end": 28.54
-   },
-   {
-    "word": "sua",
-    "start": 28.54,
-    "end": 28.76
-   },
-   {
-    "word": "página",
-    "start": 28.76,
-    "end": 29.1
-   },
-   {
-    "word": "com",
-    "start": 29.1,
-    "end": 29.4
-   },
-   {
-    "word": "o",
-    "start": 29.4,
-    "end": 29.56
-   },
-   {
-    "word": "driver",
-    "start": 29.56,
-    "end": 29.8
-   },
-   {
-    "word": "oficial.",
-    "start": 29.8,
-    "end": 30.26
-   }
-  ]
- },
- "07_limpeza.mp3": {
-  "duration": 30.306,
-  "whisper": "Se você já tentou instalar várias vezes, limpe antes de instalar de novo. Em configurações, impressoras e scanners, remova as filas antigas dessa impressora. Na mesma tela, abra propriedades do servidor de impressão, aba drivers e remova o pacote antigo. No gerenciador de dispositivos, ative exibir, mostrar dispositivos ocultos e desinstale o que ficou apagado da impressora. Reinicie o computador e instale só o pacote do modelo exato. O objetivo é sobrar uma única fila para a impressora.",
-  "words": [
-   {
-    "word": "Se",
-    "start": 0,
-    "end": 0.2
-   },
-   {
-    "word": "você",
-    "start": 0.2,
     "end": 0.42
    },
    {
-    "word": "já",
+    "word": "impressora",
     "start": 0.42,
-    "end": 0.62
-   },
-   {
-    "word": "tentou",
-    "start": 0.62,
-    "end": 0.8
-   },
-   {
-    "word": "instalar",
-    "start": 0.8,
-    "end": 1.18
-   },
-   {
-    "word": "várias",
-    "start": 1.18,
-    "end": 1.54
-   },
-   {
-    "word": "vezes,",
-    "start": 1.54,
-    "end": 2.06
-   },
-   {
-    "word": "limpe",
-    "start": 2.36,
-    "end": 2.64
-   },
-   {
-    "word": "antes",
-    "start": 2.64,
-    "end": 2.88
-   },
-   {
-    "word": "de",
-    "start": 2.88,
-    "end": 3.18
-   },
-   {
-    "word": "instalar",
-    "start": 3.18,
-    "end": 3.5
-   },
-   {
-    "word": "de",
-    "start": 3.5,
-    "end": 3.7
-   },
-   {
-    "word": "novo.",
-    "start": 3.7,
-    "end": 4.04
-   },
-   {
-    "word": "Em",
-    "start": 4.92,
-    "end": 5.08
-   },
-   {
-    "word": "Configurações,",
-    "start": 5.08,
-    "end": 5.84
-   },
-   {
-    "word": "Impressoras",
-    "start": 6.02,
-    "end": 6.5
-   },
-   {
-    "word": "e",
-    "start": 6.5,
-    "end": 6.7
-   },
-   {
-    "word": "scanners,",
-    "start": 6.7,
-    "end": 7.18
-   },
-   {
-    "word": "remova",
-    "start": 7.46,
-    "end": 7.62
-   },
-   {
-    "word": "as",
-    "start": 7.62,
-    "end": 7.86
-   },
-   {
-    "word": "filas",
-    "start": 7.86,
-    "end": 8.1
-   },
-   {
-    "word": "antigas",
-    "start": 8.1,
-    "end": 8.54
-   },
-   {
-    "word": "dessa",
-    "start": 8.54,
-    "end": 8.84
-   },
-   {
-    "word": "impressora.",
-    "start": 8.84,
-    "end": 9.48
-   },
-   {
-    "word": "Na",
-    "start": 10.3,
-    "end": 10.48
-   },
-   {
-    "word": "mesma",
-    "start": 10.48,
-    "end": 10.82
-   },
-   {
-    "word": "tela,",
-    "start": 10.82,
-    "end": 11.22
-   },
-   {
-    "word": "abra",
-    "start": 11.48,
-    "end": 11.64
-   },
-   {
-    "word": "Propriedades",
-    "start": 11.64,
-    "end": 12.18
-   },
-   {
-    "word": "do",
-    "start": 12.18,
-    "end": 12.36
-   },
-   {
-    "word": "servidor",
-    "start": 12.36,
-    "end": 12.72
-   },
-   {
-    "word": "de",
-    "start": 12.72,
-    "end": 12.94
-   },
-   {
-    "word": "impressão,",
-    "start": 12.94,
-    "end": 13.46
-   },
-   {
-    "word": "aba",
-    "start": 13.96,
-    "end": 14.04
-   },
-   {
-    "word": "Drivers,",
-    "start": 13.96,
-    "end": 14.5
-   },
-   {
-    "word": "e",
-    "start": 14.5,
-    "end": 14.84
-   },
-   {
-    "word": "remova",
-    "start": 14.84,
-    "end": 15.18
-   },
-   {
-    "word": "o",
-    "start": 15.18,
-    "end": 15.34
-   },
-   {
-    "word": "pacote",
-    "start": 15.34,
-    "end": 15.62
-   },
-   {
-    "word": "antigo.",
-    "start": 15.62,
-    "end": 16.2
-   },
-   {
-    "word": "No",
-    "start": 16.82,
-    "end": 16.94
-   },
-   {
-    "word": "Gerenciador",
-    "start": 16.94,
-    "end": 17.42
-   },
-   {
-    "word": "de",
-    "start": 17.42,
-    "end": 17.7
-   },
-   {
-    "word": "Dispositivos,",
-    "start": 17.7,
-    "end": 18.42
-   },
-   {
-    "word": "ative",
-    "start": 18.6,
-    "end": 18.82
-   },
-   {
-    "word": "Exibir,",
-    "start": 18.82,
-    "end": 19.26
-   },
-   {
-    "word": "Mostrar",
-    "start": 19.44,
-    "end": 19.62
-   },
-   {
-    "word": "dispositivos",
-    "start": 19.62,
-    "end": 20.24
-   },
-   {
-    "word": "ocultos,",
-    "start": 20.24,
-    "end": 20.9
-   },
-   {
-    "word": "e",
-    "start": 20.9,
-    "end": 21.18
-   },
-   {
-    "word": "desinstale",
-    "start": 21.18,
-    "end": 21.68
-   },
-   {
-    "word": "o",
-    "start": 21.68,
-    "end": 21.84
-   },
-   {
-    "word": "que",
-    "start": 21.84,
-    "end": 21.98
-   },
-   {
-    "word": "ficou",
-    "start": 21.98,
-    "end": 22.14
-   },
-   {
-    "word": "apagado",
-    "start": 22.14,
-    "end": 22.58
-   },
-   {
-    "word": "da",
-    "start": 22.58,
-    "end": 22.78
-   },
-   {
-    "word": "impressora.",
-    "start": 22.78,
-    "end": 23.36
-   },
-   {
-    "word": "Reinicie",
-    "start": 23.88,
-    "end": 24.24
-   },
-   {
-    "word": "o",
-    "start": 24.24,
-    "end": 24.48
-   },
-   {
-    "word": "computador",
-    "start": 24.48,
-    "end": 24.96
-   },
-   {
-    "word": "e",
-    "start": 24.96,
-    "end": 25.22
-   },
-   {
-    "word": "instale",
-    "start": 25.22,
-    "end": 25.44
-   },
-   {
-    "word": "só",
-    "start": 25.44,
-    "end": 25.7
-   },
-   {
-    "word": "o",
-    "start": 25.7,
-    "end": 25.86
-   },
-   {
-    "word": "pacote",
-    "start": 25.86,
-    "end": 26.2
-   },
-   {
-    "word": "do",
-    "start": 26.2,
-    "end": 26.4
-   },
-   {
-    "word": "modelo",
-    "start": 26.4,
-    "end": 26.62
-   },
-   {
-    "word": "exato.",
-    "start": 26.62,
-    "end": 27.14
-   },
-   {
-    "word": "O",
-    "start": 27.14,
-    "end": 27.68
-   },
-   {
-    "word": "objetivo",
-    "start": 27.68,
-    "end": 28.02
-   },
-   {
-    "word": "é",
-    "start": 28.02,
-    "end": 28.22
-   },
-   {
-    "word": "sobrar",
-    "start": 28.22,
-    "end": 28.56
-   },
-   {
-    "word": "uma",
-    "start": 28.56,
-    "end": 28.86
-   },
-   {
-    "word": "única",
-    "start": 28.86,
-    "end": 29.18
-   },
-   {
-    "word": "fila",
-    "start": 29.18,
-    "end": 29.42
-   },
-   {
-    "word": "para",
-    "start": 29.42,
-    "end": 29.54
-   },
-   {
-    "word": "a",
-    "start": 29.54,
-    "end": 29.82
-   },
-   {
-    "word": "impressora.",
-    "start": 29.82,
-    "end": 30.12
-   }
-  ]
- },
- "08_porta.mp3": {
-  "duration": 40.761,
-  "whisper": "Agora, o caso mais comum depois da instalação, você troca a impressora de porta USB e ela para de imprimir. O Windows cria uma porta nova ao USB 002, mas a fila continua apontando para a antiga ao USB 001. Para conferir, abra impressoras e scanners. Clique na impressora e em propriedades da impressora. Na aba Portas, veja qual porta está marcada. Marque a porta virtual para o USB da impressora conectada. Se houver mais de uma, teste é de número maior, que costuma ser a mais recente. Clique em Aplicar e, na aba Geral, imprima uma página de teste. Na dúvida, volte o cabo para a porta USB original.",
-  "words": [
-   {
-    "word": "Agora,",
-    "start": 0,
     "end": 0.82
    },
    {
-    "word": "o",
-    "start": 0.94,
-    "end": 1.02
+    "word": "USB",
+    "start": 0.82,
+    "end": 1.28
    },
    {
-    "word": "caso",
-    "start": 1.02,
-    "end": 1.26
+    "word": "não",
+    "start": 1.28,
+    "end": 1.64
    },
    {
-    "word": "mais",
-    "start": 1.26,
-    "end": 1.54
+    "word": "é",
+    "start": 1.64,
+    "end": 1.88
    },
    {
-    "word": "comum",
-    "start": 1.54,
-    "end": 1.84
-   },
-   {
-    "word": "depois",
-    "start": 1.84,
-    "end": 2.16
-   },
-   {
-    "word": "da",
-    "start": 2.16,
+    "word": "reconhecida",
+    "start": 1.88,
     "end": 2.36
    },
    {
-    "word": "instalação:",
+    "word": "no",
     "start": 2.36,
-    "end": 3.0
+    "end": 2.54
    },
    {
-    "word": "você",
-    "start": 3.28,
-    "end": 3.62
+    "word": "Windows?",
+    "start": 2.54,
+    "end": 3.1
    },
    {
-    "word": "troca",
-    "start": 3.62,
-    "end": 3.9
+    "word": "Neste",
+    "start": 3.48,
+    "end": 3.72
    },
    {
-    "word": "a",
-    "start": 3.9,
+    "word": "vídeo,",
+    "start": 3.72,
     "end": 4.02
    },
    {
-    "word": "impressora",
+    "word": "você",
     "start": 4.02,
-    "end": 4.36
+    "end": 4.28
+   },
+   {
+    "word": "vai",
+    "start": 4.28,
+    "end": 4.48
+   },
+   {
+    "word": "descobrir",
+    "start": 4.48,
+    "end": 4.78
+   },
+   {
+    "word": "a",
+    "start": 4.78,
+    "end": 4.96
+   },
+   {
+    "word": "causa,",
+    "start": 4.96,
+    "end": 5.32
+   },
+   {
+    "word": "em",
+    "start": 5.84,
+    "end": 5.94
+   },
+   {
+    "word": "vez",
+    "start": 5.94,
+    "end": 6.06
    },
    {
     "word": "de",
-    "start": 4.36,
-    "end": 4.6
+    "start": 6.06,
+    "end": 6.2
    },
    {
-    "word": "porta",
-    "start": 4.6,
-    "end": 4.86
+    "word": "reinstalar",
+    "start": 6.2,
+    "end": 6.64
    },
    {
-    "word": "USB,",
-    "start": 4.86,
-    "end": 5.5
+    "word": "o",
+    "start": 6.64,
+    "end": 6.78
    },
    {
-    "word": "e",
-    "start": 5.5,
-    "end": 6.0
+    "word": "driver",
+    "start": 6.78,
+    "end": 7.0
    },
    {
-    "word": "ela",
-    "start": 6.0,
-    "end": 6.24
+    "word": "no",
+    "start": 7.0,
+    "end": 7.2
    },
    {
-    "word": "para",
-    "start": 6.24,
-    "end": 6.44
+    "word": "escuro.",
+    "start": 7.2,
+    "end": 7.58
    },
    {
-    "word": "de",
-    "start": 6.44,
-    "end": 6.68
+    "word": "Vamos",
+    "start": 8.42,
+    "end": 8.6
    },
    {
-    "word": "imprimir.",
-    "start": 6.68,
-    "end": 7.36
-   },
-   {
-    "word": "O",
-    "start": 7.62,
-    "end": 7.72
-   },
-   {
-    "word": "Windows",
-    "start": 7.72,
-    "end": 8.04
-   },
-   {
-    "word": "cria",
-    "start": 8.04,
-    "end": 8.3
+    "word": "seguir",
+    "start": 8.6,
+    "end": 8.84
    },
    {
     "word": "uma",
-    "start": 8.3,
-    "end": 8.62
+    "start": 8.84,
+    "end": 8.98
    },
    {
-    "word": "porta",
-    "start": 8.62,
-    "end": 8.92
+    "word": "ordem",
+    "start": 8.98,
+    "end": 9.26
    },
    {
-    "word": "nova,",
-    "start": 8.92,
-    "end": 9.34
+    "word": "lógica:",
+    "start": 9.26,
+    "end": 9.78
    },
    {
-    "word": "a",
-    "start": 9.34,
-    "end": 9.7
+    "word": "primeiro,",
+    "start": 10.08,
+    "end": 10.38
    },
    {
-    "word": "USB002,",
-    "start": 9.7,
-    "end": 10.2
+    "word": "um",
+    "start": 10.38,
+    "end": 11.1
    },
    {
-    "word": "mas",
-    "start": 11.54,
-    "end": 11.72
+    "word": "teste",
+    "start": 11.1,
+    "end": 11.36
    },
    {
-    "word": "a",
-    "start": 11.72,
-    "end": 11.9
+    "word": "que",
+    "start": 11.36,
+    "end": 11.56
    },
    {
-    "word": "fila",
-    "start": 11.9,
-    "end": 12.1
+    "word": "mostra",
+    "start": 11.56,
+    "end": 11.8
    },
    {
-    "word": "continua",
-    "start": 12.1,
-    "end": 12.42
+    "word": "onde",
+    "start": 11.8,
+    "end": 12.0
    },
    {
-    "word": "apontando",
-    "start": 12.42,
-    "end": 12.84
+    "word": "está",
+    "start": 12.0,
+    "end": 12.14
    },
    {
-    "word": "para",
-    "start": 12.84,
-    "end": 13.04
+    "word": "o",
+    "start": 12.14,
+    "end": 12.34
    },
    {
-    "word": "a",
-    "start": 13.04,
-    "end": 13.18
+    "word": "problema.",
+    "start": 12.34,
+    "end": 12.64
    },
    {
-    "word": "antiga,",
-    "start": 13.18,
+    "word": "Depois,",
+    "start": 13.22,
     "end": 13.54
    },
    {
     "word": "a",
     "start": 13.54,
-    "end": 13.94
+    "end": 13.76
    },
    {
-    "word": "USB001.",
-    "start": 13.94,
-    "end": 14.46
-   },
-   {
-    "word": "Para",
-    "start": 15.72,
-    "end": 15.88
-   },
-   {
-    "word": "conferir,",
-    "start": 15.88,
-    "end": 16.48
-   },
-   {
-    "word": "abra",
-    "start": 16.64,
-    "end": 16.76
-   },
-   {
-    "word": "Impressoras",
-    "start": 16.76,
-    "end": 17.42
-   },
-   {
-    "word": "e",
-    "start": 17.42,
-    "end": 17.72
-   },
-   {
-    "word": "scanners,",
-    "start": 17.72,
-    "end": 18.22
-   },
-   {
-    "word": "clique",
-    "start": 18.56,
-    "end": 18.8
-   },
-   {
-    "word": "na",
-    "start": 18.8,
-    "end": 18.96
-   },
-   {
-    "word": "impressora",
-    "start": 18.96,
-    "end": 19.46
-   },
-   {
-    "word": "e",
-    "start": 19.46,
-    "end": 19.68
-   },
-   {
-    "word": "em",
-    "start": 19.68,
-    "end": 19.86
-   },
-   {
-    "word": "Propriedades",
-    "start": 19.86,
-    "end": 20.42
-   },
-   {
-    "word": "da",
-    "start": 20.42,
-    "end": 20.64
-   },
-   {
-    "word": "impressora.",
-    "start": 20.64,
-    "end": 21.18
-   },
-   {
-    "word": "Na",
-    "start": 21.58,
-    "end": 21.7
-   },
-   {
-    "word": "aba",
-    "start": 21.7,
-    "end": 21.96
-   },
-   {
-    "word": "Portas,",
-    "start": 21.96,
-    "end": 22.46
-   },
-   {
-    "word": "veja",
-    "start": 22.62,
-    "end": 22.76
-   },
-   {
-    "word": "qual",
-    "start": 22.76,
-    "end": 23.02
-   },
-   {
-    "word": "porta",
-    "start": 23.02,
-    "end": 23.38
-   },
-   {
-    "word": "está",
-    "start": 23.38,
-    "end": 23.6
-   },
-   {
-    "word": "marcada.",
-    "start": 23.6,
-    "end": 24.62
-   },
-   {
-    "word": "Marque",
-    "start": 24.82,
-    "end": 25.06
-   },
-   {
-    "word": "a",
-    "start": 25.06,
-    "end": 25.24
-   },
-   {
-    "word": "porta",
-    "start": 25.24,
-    "end": 25.44
-   },
-   {
-    "word": "virtual",
-    "start": 25.44,
-    "end": 25.88
-   },
-   {
-    "word": "para",
-    "start": 25.88,
-    "end": 26.18
-   },
-   {
-    "word": "USB",
-    "start": 26.4,
-    "end": 26.74
-   },
-   {
-    "word": "da",
-    "start": 26.74,
-    "end": 26.96
-   },
-   {
-    "word": "impressora",
-    "start": 26.96,
-    "end": 27.4
-   },
-   {
-    "word": "conectada.",
-    "start": 27.4,
-    "end": 28.12
-   },
-   {
-    "word": "Se",
-    "start": 28.66,
-    "end": 28.88
-   },
-   {
-    "word": "houver",
-    "start": 28.88,
-    "end": 29.16
-   },
-   {
-    "word": "mais",
-    "start": 29.16,
-    "end": 29.48
-   },
-   {
-    "word": "de",
-    "start": 29.48,
-    "end": 29.66
-   },
-   {
-    "word": "uma,",
-    "start": 29.66,
-    "end": 29.96
-   },
-   {
-    "word": "teste",
-    "start": 30.22,
-    "end": 30.44
-   },
-   {
-    "word": "a",
-    "start": 30.44,
-    "end": 30.64
-   },
-   {
-    "word": "de",
-    "start": 30.64,
-    "end": 30.78
-   },
-   {
-    "word": "número",
-    "start": 30.78,
-    "end": 30.98
-   },
-   {
-    "word": "maior,",
-    "start": 30.98,
-    "end": 31.4
-   },
-   {
-    "word": "que",
-    "start": 31.68,
-    "end": 31.82
-   },
-   {
-    "word": "costuma",
-    "start": 31.82,
-    "end": 32.12
-   },
-   {
-    "word": "ser",
-    "start": 32.12,
-    "end": 32.3
-   },
-   {
-    "word": "a",
-    "start": 32.3,
-    "end": 32.44
-   },
-   {
-    "word": "mais",
-    "start": 32.44,
-    "end": 32.58
-   },
-   {
-    "word": "recente.",
-    "start": 32.58,
-    "end": 33.24
-   },
-   {
-    "word": "Clique",
-    "start": 33.7,
-    "end": 33.88
-   },
-   {
-    "word": "em",
-    "start": 33.88,
-    "end": 34.02
-   },
-   {
-    "word": "Aplicar",
-    "start": 34.02,
-    "end": 34.6
-   },
-   {
-    "word": "e,",
-    "start": 34.6,
-    "end": 34.78
-   },
-   {
-    "word": "na",
-    "start": 34.86,
-    "end": 34.94
-   },
-   {
-    "word": "aba",
-    "start": 34.9,
-    "end": 35.12
-   },
-   {
-    "word": "Geral,",
-    "start": 35.12,
-    "end": 35.5
-   },
-   {
-    "word": "imprima",
-    "start": 35.8,
-    "end": 36.0
-   },
-   {
-    "word": "uma",
-    "start": 36.0,
-    "end": 36.18
-   },
-   {
-    "word": "página",
-    "start": 36.18,
-    "end": 36.5
-   },
-   {
-    "word": "de",
-    "start": 36.5,
-    "end": 36.82
-   },
-   {
-    "word": "teste.",
-    "start": 36.82,
-    "end": 37.08
-   },
-   {
-    "word": "Na",
-    "start": 37.62,
-    "end": 37.74
-   },
-   {
-    "word": "dúvida,",
-    "start": 37.74,
-    "end": 38.16
-   },
-   {
-    "word": "volte",
-    "start": 38.36,
-    "end": 38.44
-   },
-   {
-    "word": "o",
-    "start": 38.44,
-    "end": 38.64
-   },
-   {
-    "word": "cabo",
-    "start": 38.64,
-    "end": 38.8
-   },
-   {
-    "word": "para",
-    "start": 38.8,
-    "end": 39.06
-   },
-   {
-    "word": "a",
-    "start": 39.06,
-    "end": 39.18
-   },
-   {
-    "word": "porta",
-    "start": 39.18,
-    "end": 39.42
-   },
-   {
-    "word": "USB",
-    "start": 39.42,
-    "end": 40.02
-   },
-   {
-    "word": "original.",
-    "start": 40.02,
-    "end": 40.6
-   }
-  ]
- },
- "09_spooler.mp3": {
-  "duration": 30.221,
-  "whisper": "Se a porta está certa, mas nada sai e a fila fica travada, reinicie o Spooler, o serviço que cuida da fila de impressão. No menu Iniciar, pesquise Serviços e abra. Procure Spooler de Impressão, clique com o botão direito e escolha Reiniciar. Confira se o tipo de inicialização está como automático. Se a fila continuar travada, para o serviço, apague os arquivos da pasta Windows System 32, Spool Printers e inicie o serviço de novo.",
-  "words": [
-   {
-    "word": "Se",
-    "start": 0,
-    "end": 0.68
-   },
-   {
-    "word": "a",
-    "start": 0.68,
-    "end": 0.9
-   },
-   {
-    "word": "porta",
-    "start": 0.9,
-    "end": 1.14
-   },
-   {
-    "word": "está",
-    "start": 1.14,
-    "end": 1.44
-   },
-   {
-    "word": "certa,",
-    "start": 1.44,
-    "end": 1.96
-   },
-   {
-    "word": "mas",
-    "start": 2.36,
-    "end": 2.52
-   },
-   {
-    "word": "nada",
-    "start": 2.52,
-    "end": 2.82
-   },
-   {
-    "word": "sai",
-    "start": 2.82,
-    "end": 3.2
-   },
-   {
-    "word": "e",
-    "start": 3.2,
-    "end": 3.62
-   },
-   {
-    "word": "a",
-    "start": 3.62,
-    "end": 3.8
-   },
-   {
-    "word": "fila",
-    "start": 3.8,
-    "end": 3.94
-   },
-   {
-    "word": "fica",
-    "start": 3.94,
-    "end": 4.24
-   },
-   {
-    "word": "travada,",
-    "start": 4.24,
-    "end": 4.98
-   },
-   {
-    "word": "reinicie",
-    "start": 5.26,
-    "end": 5.58
-   },
-   {
-    "word": "o",
-    "start": 5.58,
-    "end": 5.84
-   },
-   {
-    "word": "spooler,",
-    "start": 5.84,
-    "end": 6.26
-   },
-   {
-    "word": "o",
-    "start": 6.56,
-    "end": 6.72
-   },
-   {
-    "word": "serviço",
-    "start": 6.72,
-    "end": 6.98
-   },
-   {
-    "word": "que",
-    "start": 6.98,
-    "end": 7.22
-   },
-   {
-    "word": "cuida",
-    "start": 7.22,
-    "end": 7.38
-   },
-   {
-    "word": "da",
-    "start": 7.38,
-    "end": 7.6
-   },
-   {
-    "word": "fila",
-    "start": 7.6,
-    "end": 7.84
-   },
-   {
-    "word": "de",
-    "start": 7.84,
-    "end": 8.04
-   },
-   {
-    "word": "impressão.",
-    "start": 8.04,
-    "end": 8.88
-   },
-   {
-    "word": "No",
-    "start": 9.32,
-    "end": 9.4
-   },
-   {
-    "word": "menu",
-    "start": 9.4,
-    "end": 9.64
-   },
-   {
-    "word": "Iniciar,",
-    "start": 9.64,
-    "end": 10.34
-   },
-   {
-    "word": "pesquise",
-    "start": 10.54,
-    "end": 10.86
-   },
-   {
-    "word": "Serviços",
-    "start": 10.86,
-    "end": 11.54
-   },
-   {
-    "word": "e",
-    "start": 11.54,
-    "end": 11.84
-   },
-   {
-    "word": "abra.",
-    "start": 11.84,
-    "end": 12.24
-   },
-   {
-    "word": "Procure",
-    "start": 13.0,
-    "end": 13.4
-   },
-   {
-    "word": "Spooler",
-    "start": 13.4,
-    "end": 13.88
-   },
-   {
-    "word": "de",
-    "start": 13.88,
+    "word": "parte",
+    "start": 13.76,
     "end": 14.08
    },
    {
-    "word": "impressão,",
+    "word": "física,",
     "start": 14.08,
-    "end": 14.6
+    "end": 14.5
    },
    {
-    "word": "clique",
-    "start": 14.74,
-    "end": 14.86
-   },
-   {
-    "word": "com",
-    "start": 14.86,
-    "end": 15.04
-   },
-   {
-    "word": "o",
-    "start": 15.04,
+    "word": "a",
+    "start": 14.98,
     "end": 15.12
    },
    {
-    "word": "botão",
-    "start": 15.04,
-    "end": 15.38
+    "word": "energia",
+    "start": 15.12,
+    "end": 15.36
    },
    {
-    "word": "direito",
-    "start": 15.38,
-    "end": 15.76
+    "word": "do",
+    "start": 15.36,
+    "end": 15.62
    },
    {
-    "word": "e",
-    "start": 15.76,
-    "end": 16.08
-   },
-   {
-    "word": "escolha",
-    "start": 16.08,
-    "end": 16.38
-   },
-   {
-    "word": "Reiniciar.",
-    "start": 16.38,
-    "end": 17.42
-   },
-   {
-    "word": "Confira",
-    "start": 17.86,
-    "end": 18.12
-   },
-   {
-    "word": "se",
-    "start": 18.12,
-    "end": 18.24
+    "word": "USB,",
+    "start": 15.62,
+    "end": 15.98
    },
    {
     "word": "o",
-    "start": 18.24,
-    "end": 18.32
+    "start": 16.62,
+    "end": 16.8
    },
    {
-    "word": "tipo",
-    "start": 18.32,
-    "end": 18.68
+    "word": "driver,",
+    "start": 16.8,
+    "end": 17.18
    },
    {
-    "word": "de",
-    "start": 18.68,
-    "end": 18.92
+    "word": "a",
+    "start": 17.6,
+    "end": 17.72
    },
    {
-    "word": "inicialização",
-    "start": 18.92,
-    "end": 19.58
+    "word": "porta",
+    "start": 17.72,
+    "end": 17.9
    },
    {
-    "word": "está",
-    "start": 19.58,
+    "word": "da",
+    "start": 17.9,
+    "end": 18.14
+   },
+   {
+    "word": "impressora",
+    "start": 18.14,
+    "end": 18.66
+   },
+   {
+    "word": "e",
+    "start": 18.66,
+    "end": 18.9
+   },
+   {
+    "word": "o",
+    "start": 18.9,
+    "end": 19.1
+   },
+   {
+    "word": "spooler.",
+    "start": 19.1,
     "end": 19.9
    },
    {
-    "word": "como",
+    "word": "No",
     "start": 19.9,
     "end": 20.22
    },
    {
-    "word": "Automático.",
+    "word": "final,",
     "start": 20.22,
-    "end": 20.94
-   },
-   {
-    "word": "Se",
-    "start": 21.62,
-    "end": 21.8
-   },
-   {
-    "word": "a",
-    "start": 21.8,
-    "end": 21.94
-   },
-   {
-    "word": "fila",
-    "start": 21.94,
-    "end": 22.16
-   },
-   {
-    "word": "continuar",
-    "start": 22.16,
-    "end": 22.54
-   },
-   {
-    "word": "travada,",
-    "start": 22.54,
-    "end": 23.18
-   },
-   {
-    "word": "pare",
-    "start": 23.4,
-    "end": 23.48
-   },
-   {
-    "word": "o",
-    "start": 23.4,
-    "end": 23.64
-   },
-   {
-    "word": "serviço,",
-    "start": 23.64,
-    "end": 24.08
-   },
-   {
-    "word": "apague",
-    "start": 24.24,
-    "end": 24.4
-   },
-   {
-    "word": "os",
-    "start": 24.4,
-    "end": 24.64
-   },
-   {
-    "word": "arquivos",
-    "start": 24.64,
-    "end": 24.9
-   },
-   {
-    "word": "da",
-    "start": 24.9,
-    "end": 25.18
-   },
-   {
-    "word": "pasta",
-    "start": 25.18,
-    "end": 25.4
-   },
-   {
-    "word": "Windows,",
-    "start": 25.4,
-    "end": 25.98
-   },
-   {
-    "word": "System32,",
-    "start": 25.98,
-    "end": 26.34
-   },
-   {
-    "word": "spool,",
-    "start": 27.84,
-    "end": 28.12
-   },
-   {
-    "word": "PRINTERS,",
-    "start": 28.12,
-    "end": 28.74
-   },
-   {
-    "word": "e",
-    "start": 28.74,
-    "end": 28.98
-   },
-   {
-    "word": "inicie",
-    "start": 28.98,
-    "end": 29.22
-   },
-   {
-    "word": "o",
-    "start": 29.22,
-    "end": 29.38
-   },
-   {
-    "word": "serviço",
-    "start": 29.38,
-    "end": 29.74
-   },
-   {
-    "word": "de",
-    "start": 29.74,
-    "end": 29.92
-   },
-   {
-    "word": "novo.",
-    "start": 29.92,
-    "end": 30.12
-   }
-  ]
- },
- "10_termicas.mp3": {
-  "duration": 34.959,
-  "whisper": "Nas impressoras térmicas de PDV tem um detalhe a mais. Muitas podem trabalhar pela fila do Windows ou por uma porta com virtual. Epson, Bematec e Elgin oferecem esses dois modos em vários modelos. Se o seu sistema de vendas imprime por com, abra no gerenciador de dispositivos a categoria portas com e LPT, veja o número que a impressora recebeu, por exemplo com 3, e configure exatamente esse número no sistema. Se o driver criou a com 7 e o sistema está na com 3, parece que o USB não reconhece, mas é só a porta errada.",
-  "words": [
-   {
-    "word": "Nas",
-    "start": 0,
-    "end": 0.3
-   },
-   {
-    "word": "impressoras",
-    "start": 0.3,
-    "end": 0.86
-   },
-   {
-    "word": "térmicas",
-    "start": 0.86,
-    "end": 1.34
-   },
-   {
-    "word": "de",
-    "start": 1.34,
-    "end": 1.66
-   },
-   {
-    "word": "PDV,",
-    "start": 1.66,
-    "end": 2.32
+    "end": 20.64
    },
    {
     "word": "tem",
-    "start": 2.32,
-    "end": 2.54
+    "start": 20.84,
+    "end": 20.98
    },
    {
-    "word": "um",
-    "start": 2.54,
-    "end": 2.76
+    "word": "dicas",
+    "start": 20.98,
+    "end": 21.42
    },
    {
-    "word": "detalhe",
-    "start": 2.76,
-    "end": 3.1
+    "word": "para",
+    "start": 21.42,
+    "end": 21.68
    },
    {
-    "word": "a",
-    "start": 3.1,
-    "end": 3.22
-   },
-   {
-    "word": "mais.",
-    "start": 3.22,
-    "end": 3.78
-   },
-   {
-    "word": "Muitas",
-    "start": 4.28,
-    "end": 4.62
-   },
-   {
-    "word": "podem",
-    "start": 4.62,
-    "end": 4.84
-   },
-   {
-    "word": "trabalhar",
-    "start": 4.84,
-    "end": 5.22
-   },
-   {
-    "word": "pela",
-    "start": 5.22,
-    "end": 5.46
-   },
-   {
-    "word": "fila",
-    "start": 5.46,
-    "end": 5.68
-   },
-   {
-    "word": "do",
-    "start": 5.68,
-    "end": 5.86
-   },
-   {
-    "word": "Windows",
-    "start": 5.86,
-    "end": 6.22
-   },
-   {
-    "word": "ou",
-    "start": 6.22,
-    "end": 6.46
-   },
-   {
-    "word": "por",
-    "start": 6.46,
-    "end": 6.62
-   },
-   {
-    "word": "uma",
-    "start": 6.62,
-    "end": 6.84
-   },
-   {
-    "word": "porta",
-    "start": 6.84,
-    "end": 7.12
-   },
-   {
-    "word": "COM",
-    "start": 7.12,
-    "end": 7.24
-   },
-   {
-    "word": "virtual.",
-    "start": 7.24,
-    "end": 7.86
-   },
-   {
-    "word": "Epson,",
-    "start": 8.44,
-    "end": 8.84
-   },
-   {
-    "word": "Bematech",
-    "start": 8.92,
-    "end": 9.62
-   },
-   {
-    "word": "e",
-    "start": 9.62,
-    "end": 9.7
-   },
-   {
-    "word": "Elgin",
-    "start": 9.7,
-    "end": 10.22
-   },
-   {
-    "word": "oferecem",
-    "start": 10.22,
-    "end": 10.92
-   },
-   {
-    "word": "esses",
-    "start": 10.92,
-    "end": 11.2
-   },
-   {
-    "word": "dois",
-    "start": 11.2,
-    "end": 11.5
-   },
-   {
-    "word": "modos",
-    "start": 11.5,
-    "end": 11.84
-   },
-   {
-    "word": "em",
-    "start": 11.84,
-    "end": 12.02
-   },
-   {
-    "word": "vários",
-    "start": 12.02,
-    "end": 12.32
-   },
-   {
-    "word": "modelos.",
-    "start": 12.32,
-    "end": 12.9
-   },
-   {
-    "word": "Se",
-    "start": 13.66,
-    "end": 13.78
-   },
-   {
-    "word": "o",
-    "start": 13.78,
-    "end": 13.92
-   },
-   {
-    "word": "seu",
-    "start": 13.92,
-    "end": 14.06
-   },
-   {
-    "word": "sistema",
-    "start": 14.06,
-    "end": 14.34
-   },
-   {
-    "word": "de",
-    "start": 14.34,
-    "end": 14.52
-   },
-   {
-    "word": "vendas",
-    "start": 14.52,
-    "end": 14.8
-   },
-   {
-    "word": "imprime",
-    "start": 14.8,
-    "end": 15.18
-   },
-   {
-    "word": "por",
-    "start": 15.18,
-    "end": 15.46
-   },
-   {
-    "word": "COM,",
-    "start": 15.46,
-    "end": 15.76
-   },
-   {
-    "word": "abra",
-    "start": 16.26,
-    "end": 16.46
-   },
-   {
-    "word": "no",
-    "start": 16.46,
-    "end": 16.62
-   },
-   {
-    "word": "Gerenciador",
-    "start": 16.62,
-    "end": 17.2
-   },
-   {
-    "word": "de",
-    "start": 17.2,
-    "end": 17.52
-   },
-   {
-    "word": "Dispositivos",
-    "start": 17.52,
-    "end": 18.12
-   },
-   {
-    "word": "a",
-    "start": 18.12,
-    "end": 18.34
-   },
-   {
-    "word": "categoria",
-    "start": 18.34,
-    "end": 18.76
-   },
-   {
-    "word": "Portas",
-    "start": 18.76,
-    "end": 19.26
-   },
-   {
-    "word": "COM",
-    "start": 19.26,
-    "end": 19.58
-   },
-   {
-    "word": "e",
-    "start": 19.58,
-    "end": 20.12
-   },
-   {
-    "word": "LPT,",
-    "start": 20.12,
-    "end": 21.02
-   },
-   {
-    "word": "veja",
-    "start": 21.38,
-    "end": 21.48
-   },
-   {
-    "word": "o",
-    "start": 21.48,
-    "end": 21.64
-   },
-   {
-    "word": "número",
-    "start": 21.64,
+    "word": "as",
+    "start": 21.68,
     "end": 21.84
    },
    {
-    "word": "que",
+    "word": "impressoras",
     "start": 21.84,
-    "end": 22.02
+    "end": 22.28
    },
    {
-    "word": "a",
-    "start": 22.02,
-    "end": 22.2
+    "word": "térmicas",
+    "start": 22.28,
+    "end": 23.08
    },
    {
-    "word": "impressora",
-    "start": 22.2,
-    "end": 22.58
+    "word": "de",
+    "start": 23.08,
+    "end": 23.46
    },
    {
-    "word": "recebeu,",
-    "start": 22.58,
-    "end": 23.22
+    "word": "PDV.",
+    "start": 23.46,
+    "end": 24.08
+   }
+  ]
+ },
+ "02_teste.mp3": {
+  "duration": 34.315,
+  "whisper": "Comece pelo teste decisivo. Clique com o botão direito no menu iniciar e abra o gerenciador de dispositivos. Deixe a janela aberta, desconecte o cabo USB da impressora, espere uns cinco segundos e conecte de novo. Observe o que muda na lista. Se nada muda, o Windows nem percebeu a impressora e o problema é físico. Se aparece dispositivo USB desconhecido, ele percebeu, mas não consegue conversar com ela. E se a impressora aparece em filas de impressão ou em portas com e LPT, o USB está funcionando e o problema é de driver, de porta ou de fila.",
+  "words": [
+   {
+    "word": "Comece",
+    "start": 0.2,
+    "end": 0.72
    },
    {
-    "word": "por",
-    "start": 23.22,
-    "end": 23.42
+    "word": "pelo",
+    "start": 0.72,
+    "end": 0.94
    },
    {
-    "word": "exemplo",
-    "start": 23.42,
-    "end": 23.76
+    "word": "teste",
+    "start": 0.94,
+    "end": 1.28
    },
    {
-    "word": "COM3,",
-    "start": 23.76,
-    "end": 24.1
+    "word": "decisivo.",
+    "start": 1.28,
+    "end": 2.0
    },
    {
-    "word": "e",
-    "start": 24.94,
-    "end": 25.24
+    "word": "Clique",
+    "start": 2.24,
+    "end": 2.4
    },
    {
-    "word": "configure",
-    "start": 25.24,
-    "end": 25.5
+    "word": "com",
+    "start": 2.4,
+    "end": 2.62
    },
    {
-    "word": "exatamente",
-    "start": 25.5,
-    "end": 26.02
+    "word": "o",
+    "start": 2.62,
+    "end": 2.7
    },
    {
-    "word": "esse",
-    "start": 26.02,
-    "end": 26.2
+    "word": "botão",
+    "start": 2.7,
+    "end": 2.98
    },
    {
-    "word": "número",
-    "start": 26.2,
-    "end": 26.44
+    "word": "direito",
+    "start": 2.98,
+    "end": 3.32
    },
    {
     "word": "no",
-    "start": 26.44,
-    "end": 26.64
+    "start": 3.32,
+    "end": 3.46
    },
    {
-    "word": "sistema.",
-    "start": 26.64,
-    "end": 27.08
+    "word": "menu",
+    "start": 3.46,
+    "end": 3.7
    },
    {
-    "word": "Se",
-    "start": 27.52,
-    "end": 27.92
-   },
-   {
-    "word": "o",
-    "start": 27.92,
-    "end": 28.08
-   },
-   {
-    "word": "driver",
-    "start": 28.08,
-    "end": 28.32
-   },
-   {
-    "word": "criou",
-    "start": 28.32,
-    "end": 28.7
-   },
-   {
-    "word": "a",
-    "start": 28.7,
-    "end": 28.88
-   },
-   {
-    "word": "COM7",
-    "start": 28.88,
-    "end": 29.04
+    "word": "Iniciar",
+    "start": 3.7,
+    "end": 4.36
    },
    {
     "word": "e",
-    "start": 29.4,
-    "end": 29.7
+    "start": 4.36,
+    "end": 4.66
+   },
+   {
+    "word": "abra",
+    "start": 4.66,
+    "end": 4.9
    },
    {
     "word": "o",
-    "start": 29.7,
-    "end": 29.84
+    "start": 4.9,
+    "end": 5.14
    },
    {
-    "word": "sistema",
-    "start": 29.84,
+    "word": "Gerenciador",
+    "start": 5.14,
+    "end": 5.6
+   },
+   {
+    "word": "de",
+    "start": 5.6,
+    "end": 5.9
+   },
+   {
+    "word": "Dispositivos.",
+    "start": 5.9,
+    "end": 6.76
+   },
+   {
+    "word": "Deixe",
+    "start": 7.02,
+    "end": 7.22
+   },
+   {
+    "word": "a",
+    "start": 7.22,
+    "end": 7.32
+   },
+   {
+    "word": "janela",
+    "start": 7.32,
+    "end": 7.62
+   },
+   {
+    "word": "aberta,",
+    "start": 7.62,
+    "end": 8.14
+   },
+   {
+    "word": "desconecte",
+    "start": 8.48,
+    "end": 8.9
+   },
+   {
+    "word": "o",
+    "start": 8.9,
+    "end": 9.08
+   },
+   {
+    "word": "cabo",
+    "start": 9.08,
+    "end": 9.24
+   },
+   {
+    "word": "USB",
+    "start": 9.24,
+    "end": 9.66
+   },
+   {
+    "word": "da",
+    "start": 9.66,
+    "end": 9.88
+   },
+   {
+    "word": "impressora,",
+    "start": 9.88,
+    "end": 10.3
+   },
+   {
+    "word": "espere",
+    "start": 10.64,
+    "end": 10.86
+   },
+   {
+    "word": "uns",
+    "start": 10.86,
+    "end": 11.08
+   },
+   {
+    "word": "cinco",
+    "start": 11.08,
+    "end": 11.34
+   },
+   {
+    "word": "segundos",
+    "start": 11.34,
+    "end": 11.78
+   },
+   {
+    "word": "e",
+    "start": 11.78,
+    "end": 12.08
+   },
+   {
+    "word": "conecte",
+    "start": 12.08,
+    "end": 12.44
+   },
+   {
+    "word": "de",
+    "start": 12.44,
+    "end": 12.62
+   },
+   {
+    "word": "novo.",
+    "start": 12.62,
+    "end": 12.88
+   },
+   {
+    "word": "Observe",
+    "start": 13.26,
+    "end": 13.62
+   },
+   {
+    "word": "o",
+    "start": 13.62,
+    "end": 13.74
+   },
+   {
+    "word": "que",
+    "start": 13.74,
+    "end": 13.9
+   },
+   {
+    "word": "muda",
+    "start": 13.9,
+    "end": 14.04
+   },
+   {
+    "word": "na",
+    "start": 14.04,
+    "end": 14.22
+   },
+   {
+    "word": "lista.",
+    "start": 14.22,
+    "end": 14.58
+   },
+   {
+    "word": "Se",
+    "start": 14.94,
+    "end": 15.12
+   },
+   {
+    "word": "nada",
+    "start": 15.12,
+    "end": 15.42
+   },
+   {
+    "word": "muda,",
+    "start": 15.42,
+    "end": 15.78
+   },
+   {
+    "word": "o",
+    "start": 15.9,
+    "end": 16.04
+   },
+   {
+    "word": "Windows",
+    "start": 16.04,
+    "end": 16.26
+   },
+   {
+    "word": "nem",
+    "start": 16.26,
+    "end": 16.56
+   },
+   {
+    "word": "percebeu",
+    "start": 16.56,
+    "end": 16.94
+   },
+   {
+    "word": "a",
+    "start": 16.94,
+    "end": 17.1
+   },
+   {
+    "word": "impressora,",
+    "start": 17.1,
+    "end": 17.62
+   },
+   {
+    "word": "e",
+    "start": 17.62,
+    "end": 18.02
+   },
+   {
+    "word": "o",
+    "start": 18.02,
+    "end": 18.2
+   },
+   {
+    "word": "problema",
+    "start": 18.2,
+    "end": 18.46
+   },
+   {
+    "word": "é",
+    "start": 18.46,
+    "end": 18.74
+   },
+   {
+    "word": "físico.",
+    "start": 18.74,
+    "end": 19.16
+   },
+   {
+    "word": "Se",
+    "start": 19.32,
+    "end": 19.48
+   },
+   {
+    "word": "aparece",
+    "start": 19.48,
+    "end": 19.84
+   },
+   {
+    "word": "Dispositivo",
+    "start": 19.84,
+    "end": 20.48
+   },
+   {
+    "word": "USB",
+    "start": 20.48,
+    "end": 20.92
+   },
+   {
+    "word": "desconhecido,",
+    "start": 20.92,
+    "end": 21.68
+   },
+   {
+    "word": "ele",
+    "start": 21.9,
+    "end": 22.14
+   },
+   {
+    "word": "percebeu,",
+    "start": 22.14,
+    "end": 22.82
+   },
+   {
+    "word": "mas",
+    "start": 22.84,
+    "end": 23.0
+   },
+   {
+    "word": "não",
+    "start": 23.0,
+    "end": 23.28
+   },
+   {
+    "word": "consegue",
+    "start": 23.28,
+    "end": 23.5
+   },
+   {
+    "word": "conversar",
+    "start": 23.5,
+    "end": 24.04
+   },
+   {
+    "word": "com",
+    "start": 24.04,
+    "end": 24.24
+   },
+   {
+    "word": "ela.",
+    "start": 24.24,
+    "end": 24.46
+   },
+   {
+    "word": "E",
+    "start": 24.96,
+    "end": 25.16
+   },
+   {
+    "word": "se",
+    "start": 25.16,
+    "end": 25.32
+   },
+   {
+    "word": "a",
+    "start": 25.32,
+    "end": 25.42
+   },
+   {
+    "word": "impressora",
+    "start": 25.42,
+    "end": 25.78
+   },
+   {
+    "word": "aparece",
+    "start": 25.78,
+    "end": 26.18
+   },
+   {
+    "word": "em",
+    "start": 26.18,
+    "end": 26.4
+   },
+   {
+    "word": "Filas",
+    "start": 26.4,
+    "end": 26.64
+   },
+   {
+    "word": "de",
+    "start": 26.64,
+    "end": 26.86
+   },
+   {
+    "word": "impressão",
+    "start": 26.86,
+    "end": 27.32
+   },
+   {
+    "word": "ou",
+    "start": 27.32,
+    "end": 27.52
+   },
+   {
+    "word": "em",
+    "start": 27.52,
+    "end": 27.76
+   },
+   {
+    "word": "Portas",
+    "start": 27.76,
+    "end": 28.12
+   },
+   {
+    "word": "COM",
+    "start": 28.12,
+    "end": 28.38
+   },
+   {
+    "word": "e",
+    "start": 28.38,
+    "end": 28.68
+   },
+   {
+    "word": "LPT,",
+    "start": 28.68,
+    "end": 29.62
+   },
+   {
+    "word": "o",
+    "start": 29.72,
+    "end": 29.86
+   },
+   {
+    "word": "USB",
+    "start": 29.86,
     "end": 30.12
    },
    {
     "word": "está",
     "start": 30.12,
-    "end": 30.32
+    "end": 30.34
    },
    {
-    "word": "na",
-    "start": 30.32,
-    "end": 30.46
-   },
-   {
-    "word": "COM3,",
-    "start": 30.46,
-    "end": 30.64
-   },
-   {
-    "word": "parece",
-    "start": 31.74,
-    "end": 31.84
-   },
-   {
-    "word": "que",
-    "start": 31.84,
-    "end": 32.02
-   },
-   {
-    "word": "o",
-    "start": 32.02,
-    "end": 32.22
-   },
-   {
-    "word": "USB",
-    "start": 32.22,
-    "end": 32.6
-   },
-   {
-    "word": "não",
-    "start": 32.6,
-    "end": 32.94
-   },
-   {
-    "word": "reconhece,",
-    "start": 32.94,
-    "end": 33.54
-   },
-   {
-    "word": "mas",
-    "start": 33.54,
-    "end": 33.84
-   },
-   {
-    "word": "é",
-    "start": 33.84,
-    "end": 33.96
-   },
-   {
-    "word": "só",
-    "start": 33.96,
-    "end": 34.08
-   },
-   {
-    "word": "a",
-    "start": 34.08,
-    "end": 34.26
-   },
-   {
-    "word": "porta",
-    "start": 34.26,
-    "end": 34.44
-   },
-   {
-    "word": "errada.",
-    "start": 34.44,
-    "end": 34.8
-   }
-  ]
- },
- "11_resumo.mp3": {
-  "duration": 18.306,
-  "whisper": "Resumindo a ordem, o teste no gerenciador de dispositivos, depois cabo, porta e fonte, a economia de energia, o driver do modelo exato, a porta da impressora, o spooler e, nas térmicas, a porta conserta. Seguindo essa sequência, você acha a causa sem ficar reinstalando tudo.",
-  "words": [
-   {
-    "word": "Resumindo",
-    "start": 0,
-    "end": 0.62
-   },
-   {
-    "word": "a",
-    "start": 0.62,
-    "end": 0.8
-   },
-   {
-    "word": "ordem:",
-    "start": 0.8,
-    "end": 1.58
-   },
-   {
-    "word": "o",
-    "start": 1.8,
-    "end": 1.88
-   },
-   {
-    "word": "teste",
-    "start": 1.86,
-    "end": 2.16
-   },
-   {
-    "word": "no",
-    "start": 2.16,
-    "end": 2.32
-   },
-   {
-    "word": "Gerenciador",
-    "start": 2.32,
-    "end": 2.88
-   },
-   {
-    "word": "de",
-    "start": 2.88,
-    "end": 3.2
-   },
-   {
-    "word": "Dispositivos,",
-    "start": 3.2,
-    "end": 3.92
-   },
-   {
-    "word": "depois",
-    "start": 4.3,
-    "end": 4.44
-   },
-   {
-    "word": "cabo,",
-    "start": 4.44,
-    "end": 4.72
-   },
-   {
-    "word": "porta",
-    "start": 4.98,
-    "end": 5.24
+    "word": "funcionando,",
+    "start": 30.34,
+    "end": 31.06
    },
    {
     "word": "e",
-    "start": 5.24,
-    "end": 5.48
+    "start": 31.06,
+    "end": 31.28
    },
    {
-    "word": "fonte,",
-    "start": 5.48,
-    "end": 5.88
+    "word": "o",
+    "start": 31.28,
+    "end": 31.48
    },
    {
-    "word": "a",
-    "start": 6.26,
-    "end": 6.36
+    "word": "problema",
+    "start": 31.48,
+    "end": 31.68
    },
    {
-    "word": "economia",
-    "start": 6.36,
-    "end": 6.68
+    "word": "é",
+    "start": 31.68,
+    "end": 31.84
    },
    {
     "word": "de",
-    "start": 6.68,
-    "end": 6.86
+    "start": 31.84,
+    "end": 32.04
    },
    {
-    "word": "energia,",
-    "start": 6.86,
-    "end": 7.22
+    "word": "driver,",
+    "start": 32.04,
+    "end": 32.52
    },
    {
-    "word": "o",
-    "start": 7.56,
-    "end": 7.7
-   },
-   {
-    "word": "driver",
-    "start": 7.7,
-    "end": 7.96
-   },
-   {
-    "word": "do",
-    "start": 7.96,
-    "end": 8.18
-   },
-   {
-    "word": "modelo",
-    "start": 8.18,
-    "end": 8.44
-   },
-   {
-    "word": "exato,",
-    "start": 8.44,
-    "end": 9.0
-   },
-   {
-    "word": "a",
-    "start": 9.4,
-    "end": 9.52
+    "word": "de",
+    "start": 32.96,
+    "end": 33.12
    },
    {
     "word": "porta",
-    "start": 9.52,
-    "end": 9.74
+    "start": 33.12,
+    "end": 33.4
    },
    {
-    "word": "da",
-    "start": 9.74,
-    "end": 9.94
+    "word": "ou",
+    "start": 33.4,
+    "end": 33.82
    },
    {
-    "word": "impressora,",
-    "start": 9.94,
-    "end": 10.5
+    "word": "de",
+    "start": 33.82,
+    "end": 34.04
    },
    {
-    "word": "o",
-    "start": 10.8,
-    "end": 10.98
-   },
-   {
-    "word": "spooler",
-    "start": 10.98,
-    "end": 11.44
-   },
-   {
-    "word": "e,",
-    "start": 11.44,
-    "end": 11.78
-   },
-   {
-    "word": "nas",
-    "start": 11.86,
-    "end": 12.04
-   },
-   {
-    "word": "térmicas,",
-    "start": 12.04,
-    "end": 12.64
-   },
-   {
-    "word": "a",
-    "start": 13.0,
-    "end": 13.08
-   },
-   {
-    "word": "porta",
-    "start": 13.08,
-    "end": 13.28
-   },
-   {
-    "word": "COM",
-    "start": 13.28,
-    "end": 14.12
-   },
-   {
-    "word": "certa.",
-    "start": 13.28,
-    "end": 14.12
-   },
-   {
-    "word": "Seguindo",
-    "start": 14.72,
-    "end": 15.02
-   },
-   {
-    "word": "essa",
-    "start": 15.02,
-    "end": 15.22
-   },
-   {
-    "word": "sequência,",
-    "start": 15.22,
-    "end": 15.82
-   },
-   {
-    "word": "você",
-    "start": 16.04,
-    "end": 16.14
-   },
-   {
-    "word": "acha",
-    "start": 16.14,
-    "end": 16.44
-   },
-   {
-    "word": "a",
-    "start": 16.44,
-    "end": 16.56
-   },
-   {
-    "word": "causa",
-    "start": 16.56,
-    "end": 16.78
-   },
-   {
-    "word": "sem",
-    "start": 16.78,
-    "end": 17.06
-   },
-   {
-    "word": "ficar",
-    "start": 17.06,
-    "end": 17.36
-   },
-   {
-    "word": "reinstalando",
-    "start": 17.36,
-    "end": 18.04
-   },
-   {
-    "word": "tudo.",
-    "start": 18.04,
-    "end": 18.28
+    "word": "fila.",
+    "start": 34.04,
+    "end": 34.3
    }
   ]
  },
- "12_fechamento.mp3": {
-  "duration": 10.211,
-  "whisper": "O passo a passo completo com os links dos drivers por modelo está no site Printer Atlas .com Se ajudou, deixe seu like e se inscreva para ver os próximos tutoriais.",
+ "03_fisico.mp3": {
+  "duration": 29.221,
+  "whisper": "Se nada muda, comece pelo físico. Primeiro, confira se a impressora está ligada na tomada pela fonte dela. A maioria das térmicas de PDV não liga só pelo cabo USB. Depois, troque o cabo por outro curto e bom, do tipo A para B, aquele de ponta quadrada. Ligue direto, numa porta de trás do computador ou direto no notebook, sem hub e sem extensão. E, se a impressora tiver seleitor de interface, confirme que ele está em USB, e não em serial ou rede.",
   "words": [
    {
-    "word": "O",
+    "word": "Se",
     "start": 0,
+    "end": 0.3
+   },
+   {
+    "word": "nada",
+    "start": 0.3,
+    "end": 0.56
+   },
+   {
+    "word": "muda,",
+    "start": 0.56,
+    "end": 1.12
+   },
+   {
+    "word": "comece",
+    "start": 1.26,
+    "end": 1.56
+   },
+   {
+    "word": "pelo",
+    "start": 1.56,
+    "end": 1.78
+   },
+   {
+    "word": "físico.",
+    "start": 1.78,
+    "end": 2.72
+   },
+   {
+    "word": "Primeiro,",
+    "start": 3.04,
+    "end": 3.48
+   },
+   {
+    "word": "confira",
+    "start": 3.66,
+    "end": 3.88
+   },
+   {
+    "word": "se",
+    "start": 3.88,
+    "end": 4.02
+   },
+   {
+    "word": "a",
+    "start": 4.02,
+    "end": 4.16
+   },
+   {
+    "word": "impressora",
+    "start": 4.16,
+    "end": 4.46
+   },
+   {
+    "word": "está",
+    "start": 4.46,
+    "end": 4.72
+   },
+   {
+    "word": "ligada",
+    "start": 4.72,
+    "end": 5.0
+   },
+   {
+    "word": "na",
+    "start": 5.0,
+    "end": 5.18
+   },
+   {
+    "word": "tomada",
+    "start": 5.18,
+    "end": 5.48
+   },
+   {
+    "word": "pela",
+    "start": 5.48,
+    "end": 5.72
+   },
+   {
+    "word": "fonte",
+    "start": 5.72,
+    "end": 6.02
+   },
+   {
+    "word": "dela:",
+    "start": 6.02,
+    "end": 6.36
+   },
+   {
+    "word": "a",
+    "start": 6.74,
+    "end": 6.86
+   },
+   {
+    "word": "maioria",
+    "start": 6.86,
+    "end": 7.12
+   },
+   {
+    "word": "das",
+    "start": 7.12,
+    "end": 7.4
+   },
+   {
+    "word": "térmicas",
+    "start": 7.4,
+    "end": 7.8
+   },
+   {
+    "word": "de",
+    "start": 7.8,
+    "end": 8.02
+   },
+   {
+    "word": "PDV",
+    "start": 8.02,
+    "end": 8.34
+   },
+   {
+    "word": "não",
+    "start": 8.34,
+    "end": 8.54
+   },
+   {
+    "word": "liga",
+    "start": 8.54,
+    "end": 8.8
+   },
+   {
+    "word": "só",
+    "start": 8.8,
+    "end": 9.1
+   },
+   {
+    "word": "pelo",
+    "start": 9.1,
+    "end": 9.34
+   },
+   {
+    "word": "cabo",
+    "start": 9.34,
+    "end": 9.6
+   },
+   {
+    "word": "USB.",
+    "start": 9.6,
+    "end": 10.08
+   },
+   {
+    "word": "Depois,",
+    "start": 10.54,
+    "end": 11.06
+   },
+   {
+    "word": "troque",
+    "start": 11.26,
+    "end": 11.46
+   },
+   {
+    "word": "o",
+    "start": 11.46,
+    "end": 11.66
+   },
+   {
+    "word": "cabo",
+    "start": 11.66,
+    "end": 11.84
+   },
+   {
+    "word": "por",
+    "start": 11.84,
+    "end": 12.14
+   },
+   {
+    "word": "outro",
+    "start": 12.14,
+    "end": 12.34
+   },
+   {
+    "word": "curto",
+    "start": 12.34,
+    "end": 12.78
+   },
+   {
+    "word": "e",
+    "start": 12.78,
+    "end": 13.0
+   },
+   {
+    "word": "bom,",
+    "start": 13.0,
+    "end": 13.16
+   },
+   {
+    "word": "do",
+    "start": 13.4,
+    "end": 13.56
+   },
+   {
+    "word": "tipo",
+    "start": 13.56,
+    "end": 13.74
+   },
+   {
+    "word": "A",
+    "start": 13.74,
+    "end": 13.96
+   },
+   {
+    "word": "para",
+    "start": 13.96,
+    "end": 14.08
+   },
+   {
+    "word": "B,",
+    "start": 14.08,
+    "end": 14.6
+   },
+   {
+    "word": "aquele",
+    "start": 14.84,
+    "end": 15.02
+   },
+   {
+    "word": "de",
+    "start": 15.02,
+    "end": 15.28
+   },
+   {
+    "word": "ponta",
+    "start": 15.28,
+    "end": 15.54
+   },
+   {
+    "word": "quadrada.",
+    "start": 15.54,
+    "end": 16.04
+   },
+   {
+    "word": "Ligue",
+    "start": 16.44,
+    "end": 16.52
+   },
+   {
+    "word": "direto",
+    "start": 16.52,
+    "end": 17.12
+   },
+   {
+    "word": "numa",
+    "start": 17.24,
+    "end": 17.36
+   },
+   {
+    "word": "porta",
+    "start": 17.36,
+    "end": 17.76
+   },
+   {
+    "word": "de",
+    "start": 17.76,
+    "end": 18.0
+   },
+   {
+    "word": "trás",
+    "start": 18.0,
+    "end": 18.18
+   },
+   {
+    "word": "do",
+    "start": 18.18,
+    "end": 18.42
+   },
+   {
+    "word": "computador,",
+    "start": 18.42,
+    "end": 18.98
+   },
+   {
+    "word": "ou",
+    "start": 18.98,
+    "end": 19.46
+   },
+   {
+    "word": "direto",
+    "start": 19.46,
+    "end": 19.8
+   },
+   {
+    "word": "no",
+    "start": 19.8,
+    "end": 19.96
+   },
+   {
+    "word": "notebook,",
+    "start": 19.96,
+    "end": 20.46
+   },
+   {
+    "word": "sem",
+    "start": 20.9,
+    "end": 21.04
+   },
+   {
+    "word": "hub",
+    "start": 21.04,
+    "end": 21.32
+   },
+   {
+    "word": "e",
+    "start": 21.32,
+    "end": 21.62
+   },
+   {
+    "word": "sem",
+    "start": 21.62,
+    "end": 21.84
+   },
+   {
+    "word": "extensão.",
+    "start": 21.84,
+    "end": 22.34
+   },
+   {
+    "word": "E,",
+    "start": 22.66,
+    "end": 22.92
+   },
+   {
+    "word": "se",
+    "start": 23.14,
+    "end": 23.34
+   },
+   {
+    "word": "a",
+    "start": 23.34,
+    "end": 23.5
+   },
+   {
+    "word": "impressora",
+    "start": 23.5,
+    "end": 23.88
+   },
+   {
+    "word": "tiver",
+    "start": 23.88,
+    "end": 24.24
+   },
+   {
+    "word": "seletor",
+    "start": 24.24,
+    "end": 24.64
+   },
+   {
+    "word": "de",
+    "start": 24.64,
+    "end": 24.92
+   },
+   {
+    "word": "interface,",
+    "start": 24.92,
+    "end": 25.32
+   },
+   {
+    "word": "confirme",
+    "start": 25.6,
+    "end": 25.9
+   },
+   {
+    "word": "que",
+    "start": 25.9,
+    "end": 26.16
+   },
+   {
+    "word": "ele",
+    "start": 26.16,
+    "end": 26.44
+   },
+   {
+    "word": "está",
+    "start": 26.44,
+    "end": 26.6
+   },
+   {
+    "word": "em",
+    "start": 26.6,
+    "end": 26.74
+   },
+   {
+    "word": "USB,",
+    "start": 26.74,
+    "end": 27.22
+   },
+   {
+    "word": "e",
+    "start": 27.76,
+    "end": 27.92
+   },
+   {
+    "word": "não",
+    "start": 27.92,
+    "end": 28.06
+   },
+   {
+    "word": "em",
+    "start": 28.06,
+    "end": 28.24
+   },
+   {
+    "word": "serial",
+    "start": 28.24,
+    "end": 28.52
+   },
+   {
+    "word": "ou",
+    "start": 28.52,
+    "end": 28.86
+   },
+   {
+    "word": "rede.",
+    "start": 28.86,
+    "end": 29.1
+   }
+  ]
+ },
+ "04_desconhecido.mp3": {
+  "duration": 31.135,
+  "whisper": "Agora, se aparece dispositivo USB desconhecido, às vezes com a mensagem falha na solicitação de descritor, o driver da impressora ainda nem entrou em jogo. Por isso, reinstalar o driver não resolve. Faça assim. Desligue a impressora, tire o cabo, espere 10 segundos, ligue a impressora e só então reconecte o cabo. Se continuar, troque o cabo e a porta ao mesmo tempo. E se o mesmo erro aparece em outro computador, com outro cabo, a falha provavelmente está na placa da impressora, e o caminho é a assistência técnica.",
+  "words": [
+   {
+    "word": "Agora,",
+    "start": 0,
+    "end": 0.44
+   },
+   {
+    "word": "se",
+    "start": 0.66,
+    "end": 0.82
+   },
+   {
+    "word": "aparece",
+    "start": 0.82,
+    "end": 1.16
+   },
+   {
+    "word": "Dispositivo",
+    "start": 1.16,
+    "end": 1.76
+   },
+   {
+    "word": "USB",
+    "start": 1.76,
+    "end": 2.1
+   },
+   {
+    "word": "desconhecido,",
+    "start": 2.1,
+    "end": 3.04
+   },
+   {
+    "word": "às",
+    "start": 3.46,
+    "end": 3.56
+   },
+   {
+    "word": "vezes",
+    "start": 3.56,
+    "end": 3.78
+   },
+   {
+    "word": "com",
+    "start": 3.78,
+    "end": 3.94
+   },
+   {
+    "word": "a",
+    "start": 3.94,
+    "end": 4.02
+   },
+   {
+    "word": "mensagem",
+    "start": 4.02,
+    "end": 4.4
+   },
+   {
+    "word": "falha",
+    "start": 4.4,
+    "end": 4.76
+   },
+   {
+    "word": "na",
+    "start": 4.76,
+    "end": 4.92
+   },
+   {
+    "word": "solicitação",
+    "start": 4.92,
+    "end": 5.64
+   },
+   {
+    "word": "de",
+    "start": 5.64,
+    "end": 5.88
+   },
+   {
+    "word": "descritor,",
+    "start": 5.88,
+    "end": 6.38
+   },
+   {
+    "word": "o",
+    "start": 6.6,
+    "end": 6.82
+   },
+   {
+    "word": "driver",
+    "start": 6.82,
+    "end": 7.08
+   },
+   {
+    "word": "da",
+    "start": 7.08,
+    "end": 7.32
+   },
+   {
+    "word": "impressora",
+    "start": 7.32,
+    "end": 7.84
+   },
+   {
+    "word": "ainda",
+    "start": 7.84,
+    "end": 8.2
+   },
+   {
+    "word": "nem",
+    "start": 8.2,
+    "end": 8.5
+   },
+   {
+    "word": "entrou",
+    "start": 8.5,
+    "end": 8.7
+   },
+   {
+    "word": "em",
+    "start": 8.7,
+    "end": 8.88
+   },
+   {
+    "word": "jogo.",
+    "start": 8.88,
+    "end": 9.14
+   },
+   {
+    "word": "Por",
+    "start": 9.7,
+    "end": 9.82
+   },
+   {
+    "word": "isso,",
+    "start": 9.82,
+    "end": 10.24
+   },
+   {
+    "word": "reinstalar",
+    "start": 10.46,
+    "end": 10.94
+   },
+   {
+    "word": "o",
+    "start": 10.94,
+    "end": 11.1
+   },
+   {
+    "word": "driver",
+    "start": 11.1,
+    "end": 11.4
+   },
+   {
+    "word": "não",
+    "start": 11.4,
+    "end": 11.64
+   },
+   {
+    "word": "resolve.",
+    "start": 11.64,
+    "end": 12.1
+   },
+   {
+    "word": "Faça",
+    "start": 12.64,
+    "end": 12.9
+   },
+   {
+    "word": "assim:",
+    "start": 12.9,
+    "end": 13.38
+   },
+   {
+    "word": "desligue",
+    "start": 13.54,
+    "end": 13.98
+   },
+   {
+    "word": "a",
+    "start": 13.98,
+    "end": 14.1
+   },
+   {
+    "word": "impressora,",
+    "start": 14.1,
+    "end": 14.74
+   },
+   {
+    "word": "tire",
+    "start": 15.02,
+    "end": 15.14
+   },
+   {
+    "word": "o",
+    "start": 15.14,
+    "end": 15.44
+   },
+   {
+    "word": "cabo,",
+    "start": 15.44,
+    "end": 15.6
+   },
+   {
+    "word": "espere",
+    "start": 15.9,
+    "end": 16.12
+   },
+   {
+    "word": "dez",
+    "start": 16.12,
+    "end": 16.32
+   },
+   {
+    "word": "segundos,",
+    "start": 16.32,
+    "end": 16.9
+   },
+   {
+    "word": "ligue",
+    "start": 17.2,
+    "end": 17.38
+   },
+   {
+    "word": "a",
+    "start": 17.38,
+    "end": 17.52
+   },
+   {
+    "word": "impressora",
+    "start": 17.52,
+    "end": 18.0
+   },
+   {
+    "word": "e",
+    "start": 18.0,
+    "end": 18.18
+   },
+   {
+    "word": "só",
+    "start": 18.18,
+    "end": 18.42
+   },
+   {
+    "word": "então",
+    "start": 18.42,
+    "end": 18.72
+   },
+   {
+    "word": "reconecte",
+    "start": 18.72,
+    "end": 19.18
+   },
+   {
+    "word": "o",
+    "start": 19.18,
+    "end": 19.36
+   },
+   {
+    "word": "cabo.",
+    "start": 19.36,
+    "end": 19.54
+   },
+   {
+    "word": "Se",
+    "start": 19.94,
+    "end": 20.18
+   },
+   {
+    "word": "continuar,",
+    "start": 20.18,
+    "end": 20.52
+   },
+   {
+    "word": "troque",
+    "start": 20.74,
+    "end": 20.9
+   },
+   {
+    "word": "o",
+    "start": 20.9,
+    "end": 21.12
+   },
+   {
+    "word": "cabo",
+    "start": 21.12,
+    "end": 21.34
+   },
+   {
+    "word": "e",
+    "start": 21.34,
+    "end": 21.64
+   },
+   {
+    "word": "a",
+    "start": 21.64,
+    "end": 21.76
+   },
+   {
+    "word": "porta",
+    "start": 21.76,
+    "end": 21.98
+   },
+   {
+    "word": "ao",
+    "start": 21.98,
+    "end": 22.12
+   },
+   {
+    "word": "mesmo",
+    "start": 22.12,
+    "end": 22.36
+   },
+   {
+    "word": "tempo.",
+    "start": 22.36,
+    "end": 22.64
+   },
+   {
+    "word": "E",
+    "start": 23.24,
+    "end": 23.44
+   },
+   {
+    "word": "se",
+    "start": 23.44,
+    "end": 23.64
+   },
+   {
+    "word": "o",
+    "start": 23.64,
+    "end": 23.74
+   },
+   {
+    "word": "mesmo",
+    "start": 23.74,
+    "end": 24.0
+   },
+   {
+    "word": "erro",
+    "start": 24.0,
+    "end": 24.22
+   },
+   {
+    "word": "aparece",
+    "start": 24.22,
+    "end": 24.68
+   },
+   {
+    "word": "em",
+    "start": 24.68,
+    "end": 24.82
+   },
+   {
+    "word": "outro",
+    "start": 24.82,
+    "end": 25.0
+   },
+   {
+    "word": "computador,",
+    "start": 25.0,
+    "end": 25.68
+   },
+   {
+    "word": "com",
+    "start": 25.8,
+    "end": 25.96
+   },
+   {
+    "word": "outro",
+    "start": 25.96,
+    "end": 26.22
+   },
+   {
+    "word": "cabo,",
+    "start": 26.22,
+    "end": 26.52
+   },
+   {
+    "word": "a",
+    "start": 26.76,
+    "end": 26.9
+   },
+   {
+    "word": "falha",
+    "start": 26.9,
+    "end": 27.08
+   },
+   {
+    "word": "provavelmente",
+    "start": 27.08,
+    "end": 27.64
+   },
+   {
+    "word": "está",
+    "start": 27.64,
+    "end": 27.8
+   },
+   {
+    "word": "na",
+    "start": 27.8,
+    "end": 28.0
+   },
+   {
+    "word": "placa",
+    "start": 28.0,
+    "end": 28.2
+   },
+   {
+    "word": "da",
+    "start": 28.2,
+    "end": 28.42
+   },
+   {
+    "word": "impressora,",
+    "start": 28.42,
+    "end": 28.86
+   },
+   {
+    "word": "e",
+    "start": 29.28,
+    "end": 29.36
+   },
+   {
+    "word": "o",
+    "start": 29.36,
+    "end": 29.48
+   },
+   {
+    "word": "caminho",
+    "start": 29.48,
+    "end": 29.76
+   },
+   {
+    "word": "é",
+    "start": 29.76,
+    "end": 30.06
+   },
+   {
+    "word": "a",
+    "start": 30.06,
+    "end": 30.2
+   },
+   {
+    "word": "assistência",
+    "start": 30.2,
+    "end": 30.6
+   },
+   {
+    "word": "técnica.",
+    "start": 30.6,
+    "end": 30.98
+   }
+  ]
+ },
+ "05_energia.mp3": {
+  "duration": 41.958,
+  "whisper": "Tem um caso que engana muita gente, a impressora funciona, mas some depois de um tempo parada. Isso costuma ser a economia de energia do USB. No gerenciador de dispositivos, abra controladores USB, dê dois cliques em cada hub USB raiz, vá na aba gerenciamento de energia e desmarque a opção permitir que o computador desligue este dispositivo para economizar energia. Depois, no painel de controle, abra opções de energia, alterar configurações do plano e alterar configurações de energia avançadas. Em configurações USB, deixe a suspensão seletiva USB como desabilitado. Em alguns notebooks essa opção não aparece, e tudo bem, o primeiro ajuste já ajuda.",
+  "words": [
+   {
+    "word": "Tem",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "word": "um",
+    "start": 0.24,
     "end": 0.36
    },
    {
-    "word": "passo",
+    "word": "caso",
     "start": 0.36,
     "end": 0.62
    },
    {
-    "word": "a",
+    "word": "que",
     "start": 0.62,
-    "end": 0.74
+    "end": 0.8
    },
    {
-    "word": "passo",
-    "start": 0.74,
-    "end": 0.94
+    "word": "engana",
+    "start": 0.8,
+    "end": 1.06
    },
    {
-    "word": "completo,",
-    "start": 0.94,
-    "end": 1.46
+    "word": "muita",
+    "start": 1.06,
+    "end": 1.26
    },
    {
-    "word": "com",
-    "start": 1.46,
-    "end": 1.86
+    "word": "gente:",
+    "start": 1.26,
+    "end": 1.72
    },
    {
-    "word": "os",
-    "start": 1.86,
-    "end": 2.04
+    "word": "a",
+    "start": 1.92,
+    "end": 2.08
    },
    {
-    "word": "links",
-    "start": 2.04,
-    "end": 2.2
-   },
-   {
-    "word": "dos",
-    "start": 2.2,
+    "word": "impressora",
+    "start": 2.08,
     "end": 2.46
    },
    {
-    "word": "drivers",
+    "word": "funciona,",
     "start": 2.46,
-    "end": 2.88
+    "end": 3.02
    },
    {
-    "word": "por",
-    "start": 2.88,
-    "end": 3.08
-   },
-   {
-    "word": "modelo,",
-    "start": 3.08,
-    "end": 3.56
-   },
-   {
-    "word": "está",
+    "word": "mas",
     "start": 3.56,
-    "end": 4.16
+    "end": 3.78
    },
    {
-    "word": "no",
-    "start": 4.16,
-    "end": 4.34
+    "word": "some",
+    "start": 3.78,
+    "end": 3.9
    },
    {
-    "word": "site",
-    "start": 4.34,
-    "end": 4.66
+    "word": "depois",
+    "start": 3.9,
+    "end": 4.28
    },
    {
-    "word": "printeratlas.com.",
-    "start": 4.66,
-    "end": 5.08
+    "word": "de",
+    "start": 4.28,
+    "end": 4.4
    },
    {
-    "word": "Se",
-    "start": 6.4,
-    "end": 6.68
+    "word": "um",
+    "start": 4.4,
+    "end": 4.5
    },
    {
-    "word": "ajudou,",
-    "start": 6.68,
-    "end": 7.1
+    "word": "tempo",
+    "start": 4.5,
+    "end": 4.7
    },
    {
-    "word": "deixe",
-    "start": 7.24,
-    "end": 7.42
+    "word": "parada.",
+    "start": 4.7,
+    "end": 5.48
    },
    {
-    "word": "seu",
-    "start": 7.42,
-    "end": 7.52
+    "word": "Isso",
+    "start": 5.66,
+    "end": 5.94
    },
    {
-    "word": "like",
-    "start": 7.52,
-    "end": 7.84
+    "word": "costuma",
+    "start": 5.94,
+    "end": 6.34
+   },
+   {
+    "word": "ser",
+    "start": 6.34,
+    "end": 6.64
+   },
+   {
+    "word": "a",
+    "start": 6.64,
+    "end": 6.8
+   },
+   {
+    "word": "economia",
+    "start": 6.8,
+    "end": 7.18
+   },
+   {
+    "word": "de",
+    "start": 7.18,
+    "end": 7.32
+   },
+   {
+    "word": "energia",
+    "start": 7.32,
+    "end": 7.56
+   },
+   {
+    "word": "do",
+    "start": 7.56,
+    "end": 7.82
+   },
+   {
+    "word": "USB.",
+    "start": 7.82,
+    "end": 8.14
+   },
+   {
+    "word": "No",
+    "start": 8.84,
+    "end": 8.92
+   },
+   {
+    "word": "Gerenciador",
+    "start": 8.9,
+    "end": 9.5
+   },
+   {
+    "word": "de",
+    "start": 9.5,
+    "end": 9.74
+   },
+   {
+    "word": "Dispositivos,",
+    "start": 9.74,
+    "end": 10.6
+   },
+   {
+    "word": "abra",
+    "start": 10.84,
+    "end": 11.02
+   },
+   {
+    "word": "Controladores",
+    "start": 11.02,
+    "end": 11.74
+   },
+   {
+    "word": "USB,",
+    "start": 11.74,
+    "end": 12.32
+   },
+   {
+    "word": "dê",
+    "start": 12.98,
+    "end": 13.12
+   },
+   {
+    "word": "dois",
+    "start": 13.12,
+    "end": 13.46
+   },
+   {
+    "word": "cliques",
+    "start": 13.46,
+    "end": 13.84
+   },
+   {
+    "word": "em",
+    "start": 13.84,
+    "end": 14.1
+   },
+   {
+    "word": "cada",
+    "start": 14.1,
+    "end": 14.32
+   },
+   {
+    "word": "Hub",
+    "start": 14.32,
+    "end": 14.52
+   },
+   {
+    "word": "USB",
+    "start": 14.52,
+    "end": 14.88
+   },
+   {
+    "word": "raiz,",
+    "start": 14.88,
+    "end": 15.52
+   },
+   {
+    "word": "vá",
+    "start": 15.78,
+    "end": 15.9
+   },
+   {
+    "word": "na",
+    "start": 15.9,
+    "end": 16.04
+   },
+   {
+    "word": "aba",
+    "start": 16.04,
+    "end": 16.26
+   },
+   {
+    "word": "Gerenciamento",
+    "start": 16.26,
+    "end": 16.92
+   },
+   {
+    "word": "de",
+    "start": 16.92,
+    "end": 17.12
+   },
+   {
+    "word": "energia",
+    "start": 17.12,
+    "end": 17.44
    },
    {
     "word": "e",
-    "start": 7.84,
-    "end": 7.98
+    "start": 17.44,
+    "end": 17.76
    },
    {
-    "word": "se",
-    "start": 7.98,
-    "end": 8.16
+    "word": "desmarque",
+    "start": 17.76,
+    "end": 18.24
    },
    {
-    "word": "inscreva",
-    "start": 8.16,
-    "end": 8.48
+    "word": "a",
+    "start": 18.24,
+    "end": 18.38
+   },
+   {
+    "word": "opção",
+    "start": 18.38,
+    "end": 18.68
+   },
+   {
+    "word": "Permitir",
+    "start": 18.68,
+    "end": 19.14
+   },
+   {
+    "word": "que",
+    "start": 19.14,
+    "end": 19.4
+   },
+   {
+    "word": "o",
+    "start": 19.4,
+    "end": 19.58
+   },
+   {
+    "word": "computador",
+    "start": 19.58,
+    "end": 19.92
+   },
+   {
+    "word": "desligue",
+    "start": 19.92,
+    "end": 20.7
+   },
+   {
+    "word": "este",
+    "start": 20.7,
+    "end": 21.0
+   },
+   {
+    "word": "dispositivo",
+    "start": 21.0,
+    "end": 21.84
    },
    {
     "word": "para",
-    "start": 8.48,
-    "end": 8.64
+    "start": 21.84,
+    "end": 22.22
    },
    {
-    "word": "ver",
-    "start": 8.64,
-    "end": 8.82
+    "word": "economizar",
+    "start": 22.22,
+    "end": 22.76
    },
    {
-    "word": "os",
-    "start": 8.82,
-    "end": 9.06
+    "word": "energia.",
+    "start": 22.76,
+    "end": 23.26
    },
    {
-    "word": "próximos",
-    "start": 9.06,
+    "word": "Depois,",
+    "start": 23.62,
+    "end": 24.14
+   },
+   {
+    "word": "no",
+    "start": 24.28,
+    "end": 24.36
+   },
+   {
+    "word": "Painel",
+    "start": 24.36,
+    "end": 24.66
+   },
+   {
+    "word": "de",
+    "start": 24.66,
+    "end": 25.04
+   },
+   {
+    "word": "Controle,",
+    "start": 25.04,
+    "end": 25.42
+   },
+   {
+    "word": "abra",
+    "start": 25.88,
+    "end": 26.04
+   },
+   {
+    "word": "Opções",
+    "start": 26.04,
+    "end": 26.32
+   },
+   {
+    "word": "de",
+    "start": 26.32,
+    "end": 26.52
+   },
+   {
+    "word": "energia,",
+    "start": 26.52,
+    "end": 27.02
+   },
+   {
+    "word": "Alterar",
+    "start": 27.42,
+    "end": 27.76
+   },
+   {
+    "word": "configurações",
+    "start": 27.76,
+    "end": 28.36
+   },
+   {
+    "word": "do",
+    "start": 28.36,
+    "end": 28.58
+   },
+   {
+    "word": "plano,",
+    "start": 28.58,
+    "end": 28.86
+   },
+   {
+    "word": "e",
+    "start": 29.16,
+    "end": 29.52
+   },
+   {
+    "word": "Alterar",
+    "start": 29.52,
+    "end": 29.94
+   },
+   {
+    "word": "configurações",
+    "start": 29.94,
+    "end": 30.52
+   },
+   {
+    "word": "de",
+    "start": 30.52,
+    "end": 30.62
+   },
+   {
+    "word": "energia",
+    "start": 30.62,
+    "end": 30.96
+   },
+   {
+    "word": "avançadas.",
+    "start": 30.96,
+    "end": 31.92
+   },
+   {
+    "word": "Em",
+    "start": 32.42,
+    "end": 32.62
+   },
+   {
+    "word": "Configurações",
+    "start": 32.62,
+    "end": 33.2
+   },
+   {
+    "word": "USB,",
+    "start": 33.2,
+    "end": 33.78
+   },
+   {
+    "word": "deixe",
+    "start": 34.14,
+    "end": 34.56
+   },
+   {
+    "word": "a",
+    "start": 34.56,
+    "end": 34.7
+   },
+   {
+    "word": "suspensão",
+    "start": 34.7,
+    "end": 35.16
+   },
+   {
+    "word": "seletiva",
+    "start": 35.16,
+    "end": 35.58
+   },
+   {
+    "word": "USB",
+    "start": 35.58,
+    "end": 35.96
+   },
+   {
+    "word": "como",
+    "start": 35.96,
+    "end": 36.46
+   },
+   {
+    "word": "Desabilitado.",
+    "start": 36.46,
+    "end": 37.34
+   },
+   {
+    "word": "Em",
+    "start": 37.84,
+    "end": 38.0
+   },
+   {
+    "word": "alguns",
+    "start": 38.0,
+    "end": 38.18
+   },
+   {
+    "word": "notebooks",
+    "start": 38.18,
+    "end": 38.6
+   },
+   {
+    "word": "essa",
+    "start": 38.6,
+    "end": 38.86
+   },
+   {
+    "word": "opção",
+    "start": 38.86,
+    "end": 39.16
+   },
+   {
+    "word": "não",
+    "start": 39.16,
+    "end": 39.36
+   },
+   {
+    "word": "aparece,",
+    "start": 39.36,
+    "end": 39.78
+   },
+   {
+    "word": "e",
+    "start": 40.04,
+    "end": 40.12
+   },
+   {
+    "word": "tudo",
+    "start": 40.12,
+    "end": 40.3
+   },
+   {
+    "word": "bem:",
+    "start": 40.3,
+    "end": 40.5
+   },
+   {
+    "word": "o",
+    "start": 40.64,
+    "end": 40.8
+   },
+   {
+    "word": "primeiro",
+    "start": 40.8,
+    "end": 41.0
+   },
+   {
+    "word": "ajuste",
+    "start": 41.0,
+    "end": 41.38
+   },
+   {
+    "word": "já",
+    "start": 41.38,
+    "end": 41.6
+   },
+   {
+    "word": "ajuda.",
+    "start": 41.6,
+    "end": 41.82
+   }
+  ]
+ },
+ "06_driver.mp3": {
+  "duration": 30.485,
+  "whisper": "Se a impressora aparece em outros dispositivos, com o triângulo amarelo, o Windows enxerga o equipamento, mas não tem o driver certo. Instale o pacote oficial do modelo exato, que está na etiqueta embaixo ou atrás da impressora. Cuidado com modelos parecidos. A TMT20 e a TMT22 usam pacotes diferentes e a MP4200, TH e a MP4200, HS também. No Printer Atlas, cada modelo tem a sua página com o driver oficial.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "word": "a",
+    "start": 0.24,
+    "end": 0.44
+   },
+   {
+    "word": "impressora",
+    "start": 0.44,
+    "end": 0.96
+   },
+   {
+    "word": "aparece",
+    "start": 0.96,
+    "end": 1.4
+   },
+   {
+    "word": "em",
+    "start": 1.4,
+    "end": 1.56
+   },
+   {
+    "word": "Outros",
+    "start": 1.56,
+    "end": 1.8
+   },
+   {
+    "word": "dispositivos,",
+    "start": 1.8,
+    "end": 2.64
+   },
+   {
+    "word": "com",
+    "start": 2.84,
+    "end": 3.02
+   },
+   {
+    "word": "um",
+    "start": 3.02,
+    "end": 3.12
+   },
+   {
+    "word": "triângulo",
+    "start": 3.12,
+    "end": 3.4
+   },
+   {
+    "word": "amarelo,",
+    "start": 3.4,
+    "end": 3.96
+   },
+   {
+    "word": "o",
+    "start": 4.1,
+    "end": 4.24
+   },
+   {
+    "word": "Windows",
+    "start": 4.24,
+    "end": 4.6
+   },
+   {
+    "word": "enxerga",
+    "start": 4.6,
+    "end": 5.26
+   },
+   {
+    "word": "o",
+    "start": 5.26,
+    "end": 5.5
+   },
+   {
+    "word": "equipamento,",
+    "start": 5.5,
+    "end": 6.02
+   },
+   {
+    "word": "mas",
+    "start": 6.46,
+    "end": 6.66
+   },
+   {
+    "word": "não",
+    "start": 6.66,
+    "end": 6.94
+   },
+   {
+    "word": "tem",
+    "start": 6.94,
+    "end": 7.04
+   },
+   {
+    "word": "o",
+    "start": 7.04,
+    "end": 7.22
+   },
+   {
+    "word": "driver",
+    "start": 7.22,
+    "end": 7.56
+   },
+   {
+    "word": "certo.",
+    "start": 7.56,
+    "end": 8.06
+   },
+   {
+    "word": "Instale",
+    "start": 8.68,
+    "end": 8.78
+   },
+   {
+    "word": "o",
+    "start": 8.78,
+    "end": 8.94
+   },
+   {
+    "word": "pacote",
+    "start": 8.94,
+    "end": 9.2
+   },
+   {
+    "word": "oficial",
+    "start": 9.2,
+    "end": 9.54
+   },
+   {
+    "word": "do",
+    "start": 9.54,
+    "end": 9.74
+   },
+   {
+    "word": "modelo",
+    "start": 9.74,
+    "end": 9.98
+   },
+   {
+    "word": "exato,",
+    "start": 9.98,
+    "end": 10.56
+   },
+   {
+    "word": "que",
+    "start": 10.78,
+    "end": 10.96
+   },
+   {
+    "word": "está",
+    "start": 10.96,
+    "end": 11.12
+   },
+   {
+    "word": "na",
+    "start": 11.12,
+    "end": 11.26
+   },
+   {
+    "word": "etiqueta",
+    "start": 11.26,
+    "end": 11.58
+   },
+   {
+    "word": "embaixo",
+    "start": 11.58,
+    "end": 12.1
+   },
+   {
+    "word": "ou",
+    "start": 12.1,
+    "end": 12.48
+   },
+   {
+    "word": "atrás",
+    "start": 12.48,
+    "end": 12.72
+   },
+   {
+    "word": "da",
+    "start": 12.72,
+    "end": 12.9
+   },
+   {
+    "word": "impressora.",
+    "start": 12.9,
+    "end": 13.62
+   },
+   {
+    "word": "Cuidado",
+    "start": 13.92,
+    "end": 14.34
+   },
+   {
+    "word": "com",
+    "start": 14.34,
+    "end": 14.56
+   },
+   {
+    "word": "modelos",
+    "start": 14.56,
+    "end": 14.98
+   },
+   {
+    "word": "parecidos:",
+    "start": 14.98,
+    "end": 15.68
+   },
+   {
+    "word": "a",
+    "start": 16.24,
+    "end": 16.48
+   },
+   {
+    "word": "TM-T20",
+    "start": 16.48,
+    "end": 17.4
+   },
+   {
+    "word": "e",
+    "start": 17.4,
+    "end": 17.6
+   },
+   {
+    "word": "a",
+    "start": 17.6,
+    "end": 17.84
+   },
+   {
+    "word": "TM-T20II",
+    "start": 17.84,
+    "end": 18.78
+   },
+   {
+    "word": "usam",
+    "start": 18.78,
+    "end": 19.18
+   },
+   {
+    "word": "pacotes",
+    "start": 19.18,
+    "end": 19.66
+   },
+   {
+    "word": "diferentes,",
+    "start": 19.66,
+    "end": 20.32
+   },
+   {
+    "word": "e",
+    "start": 20.32,
+    "end": 20.82
+   },
+   {
+    "word": "a",
+    "start": 20.82,
+    "end": 21.0
+   },
+   {
+    "word": "MP-4200",
+    "start": 21.0,
+    "end": 22.36
+   },
+   {
+    "word": "TH",
+    "start": 22.92,
+    "end": 23.2
+   },
+   {
+    "word": "e",
+    "start": 23.2,
+    "end": 23.48
+   },
+   {
+    "word": "a",
+    "start": 23.48,
+    "end": 23.72
+   },
+   {
+    "word": "MP-4200",
+    "start": 23.72,
+    "end": 25.18
+   },
+   {
+    "word": "HS",
+    "start": 25.48,
+    "end": 25.68
+   },
+   {
+    "word": "também.",
+    "start": 25.68,
+    "end": 26.1
+   },
+   {
+    "word": "No",
+    "start": 26.1,
+    "end": 26.64
+   },
+   {
+    "word": "PrinterAtlas,",
+    "start": 26.64,
+    "end": 27.02
+   },
+   {
+    "word": "cada",
+    "start": 27.88,
+    "end": 28.02
+   },
+   {
+    "word": "modelo",
+    "start": 28.02,
+    "end": 28.4
+   },
+   {
+    "word": "tem",
+    "start": 28.4,
+    "end": 28.68
+   },
+   {
+    "word": "a",
+    "start": 28.68,
+    "end": 28.78
+   },
+   {
+    "word": "sua",
+    "start": 28.78,
+    "end": 28.96
+   },
+   {
+    "word": "página",
+    "start": 28.96,
+    "end": 29.28
+   },
+   {
+    "word": "com",
+    "start": 29.28,
+    "end": 29.56
+   },
+   {
+    "word": "o",
+    "start": 29.56,
+    "end": 29.68
+   },
+   {
+    "word": "driver",
+    "start": 29.68,
+    "end": 29.94
+   },
+   {
+    "word": "oficial.",
+    "start": 29.94,
+    "end": 30.36
+   }
+  ]
+ },
+ "07_limpeza.mp3": {
+  "duration": 30.125,
+  "whisper": "Se você já tentou instalar várias vezes, limpe antes de instalar de novo. Em configurações, impressoras e scanners, remova as filas antigas dessa impressora. Na mesma tela, abra propriedades do servidor de impressão, aba drivers e remova o pacote antigo. No gerenciador de dispositivos, ative exibir, mostrar dispositivos ocultos e desinstale o que ficou apagado da impressora. Reinicie o computador e instale só o pacote do modelo exato. O objetivo é sobrar uma única fila para a impressora.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "word": "você",
+    "start": 0.24,
+    "end": 0.5
+   },
+   {
+    "word": "já",
+    "start": 0.5,
+    "end": 0.68
+   },
+   {
+    "word": "tentou",
+    "start": 0.68,
+    "end": 0.86
+   },
+   {
+    "word": "instalar",
+    "start": 0.86,
+    "end": 1.2
+   },
+   {
+    "word": "várias",
+    "start": 1.2,
+    "end": 1.58
+   },
+   {
+    "word": "vezes,",
+    "start": 1.58,
+    "end": 2.06
+   },
+   {
+    "word": "limpe",
+    "start": 2.36,
+    "end": 2.52
+   },
+   {
+    "word": "antes",
+    "start": 2.52,
+    "end": 2.66
+   },
+   {
+    "word": "de",
+    "start": 2.66,
+    "end": 2.84
+   },
+   {
+    "word": "instalar",
+    "start": 2.84,
+    "end": 3.12
+   },
+   {
+    "word": "de",
+    "start": 3.12,
+    "end": 3.3
+   },
+   {
+    "word": "novo.",
+    "start": 3.3,
+    "end": 3.52
+   },
+   {
+    "word": "Em",
+    "start": 4.06,
+    "end": 4.26
+   },
+   {
+    "word": "Configurações,",
+    "start": 4.26,
+    "end": 5.16
+   },
+   {
+    "word": "Impressoras",
+    "start": 5.5,
+    "end": 5.96
+   },
+   {
+    "word": "e",
+    "start": 5.96,
+    "end": 6.16
+   },
+   {
+    "word": "scanners,",
+    "start": 6.16,
+    "end": 6.8
+   },
+   {
+    "word": "remova",
+    "start": 7.16,
+    "end": 7.32
+   },
+   {
+    "word": "as",
+    "start": 7.32,
+    "end": 7.54
+   },
+   {
+    "word": "filas",
+    "start": 7.54,
+    "end": 7.76
+   },
+   {
+    "word": "antigas",
+    "start": 7.76,
+    "end": 8.16
+   },
+   {
+    "word": "dessa",
+    "start": 8.16,
+    "end": 8.44
+   },
+   {
+    "word": "impressora.",
+    "start": 8.44,
+    "end": 8.98
+   },
+   {
+    "word": "Na",
+    "start": 9.32,
     "end": 9.44
    },
    {
-    "word": "tutoriais.",
+    "word": "mesma",
     "start": 9.44,
+    "end": 9.72
+   },
+   {
+    "word": "tela,",
+    "start": 9.72,
+    "end": 10.06
+   },
+   {
+    "word": "abra",
+    "start": 10.38,
+    "end": 10.52
+   },
+   {
+    "word": "Propriedades",
+    "start": 10.52,
+    "end": 11.22
+   },
+   {
+    "word": "do",
+    "start": 11.22,
+    "end": 11.4
+   },
+   {
+    "word": "servidor",
+    "start": 11.4,
+    "end": 11.82
+   },
+   {
+    "word": "de",
+    "start": 11.82,
+    "end": 12.02
+   },
+   {
+    "word": "impressão,",
+    "start": 12.02,
+    "end": 12.52
+   },
+   {
+    "word": "aba",
+    "start": 12.78,
+    "end": 12.86
+   },
+   {
+    "word": "Drivers,",
+    "start": 12.86,
+    "end": 13.46
+   },
+   {
+    "word": "e",
+    "start": 13.46,
+    "end": 13.78
+   },
+   {
+    "word": "remova",
+    "start": 13.78,
+    "end": 14.1
+   },
+   {
+    "word": "o",
+    "start": 14.1,
+    "end": 14.3
+   },
+   {
+    "word": "pacote",
+    "start": 14.3,
+    "end": 14.64
+   },
+   {
+    "word": "antigo.",
+    "start": 14.64,
+    "end": 15.18
+   },
+   {
+    "word": "No",
+    "start": 15.62,
+    "end": 15.72
+   },
+   {
+    "word": "Gerenciador",
+    "start": 15.72,
+    "end": 16.18
+   },
+   {
+    "word": "de",
+    "start": 16.18,
+    "end": 16.34
+   },
+   {
+    "word": "Dispositivos,",
+    "start": 16.34,
+    "end": 17.0
+   },
+   {
+    "word": "ative",
+    "start": 17.3,
+    "end": 17.48
+   },
+   {
+    "word": "Exibir,",
+    "start": 17.48,
+    "end": 18.1
+   },
+   {
+    "word": "Mostrar",
+    "start": 18.34,
+    "end": 18.62
+   },
+   {
+    "word": "dispositivos",
+    "start": 18.62,
+    "end": 19.3
+   },
+   {
+    "word": "ocultos,",
+    "start": 19.3,
+    "end": 19.98
+   },
+   {
+    "word": "e",
+    "start": 19.98,
+    "end": 20.28
+   },
+   {
+    "word": "desinstale",
+    "start": 20.28,
+    "end": 20.84
+   },
+   {
+    "word": "o",
+    "start": 20.84,
+    "end": 21.0
+   },
+   {
+    "word": "que",
+    "start": 21.0,
+    "end": 21.14
+   },
+   {
+    "word": "ficou",
+    "start": 21.14,
+    "end": 21.3
+   },
+   {
+    "word": "apagado",
+    "start": 21.3,
+    "end": 21.78
+   },
+   {
+    "word": "da",
+    "start": 21.78,
+    "end": 21.96
+   },
+   {
+    "word": "impressora.",
+    "start": 21.96,
+    "end": 22.52
+   },
+   {
+    "word": "Reinicie",
+    "start": 23.12,
+    "end": 23.5
+   },
+   {
+    "word": "o",
+    "start": 23.5,
+    "end": 23.7
+   },
+   {
+    "word": "computador",
+    "start": 23.7,
+    "end": 24.24
+   },
+   {
+    "word": "e",
+    "start": 24.24,
+    "end": 24.58
+   },
+   {
+    "word": "instale",
+    "start": 24.58,
+    "end": 24.84
+   },
+   {
+    "word": "só",
+    "start": 24.84,
+    "end": 25.14
+   },
+   {
+    "word": "o",
+    "start": 25.14,
+    "end": 25.32
+   },
+   {
+    "word": "pacote",
+    "start": 25.32,
+    "end": 25.62
+   },
+   {
+    "word": "do",
+    "start": 25.62,
+    "end": 25.86
+   },
+   {
+    "word": "modelo",
+    "start": 25.86,
+    "end": 26.08
+   },
+   {
+    "word": "exato.",
+    "start": 26.08,
+    "end": 26.62
+   },
+   {
+    "word": "O",
+    "start": 26.62,
+    "end": 27.18
+   },
+   {
+    "word": "objetivo",
+    "start": 27.18,
+    "end": 27.64
+   },
+   {
+    "word": "é",
+    "start": 27.64,
+    "end": 28.14
+   },
+   {
+    "word": "sobrar",
+    "start": 28.14,
+    "end": 28.44
+   },
+   {
+    "word": "uma",
+    "start": 28.44,
+    "end": 28.72
+   },
+   {
+    "word": "única",
+    "start": 28.72,
+    "end": 28.94
+   },
+   {
+    "word": "fila",
+    "start": 28.94,
+    "end": 29.26
+   },
+   {
+    "word": "para",
+    "start": 29.26,
+    "end": 29.44
+   },
+   {
+    "word": "a",
+    "start": 29.44,
+    "end": 29.66
+   },
+   {
+    "word": "impressora.",
+    "start": 29.66,
+    "end": 30.0
+   }
+  ]
+ },
+ "08_porta.mp3": {
+  "duration": 40.039,
+  "whisper": "Agora, o caso mais comum depois da instalação, você troca a impressora de porta USB e ela para de imprimir. O Windows cria uma porta nova, a USB 002, mas a fila continua apontando para a antiga, a USB 001. Para conferir, abra impressoras e scanners, clique na impressora e em propriedades da impressora. Na aba Portas, veja qual porta está marcada. Marque a porta virtual para o USB da impressora conectada. Se houver mais de uma, teste a de número maior, que costuma ser a mais recente. Clique em Aplicar e na aba Geral, imprima uma página de teste. Na dúvida, volte o cabo para a porta USB original.",
+  "words": [
+   {
+    "word": "Agora,",
+    "start": 0.14,
+    "end": 0.66
+   },
+   {
+    "word": "o",
+    "start": 0.86,
+    "end": 0.96
+   },
+   {
+    "word": "caso",
+    "start": 0.96,
+    "end": 1.24
+   },
+   {
+    "word": "mais",
+    "start": 1.24,
+    "end": 1.48
+   },
+   {
+    "word": "comum",
+    "start": 1.48,
+    "end": 1.8
+   },
+   {
+    "word": "depois",
+    "start": 1.8,
+    "end": 2.12
+   },
+   {
+    "word": "da",
+    "start": 2.12,
+    "end": 2.32
+   },
+   {
+    "word": "instalação:",
+    "start": 2.32,
+    "end": 3.04
+   },
+   {
+    "word": "você",
+    "start": 3.4,
+    "end": 3.72
+   },
+   {
+    "word": "troca",
+    "start": 3.72,
+    "end": 4.0
+   },
+   {
+    "word": "a",
+    "start": 4.0,
+    "end": 4.1
+   },
+   {
+    "word": "impressora",
+    "start": 4.1,
+    "end": 4.44
+   },
+   {
+    "word": "de",
+    "start": 4.44,
+    "end": 4.66
+   },
+   {
+    "word": "porta",
+    "start": 4.66,
+    "end": 4.82
+   },
+   {
+    "word": "USB,",
+    "start": 4.82,
+    "end": 5.28
+   },
+   {
+    "word": "e",
+    "start": 5.28,
+    "end": 5.9
+   },
+   {
+    "word": "ela",
+    "start": 5.9,
+    "end": 6.16
+   },
+   {
+    "word": "para",
+    "start": 6.16,
+    "end": 6.34
+   },
+   {
+    "word": "de",
+    "start": 6.34,
+    "end": 6.58
+   },
+   {
+    "word": "imprimir.",
+    "start": 6.58,
+    "end": 7.28
+   },
+   {
+    "word": "O",
+    "start": 7.52,
+    "end": 7.62
+   },
+   {
+    "word": "Windows",
+    "start": 7.62,
+    "end": 7.92
+   },
+   {
+    "word": "cria",
+    "start": 7.92,
+    "end": 8.14
+   },
+   {
+    "word": "uma",
+    "start": 8.14,
+    "end": 8.36
+   },
+   {
+    "word": "porta",
+    "start": 8.36,
+    "end": 8.6
+   },
+   {
+    "word": "nova,",
+    "start": 8.6,
+    "end": 9.12
+   },
+   {
+    "word": "a",
+    "start": 9.42,
+    "end": 9.56
+   },
+   {
+    "word": "USB002,",
+    "start": 9.56,
+    "end": 9.86
+   },
+   {
+    "word": "mas",
+    "start": 11.4,
+    "end": 11.56
+   },
+   {
+    "word": "a",
+    "start": 11.56,
+    "end": 11.72
+   },
+   {
+    "word": "fila",
+    "start": 11.72,
+    "end": 11.94
+   },
+   {
+    "word": "continua",
+    "start": 11.94,
+    "end": 12.32
+   },
+   {
+    "word": "apontando",
+    "start": 12.32,
+    "end": 12.82
+   },
+   {
+    "word": "para",
+    "start": 12.82,
+    "end": 13.06
+   },
+   {
+    "word": "a",
+    "start": 13.06,
+    "end": 13.26
+   },
+   {
+    "word": "antiga,",
+    "start": 13.26,
+    "end": 13.82
+   },
+   {
+    "word": "a",
+    "start": 14.0,
+    "end": 14.16
+   },
+   {
+    "word": "USB001.",
+    "start": 14.16,
+    "end": 14.48
+   },
+   {
+    "word": "Para",
+    "start": 15.8,
+    "end": 15.96
+   },
+   {
+    "word": "conferir,",
+    "start": 15.96,
+    "end": 16.66
+   },
+   {
+    "word": "abra",
+    "start": 16.8,
+    "end": 16.94
+   },
+   {
+    "word": "Impressoras",
+    "start": 16.94,
+    "end": 17.52
+   },
+   {
+    "word": "e",
+    "start": 17.52,
+    "end": 17.74
+   },
+   {
+    "word": "scanners,",
+    "start": 17.74,
+    "end": 18.18
+   },
+   {
+    "word": "clique",
+    "start": 18.42,
+    "end": 18.58
+   },
+   {
+    "word": "na",
+    "start": 18.58,
+    "end": 18.8
+   },
+   {
+    "word": "impressora",
+    "start": 18.8,
+    "end": 19.36
+   },
+   {
+    "word": "e",
+    "start": 19.36,
+    "end": 19.64
+   },
+   {
+    "word": "em",
+    "start": 19.64,
+    "end": 19.8
+   },
+   {
+    "word": "Propriedades",
+    "start": 19.8,
+    "end": 20.32
+   },
+   {
+    "word": "da",
+    "start": 20.32,
+    "end": 20.52
+   },
+   {
+    "word": "impressora.",
+    "start": 20.52,
+    "end": 20.98
+   },
+   {
+    "word": "Na",
+    "start": 21.48,
+    "end": 21.56
+   },
+   {
+    "word": "aba",
+    "start": 21.56,
+    "end": 21.8
+   },
+   {
+    "word": "Portas,",
+    "start": 21.8,
+    "end": 22.68
+   },
+   {
+    "word": "veja",
+    "start": 22.94,
+    "end": 23.1
+   },
+   {
+    "word": "qual",
+    "start": 23.1,
+    "end": 23.32
+   },
+   {
+    "word": "porta",
+    "start": 23.32,
+    "end": 23.66
+   },
+   {
+    "word": "está",
+    "start": 23.66,
+    "end": 23.84
+   },
+   {
+    "word": "marcada.",
+    "start": 23.84,
+    "end": 24.62
+   },
+   {
+    "word": "Marque",
+    "start": 24.82,
+    "end": 25.08
+   },
+   {
+    "word": "a",
+    "start": 25.08,
+    "end": 25.22
+   },
+   {
+    "word": "porta",
+    "start": 25.22,
+    "end": 25.42
+   },
+   {
+    "word": "virtual",
+    "start": 25.42,
+    "end": 25.82
+   },
+   {
+    "word": "para",
+    "start": 25.82,
+    "end": 26.12
+   },
+   {
+    "word": "o",
+    "start": 26.12,
+    "end": 26.26
+   },
+   {
+    "word": "USB",
+    "start": 26.26,
+    "end": 26.52
+   },
+   {
+    "word": "da",
+    "start": 26.52,
+    "end": 26.72
+   },
+   {
+    "word": "impressora",
+    "start": 26.72,
+    "end": 27.14
+   },
+   {
+    "word": "conectada.",
+    "start": 27.14,
+    "end": 27.84
+   },
+   {
+    "word": "Se",
+    "start": 27.84,
+    "end": 28.44
+   },
+   {
+    "word": "houver",
+    "start": 28.44,
+    "end": 28.66
+   },
+   {
+    "word": "mais",
+    "start": 28.66,
+    "end": 28.94
+   },
+   {
+    "word": "de",
+    "start": 28.94,
+    "end": 29.12
+   },
+   {
+    "word": "uma,",
+    "start": 29.12,
+    "end": 29.44
+   },
+   {
+    "word": "teste",
+    "start": 29.64,
+    "end": 29.86
+   },
+   {
+    "word": "a",
+    "start": 29.86,
+    "end": 29.94
+   },
+   {
+    "word": "de",
+    "start": 29.92,
+    "end": 30.04
+   },
+   {
+    "word": "número",
+    "start": 30.04,
+    "end": 30.24
+   },
+   {
+    "word": "maior,",
+    "start": 30.24,
+    "end": 30.66
+   },
+   {
+    "word": "que",
+    "start": 30.98,
+    "end": 31.06
+   },
+   {
+    "word": "costuma",
+    "start": 31.02,
+    "end": 31.34
+   },
+   {
+    "word": "ser",
+    "start": 31.34,
+    "end": 31.52
+   },
+   {
+    "word": "a",
+    "start": 31.52,
+    "end": 31.6
+   },
+   {
+    "word": "mais",
+    "start": 31.58,
+    "end": 31.76
+   },
+   {
+    "word": "recente.",
+    "start": 31.76,
+    "end": 32.48
+   },
+   {
+    "word": "Clique",
+    "start": 32.76,
+    "end": 32.94
+   },
+   {
+    "word": "em",
+    "start": 32.94,
+    "end": 33.1
+   },
+   {
+    "word": "Aplicar",
+    "start": 33.1,
+    "end": 33.68
+   },
+   {
+    "word": "e,",
+    "start": 33.68,
+    "end": 33.88
+   },
+   {
+    "word": "na",
+    "start": 33.88,
+    "end": 33.96
+   },
+   {
+    "word": "aba",
+    "start": 33.96,
+    "end": 34.16
+   },
+   {
+    "word": "Geral,",
+    "start": 34.16,
+    "end": 34.62
+   },
+   {
+    "word": "imprima",
+    "start": 34.92,
+    "end": 35.12
+   },
+   {
+    "word": "uma",
+    "start": 35.12,
+    "end": 35.34
+   },
+   {
+    "word": "página",
+    "start": 35.34,
+    "end": 35.72
+   },
+   {
+    "word": "de",
+    "start": 35.72,
+    "end": 36.02
+   },
+   {
+    "word": "teste.",
+    "start": 36.02,
+    "end": 36.32
+   },
+   {
+    "word": "Na",
+    "start": 37.28,
+    "end": 37.36
+   },
+   {
+    "word": "dúvida,",
+    "start": 37.36,
+    "end": 37.8
+   },
+   {
+    "word": "volte",
+    "start": 38.1,
+    "end": 38.24
+   },
+   {
+    "word": "o",
+    "start": 38.24,
+    "end": 38.44
+   },
+   {
+    "word": "cabo",
+    "start": 38.44,
+    "end": 38.58
+   },
+   {
+    "word": "para",
+    "start": 38.58,
+    "end": 38.86
+   },
+   {
+    "word": "a",
+    "start": 38.86,
+    "end": 38.98
+   },
+   {
+    "word": "porta",
+    "start": 38.98,
+    "end": 39.12
+   },
+   {
+    "word": "USB",
+    "start": 39.12,
+    "end": 39.5
+   },
+   {
+    "word": "original.",
+    "start": 39.5,
+    "end": 39.92
+   }
+  ]
+ },
+ "09_spooler.mp3": {
+  "duration": 27.093,
+  "whisper": "Se a porta está certa, mas nada sai e a fila fica travada, reinicie o spooler, o serviço que cuida da fila de impressão. No menu Iniciar, pesquise Serviços e abra. Procure Spooler de Impressão, clique com o botão direito e escolha Reiniciar. Confira se o tipo de inicialização está como automático. Se a fila continuar travada, pare o serviço, apague os arquivos da pasta Windows System32 Spool Printers e inicie o serviço de novo.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "word": "a",
+    "start": 0.24,
+    "end": 0.38
+   },
+   {
+    "word": "porta",
+    "start": 0.38,
+    "end": 0.58
+   },
+   {
+    "word": "está",
+    "start": 0.58,
+    "end": 0.76
+   },
+   {
+    "word": "certa,",
+    "start": 0.76,
+    "end": 1.2
+   },
+   {
+    "word": "mas",
+    "start": 1.44,
+    "end": 1.54
+   },
+   {
+    "word": "nada",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "word": "sai",
+    "start": 1.74,
+    "end": 2.04
+   },
+   {
+    "word": "e",
+    "start": 2.04,
+    "end": 2.28
+   },
+   {
+    "word": "a",
+    "start": 2.28,
+    "end": 2.4
+   },
+   {
+    "word": "fila",
+    "start": 2.4,
+    "end": 2.52
+   },
+   {
+    "word": "fica",
+    "start": 2.52,
+    "end": 2.78
+   },
+   {
+    "word": "travada,",
+    "start": 2.78,
+    "end": 3.5
+   },
+   {
+    "word": "reinicie",
+    "start": 3.78,
+    "end": 4.14
+   },
+   {
+    "word": "o",
+    "start": 4.14,
+    "end": 4.3
+   },
+   {
+    "word": "spooler,",
+    "start": 4.3,
+    "end": 4.76
+   },
+   {
+    "word": "o",
+    "start": 4.92,
+    "end": 5.04
+   },
+   {
+    "word": "serviço",
+    "start": 5.04,
+    "end": 5.32
+   },
+   {
+    "word": "que",
+    "start": 5.32,
+    "end": 5.52
+   },
+   {
+    "word": "cuida",
+    "start": 5.52,
+    "end": 5.7
+   },
+   {
+    "word": "da",
+    "start": 5.7,
+    "end": 5.88
+   },
+   {
+    "word": "fila",
+    "start": 5.88,
+    "end": 6.1
+   },
+   {
+    "word": "de",
+    "start": 6.1,
+    "end": 6.26
+   },
+   {
+    "word": "impressão.",
+    "start": 6.26,
+    "end": 6.9
+   },
+   {
+    "word": "No",
+    "start": 7.3,
+    "end": 7.42
+   },
+   {
+    "word": "menu",
+    "start": 7.42,
+    "end": 7.62
+   },
+   {
+    "word": "Iniciar,",
+    "start": 7.62,
+    "end": 8.24
+   },
+   {
+    "word": "pesquise",
+    "start": 8.44,
+    "end": 8.68
+   },
+   {
+    "word": "Serviços",
+    "start": 8.68,
+    "end": 9.32
+   },
+   {
+    "word": "e",
+    "start": 9.32,
+    "end": 9.58
+   },
+   {
+    "word": "abra.",
+    "start": 9.58,
+    "end": 9.88
+   },
+   {
+    "word": "Procure",
+    "start": 10.34,
+    "end": 10.68
+   },
+   {
+    "word": "Spooler",
+    "start": 10.68,
+    "end": 11.16
+   },
+   {
+    "word": "de",
+    "start": 11.16,
+    "end": 11.32
+   },
+   {
+    "word": "impressão,",
+    "start": 11.32,
+    "end": 11.92
+   },
+   {
+    "word": "clique",
+    "start": 12.2,
+    "end": 12.34
+   },
+   {
+    "word": "com",
+    "start": 12.34,
+    "end": 12.56
+   },
+   {
+    "word": "o",
+    "start": 12.56,
+    "end": 12.64
+   },
+   {
+    "word": "botão",
+    "start": 12.62,
+    "end": 12.92
+   },
+   {
+    "word": "direito",
+    "start": 12.92,
+    "end": 13.34
+   },
+   {
+    "word": "e",
+    "start": 13.34,
+    "end": 13.64
+   },
+   {
+    "word": "escolha",
+    "start": 13.64,
+    "end": 13.88
+   },
+   {
+    "word": "Reiniciar.",
+    "start": 13.88,
+    "end": 14.84
+   },
+   {
+    "word": "Confira",
+    "start": 15.3,
+    "end": 15.54
+   },
+   {
+    "word": "se",
+    "start": 15.54,
+    "end": 15.68
+   },
+   {
+    "word": "o",
+    "start": 15.68,
+    "end": 15.76
+   },
+   {
+    "word": "tipo",
+    "start": 15.76,
+    "end": 16.02
+   },
+   {
+    "word": "de",
+    "start": 16.02,
+    "end": 16.22
+   },
+   {
+    "word": "inicialização",
+    "start": 16.22,
+    "end": 16.94
+   },
+   {
+    "word": "está",
+    "start": 16.94,
+    "end": 17.28
+   },
+   {
+    "word": "como",
+    "start": 17.28,
+    "end": 17.52
+   },
+   {
+    "word": "Automático.",
+    "start": 17.52,
+    "end": 18.1
+   },
+   {
+    "word": "Se",
+    "start": 18.46,
+    "end": 18.64
+   },
+   {
+    "word": "a",
+    "start": 18.64,
+    "end": 18.76
+   },
+   {
+    "word": "fila",
+    "start": 18.76,
+    "end": 18.98
+   },
+   {
+    "word": "continuar",
+    "start": 18.98,
+    "end": 19.3
+   },
+   {
+    "word": "travada,",
+    "start": 19.3,
+    "end": 19.96
+   },
+   {
+    "word": "pare",
+    "start": 20.2,
+    "end": 20.28
+   },
+   {
+    "word": "o",
+    "start": 20.24,
+    "end": 20.48
+   },
+   {
+    "word": "serviço,",
+    "start": 20.48,
+    "end": 20.94
+   },
+   {
+    "word": "apague",
+    "start": 21.22,
+    "end": 21.46
+   },
+   {
+    "word": "os",
+    "start": 21.46,
+    "end": 21.66
+   },
+   {
+    "word": "arquivos",
+    "start": 21.66,
+    "end": 21.92
+   },
+   {
+    "word": "da",
+    "start": 21.92,
+    "end": 22.14
+   },
+   {
+    "word": "pasta",
+    "start": 22.14,
+    "end": 22.34
+   },
+   {
+    "word": "Windows,",
+    "start": 22.34,
+    "end": 22.84
+   },
+   {
+    "word": "System32,",
+    "start": 22.84,
+    "end": 23.96
+   },
+   {
+    "word": "spool,",
+    "start": 23.96,
+    "end": 24.66
+   },
+   {
+    "word": "PRINTERS,",
+    "start": 24.66,
+    "end": 25.36
+   },
+   {
+    "word": "e",
+    "start": 25.36,
+    "end": 25.88
+   },
+   {
+    "word": "inicie",
+    "start": 25.88,
+    "end": 26.2
+   },
+   {
+    "word": "o",
+    "start": 26.2,
+    "end": 26.36
+   },
+   {
+    "word": "serviço",
+    "start": 26.36,
+    "end": 26.62
+   },
+   {
+    "word": "de",
+    "start": 26.62,
+    "end": 26.82
+   },
+   {
+    "word": "novo.",
+    "start": 26.82,
+    "end": 27.0
+   }
+  ]
+ },
+ "10_termicas.mp3": {
+  "duration": 33.932,
+  "whisper": "Nas impressoras térmicas de PDV, tem um detalhe a mais. Muitas podem trabalhar pela fila do Windows ou por uma porta COM virtual. Epson, Bematec e Elgin oferecem esses dois modos em vários modelos. Se o sistema de vendas imprime por COM, abra no gerenciador de dispositivos a categoria portas COM e LPT. Veja o número que a impressora recebeu, por exemplo COM3. E configure exatamente esse número no sistema. Se o driver criou a COM7 e o com 3. Parece que o USB não reconhece, mas é só a porta errada.",
+  "words": [
+   {
+    "word": "Nas",
+    "start": 0,
+    "end": 0.26
+   },
+   {
+    "word": "impressoras",
+    "start": 0.26,
+    "end": 0.82
+   },
+   {
+    "word": "térmicas",
+    "start": 0.82,
+    "end": 1.3
+   },
+   {
+    "word": "de",
+    "start": 1.3,
+    "end": 1.54
+   },
+   {
+    "word": "PDV,",
+    "start": 1.54,
+    "end": 2.32
+   },
+   {
+    "word": "tem",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "word": "um",
+    "start": 2.54,
+    "end": 2.7
+   },
+   {
+    "word": "detalhe",
+    "start": 2.7,
+    "end": 2.98
+   },
+   {
+    "word": "a",
+    "start": 2.98,
+    "end": 3.1
+   },
+   {
+    "word": "mais.",
+    "start": 3.1,
+    "end": 3.5
+   },
+   {
+    "word": "Muitas",
+    "start": 3.88,
+    "end": 4.16
+   },
+   {
+    "word": "podem",
+    "start": 4.16,
+    "end": 4.38
+   },
+   {
+    "word": "trabalhar",
+    "start": 4.38,
+    "end": 4.8
+   },
+   {
+    "word": "pela",
+    "start": 4.8,
+    "end": 5.04
+   },
+   {
+    "word": "fila",
+    "start": 5.04,
+    "end": 5.26
+   },
+   {
+    "word": "do",
+    "start": 5.26,
+    "end": 5.4
+   },
+   {
+    "word": "Windows",
+    "start": 5.4,
+    "end": 5.78
+   },
+   {
+    "word": "ou",
+    "start": 5.78,
+    "end": 6.16
+   },
+   {
+    "word": "por",
+    "start": 6.16,
+    "end": 6.34
+   },
+   {
+    "word": "uma",
+    "start": 6.34,
+    "end": 6.52
+   },
+   {
+    "word": "porta",
+    "start": 6.52,
+    "end": 6.8
+   },
+   {
+    "word": "COM",
+    "start": 6.8,
+    "end": 7.02
+   },
+   {
+    "word": "virtual.",
+    "start": 7.02,
+    "end": 7.7
+   },
+   {
+    "word": "Epson,",
+    "start": 8.32,
+    "end": 8.6
+   },
+   {
+    "word": "Bematech",
+    "start": 8.92,
+    "end": 9.7
+   },
+   {
+    "word": "e",
+    "start": 9.7,
+    "end": 10.06
+   },
+   {
+    "word": "Elgin",
+    "start": 10.06,
+    "end": 10.46
+   },
+   {
+    "word": "oferecem",
+    "start": 10.46,
+    "end": 11.14
+   },
+   {
+    "word": "esses",
+    "start": 11.14,
+    "end": 11.4
+   },
+   {
+    "word": "dois",
+    "start": 11.4,
+    "end": 11.66
+   },
+   {
+    "word": "modos",
+    "start": 11.66,
+    "end": 11.94
+   },
+   {
+    "word": "em",
+    "start": 11.94,
+    "end": 12.14
+   },
+   {
+    "word": "vários",
+    "start": 12.14,
+    "end": 12.42
+   },
+   {
+    "word": "modelos.",
+    "start": 12.42,
+    "end": 13.32
+   },
+   {
+    "word": "Se",
+    "start": 13.44,
+    "end": 13.6
+   },
+   {
+    "word": "o",
+    "start": 13.6,
+    "end": 13.72
+   },
+   {
+    "word": "sistema",
+    "start": 13.72,
+    "end": 14.1
+   },
+   {
+    "word": "de",
+    "start": 14.1,
+    "end": 14.34
+   },
+   {
+    "word": "vendas",
+    "start": 14.34,
+    "end": 14.64
+   },
+   {
+    "word": "imprime",
+    "start": 14.64,
+    "end": 14.98
+   },
+   {
+    "word": "por",
+    "start": 14.98,
+    "end": 15.28
+   },
+   {
+    "word": "COM,",
+    "start": 15.28,
+    "end": 15.68
+   },
+   {
+    "word": "abra",
+    "start": 16.04,
+    "end": 16.32
+   },
+   {
+    "word": "no",
+    "start": 16.32,
+    "end": 16.46
+   },
+   {
+    "word": "Gerenciador",
+    "start": 16.46,
+    "end": 17.04
+   },
+   {
+    "word": "de",
+    "start": 17.04,
+    "end": 17.24
+   },
+   {
+    "word": "Dispositivos",
+    "start": 17.24,
+    "end": 17.82
+   },
+   {
+    "word": "a",
+    "start": 17.82,
+    "end": 18.08
+   },
+   {
+    "word": "categoria",
+    "start": 18.08,
+    "end": 18.44
+   },
+   {
+    "word": "Portas",
+    "start": 18.44,
+    "end": 18.88
+   },
+   {
+    "word": "COM",
+    "start": 18.88,
+    "end": 19.2
+   },
+   {
+    "word": "e",
+    "start": 19.2,
+    "end": 19.54
+   },
+   {
+    "word": "LPT,",
+    "start": 19.54,
+    "end": 20.44
+   },
+   {
+    "word": "veja",
+    "start": 20.68,
+    "end": 20.88
+   },
+   {
+    "word": "o",
+    "start": 20.88,
+    "end": 20.98
+   },
+   {
+    "word": "número",
+    "start": 20.98,
+    "end": 21.2
+   },
+   {
+    "word": "que",
+    "start": 21.2,
+    "end": 21.38
+   },
+   {
+    "word": "a",
+    "start": 21.38,
+    "end": 21.54
+   },
+   {
+    "word": "impressora",
+    "start": 21.54,
+    "end": 21.88
+   },
+   {
+    "word": "recebeu,",
+    "start": 21.88,
+    "end": 22.62
+   },
+   {
+    "word": "por",
+    "start": 22.64,
+    "end": 22.82
+   },
+   {
+    "word": "exemplo",
+    "start": 22.82,
+    "end": 23.1
+   },
+   {
+    "word": "COM3,",
+    "start": 23.1,
+    "end": 23.94
+   },
+   {
+    "word": "e",
+    "start": 24.14,
+    "end": 24.44
+   },
+   {
+    "word": "configure",
+    "start": 24.44,
+    "end": 24.76
+   },
+   {
+    "word": "exatamente",
+    "start": 24.76,
+    "end": 25.26
+   },
+   {
+    "word": "esse",
+    "start": 25.26,
+    "end": 25.46
+   },
+   {
+    "word": "número",
+    "start": 25.46,
+    "end": 25.7
+   },
+   {
+    "word": "no",
+    "start": 25.7,
+    "end": 25.88
+   },
+   {
+    "word": "sistema.",
+    "start": 25.88,
+    "end": 26.28
+   },
+   {
+    "word": "Se",
+    "start": 26.76,
+    "end": 26.94
+   },
+   {
+    "word": "o",
+    "start": 26.94,
+    "end": 27.14
+   },
+   {
+    "word": "driver",
+    "start": 27.14,
+    "end": 27.38
+   },
+   {
+    "word": "criou",
+    "start": 27.38,
+    "end": 27.72
+   },
+   {
+    "word": "a",
+    "start": 27.72,
+    "end": 27.88
+   },
+   {
+    "word": "COM7",
+    "start": 27.88,
+    "end": 28.56
+   },
+   {
+    "word": "e",
+    "start": 28.56,
+    "end": 28.82
+   },
+   {
+    "word": "o",
+    "start": 28.82,
+    "end": 29.48
+   },
+   {
+    "word": "sistema",
+    "start": 29.48,
+    "end": 29.74
+   },
+   {
+    "word": "está",
+    "start": 29.48,
+    "end": 29.74
+   },
+   {
+    "word": "na",
+    "start": 29.74,
+    "end": 30.3
+   },
+   {
+    "word": "COM3,",
+    "start": 29.74,
+    "end": 30.3
+   },
+   {
+    "word": "parece",
+    "start": 30.42,
+    "end": 30.76
+   },
+   {
+    "word": "que",
+    "start": 30.76,
+    "end": 30.94
+   },
+   {
+    "word": "o",
+    "start": 30.94,
+    "end": 31.1
+   },
+   {
+    "word": "USB",
+    "start": 31.1,
+    "end": 31.38
+   },
+   {
+    "word": "não",
+    "start": 31.38,
+    "end": 31.66
+   },
+   {
+    "word": "reconhece,",
+    "start": 31.66,
+    "end": 32.34
+   },
+   {
+    "word": "mas",
+    "start": 32.64,
+    "end": 32.86
+   },
+   {
+    "word": "é",
+    "start": 32.86,
+    "end": 33.06
+   },
+   {
+    "word": "só",
+    "start": 33.06,
+    "end": 33.16
+   },
+   {
+    "word": "a",
+    "start": 33.16,
+    "end": 33.3
+   },
+   {
+    "word": "porta",
+    "start": 33.3,
+    "end": 33.48
+   },
+   {
+    "word": "errada.",
+    "start": 33.48,
+    "end": 33.84
+   }
+  ]
+ },
+ "11_resumo.mp3": {
+  "duration": 17.699,
+  "whisper": "Resumindo a ordem, o teste no gerenciador de dispositivos, depois cabo, porta e fonte, a economia de energia, o driver do modelo exato, a porta da impressora, o spooler e, nas térmicas, a porta conserta. Seguindo essa sequência, você acha a causa sem ficar reinstalando tudo.",
+  "words": [
+   {
+    "word": "Resumindo",
+    "start": 0.12,
+    "end": 0.68
+   },
+   {
+    "word": "a",
+    "start": 0.68,
+    "end": 0.82
+   },
+   {
+    "word": "ordem:",
+    "start": 0.82,
+    "end": 1.44
+   },
+   {
+    "word": "o",
+    "start": 1.64,
+    "end": 1.72
+   },
+   {
+    "word": "teste",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "word": "no",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "word": "Gerenciador",
+    "start": 2.24,
+    "end": 2.76
+   },
+   {
+    "word": "de",
+    "start": 2.76,
+    "end": 2.94
+   },
+   {
+    "word": "Dispositivos,",
+    "start": 2.94,
+    "end": 3.6
+   },
+   {
+    "word": "depois",
+    "start": 3.84,
+    "end": 4.04
+   },
+   {
+    "word": "cabo,",
+    "start": 4.04,
+    "end": 4.36
+   },
+   {
+    "word": "porta",
+    "start": 4.64,
+    "end": 4.98
+   },
+   {
+    "word": "e",
+    "start": 4.98,
+    "end": 5.28
+   },
+   {
+    "word": "fonte,",
+    "start": 5.28,
+    "end": 5.6
+   },
+   {
+    "word": "a",
+    "start": 5.82,
+    "end": 5.94
+   },
+   {
+    "word": "economia",
+    "start": 5.94,
+    "end": 6.26
+   },
+   {
+    "word": "de",
+    "start": 6.26,
+    "end": 6.42
+   },
+   {
+    "word": "energia,",
+    "start": 6.42,
+    "end": 6.76
+   },
+   {
+    "word": "o",
+    "start": 7.26,
+    "end": 7.4
+   },
+   {
+    "word": "driver",
+    "start": 7.4,
+    "end": 7.64
+   },
+   {
+    "word": "do",
+    "start": 7.64,
+    "end": 7.82
+   },
+   {
+    "word": "modelo",
+    "start": 7.82,
+    "end": 8.08
+   },
+   {
+    "word": "exato,",
+    "start": 8.08,
+    "end": 8.5
+   },
+   {
+    "word": "a",
+    "start": 8.88,
+    "end": 9.0
+   },
+   {
+    "word": "porta",
+    "start": 9.0,
+    "end": 9.18
+   },
+   {
+    "word": "da",
+    "start": 9.18,
+    "end": 9.4
+   },
+   {
+    "word": "impressora,",
+    "start": 9.4,
+    "end": 9.9
+   },
+   {
+    "word": "o",
+    "start": 10.22,
+    "end": 10.38
+   },
+   {
+    "word": "spooler",
+    "start": 10.38,
+    "end": 10.88
+   },
+   {
+    "word": "e,",
+    "start": 10.88,
+    "end": 11.22
+   },
+   {
+    "word": "nas",
+    "start": 11.46,
+    "end": 11.54
+   },
+   {
+    "word": "térmicas,",
+    "start": 11.46,
+    "end": 12.02
+   },
+   {
+    "word": "a",
+    "start": 12.42,
+    "end": 12.5
+   },
+   {
+    "word": "porta",
+    "start": 12.48,
+    "end": 12.7
+   },
+   {
+    "word": "COM",
+    "start": 12.7,
+    "end": 13.46
+   },
+   {
+    "word": "certa.",
+    "start": 12.7,
+    "end": 13.46
+   },
+   {
+    "word": "Seguindo",
+    "start": 13.84,
+    "end": 14.18
+   },
+   {
+    "word": "essa",
+    "start": 14.18,
+    "end": 14.38
+   },
+   {
+    "word": "sequência,",
+    "start": 14.38,
+    "end": 15.1
+   },
+   {
+    "word": "você",
+    "start": 15.48,
+    "end": 15.6
+   },
+   {
+    "word": "acha",
+    "start": 15.6,
+    "end": 15.84
+   },
+   {
+    "word": "a",
+    "start": 15.84,
+    "end": 15.96
+   },
+   {
+    "word": "causa",
+    "start": 15.96,
+    "end": 16.2
+   },
+   {
+    "word": "sem",
+    "start": 16.2,
+    "end": 16.46
+   },
+   {
+    "word": "ficar",
+    "start": 16.46,
+    "end": 16.78
+   },
+   {
+    "word": "reinstalando",
+    "start": 16.78,
+    "end": 17.4
+   },
+   {
+    "word": "tudo.",
+    "start": 17.4,
+    "end": 17.64
+   }
+  ]
+ },
+ "12_fechamento.mp3": {
+  "duration": 10.829,
+  "whisper": "O passo a passo completo com os links dos drivers por modelo está no site printeratlas .com. Se ajudou, deixe seu like e se inscreva para ver os próximos tutoriais.",
+  "words": [
+   {
+    "word": "O",
+    "start": 0,
+    "end": 0.26
+   },
+   {
+    "word": "passo",
+    "start": 0.26,
+    "end": 0.5
+   },
+   {
+    "word": "a",
+    "start": 0.5,
+    "end": 0.66
+   },
+   {
+    "word": "passo",
+    "start": 0.66,
+    "end": 0.88
+   },
+   {
+    "word": "completo,",
+    "start": 0.88,
+    "end": 1.4
+   },
+   {
+    "word": "com",
+    "start": 1.4,
+    "end": 2.08
+   },
+   {
+    "word": "os",
+    "start": 2.08,
+    "end": 2.26
+   },
+   {
+    "word": "links",
+    "start": 2.26,
+    "end": 2.42
+   },
+   {
+    "word": "dos",
+    "start": 2.42,
+    "end": 2.62
+   },
+   {
+    "word": "drivers",
+    "start": 2.62,
+    "end": 2.98
+   },
+   {
+    "word": "por",
+    "start": 2.98,
+    "end": 3.24
+   },
+   {
+    "word": "modelo,",
+    "start": 3.24,
+    "end": 3.66
+   },
+   {
+    "word": "está",
+    "start": 3.66,
+    "end": 4.2
+   },
+   {
+    "word": "no",
+    "start": 4.2,
+    "end": 4.36
+   },
+   {
+    "word": "site",
+    "start": 4.36,
+    "end": 4.62
+   },
+   {
+    "word": "printeratlas.com.",
+    "start": 4.62,
+    "end": 5.44
+   },
+   {
+    "word": "Se",
+    "start": 6.76,
+    "end": 6.98
+   },
+   {
+    "word": "ajudou,",
+    "start": 6.98,
+    "end": 7.48
+   },
+   {
+    "word": "deixe",
+    "start": 7.82,
+    "end": 7.98
+   },
+   {
+    "word": "seu",
+    "start": 7.98,
+    "end": 8.08
+   },
+   {
+    "word": "like",
+    "start": 8.08,
+    "end": 8.42
+   },
+   {
+    "word": "e",
+    "start": 8.42,
+    "end": 8.6
+   },
+   {
+    "word": "se",
+    "start": 8.6,
+    "end": 8.78
+   },
+   {
+    "word": "inscreva",
+    "start": 8.78,
+    "end": 9.16
+   },
+   {
+    "word": "para",
+    "start": 9.16,
+    "end": 9.38
+   },
+   {
+    "word": "ver",
+    "start": 9.38,
+    "end": 9.58
+   },
+   {
+    "word": "os",
+    "start": 9.58,
+    "end": 9.78
+   },
+   {
+    "word": "próximos",
+    "start": 9.78,
     "end": 10.12
+   },
+   {
+    "word": "tutoriais.",
+    "start": 10.12,
+    "end": 10.78
    }
   ]
  }
