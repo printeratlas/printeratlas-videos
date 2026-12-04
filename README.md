@@ -22,10 +22,11 @@ videos/<slug>/              UMA pasta por vídeo
   public/audio/*.m4a        áudio mixado (voz + música baixa)
   public/screens/*.png      telas reais (site e instalador)
 .github/workflows/render.yml  render automático
-docs/                       processo, pronúncia, licenças, prompt para o Codex
+docs/                       processo (PROCESSO.md), pronúncia, licenças, prompt para o Codex
+colab/                      notebook que gera a voz (Qwen3-TTS)
 ```
 
-Vídeos hoje: `elgin-i9` (longo 16:9), `elgin-i9-short`, `epson-tm-t20-short` e `elgin-i8-short` (pronto para render; ainda sem as telas reais do instalador v7.1.7).
+Vídeos hoje: `usb-nao-reconhece` (longo) e `usb-nao-reconhece-short`, os dois com a voz Qwen3-TTS (v2, o padrão atual); `elgin-i9` (longo 16:9), `elgin-i9-short`, `epson-tm-t20-short` e `elgin-i8-short`, com a voz do painel anterior, e `elgin-l42-pro-full-short`, com o Qwen3-TTS e a referência antiga (v1).
 
 ## Renderizar
 
@@ -47,8 +48,8 @@ Exemplo: Short da **Elgin i8** (`elgin-i8-short`, já tem roteiro em `videos/elg
 
 1. **Branch e pasta.** `git switch -c video/<slug>` e copie a pasta de um vídeo parecido (`videos/elgin-i9-short/` para Short, `videos/elgin-i9/` para longo) para `videos/<slug>/`. Use o slug em minúsculas com hífens.
 2. **Confira a página** do modelo no printeratlas.com (versão do driver, nome do arquivo, modelos irmãos). Não reutilize telas de outro driver.
-3. **Roteiro.** Escreva `roteiro.md` com a narração (pronúncia, ver `docs/pronunciacao.md`) e a legenda (grafia correta). Short: 45–60 s. Longo: abaixo de 2 min. Mostre ao Aleksey.
-4. **Voz.** O Aleksey gera os MP3 (voz Alex) no painel dele e envia. Salve um por trecho em `videos/<slug>/public/audio/voices/` (`01_abertura.mp3`, `02_passo1.mp3`, … `09_fechamento.mp3`). Nunca grave login, URL do painel ou ID da voz no repo.
+3. **Roteiro.** Escreva `roteiro.md` com a narração (pronúncia, ver `docs/pronuncia.md`) e a legenda (grafia correta). Short: 45–60 s. Longo: abaixo de 2 min. Mostre ao Aleksey.
+4. **Voz.** Gere os MP3 no notebook do Colab (seção *Narração com a voz clonada*, abaixo; passo a passo em `docs/PROCESSO.md`) a partir do texto falado `videos/<slug>/narracao-fish.txt` (formato `[01_abertura.mp3]` + texto) e da legenda `captions.json`. Salve um MP3 por trecho em `videos/<slug>/public/audio/voices/` (`01_abertura.mp3`, `02_passo1.mp3`, … `09_fechamento.mp3`). **Só o MP3 final entra no git**: nunca o áudio de referência, amostras, `.wav`, login, URL de painel ou ID de voz.
 5. **Telas reais.** Capture a página do PrinterAtlas e o instalador oficial (Windows) e salve em `videos/<slug>/public/screens/`. Não commite o instalador, só as imagens.
 6. **Meta.** Edite `meta.json` (`slug`, `kind`, `shortId` se Short, `title`, `pageUrl`, `status: "pronto"`). Com `"status": "sem-narracao"` o Actions ignora o vídeo.
 7. **Áudio e tempos** (precisa de `ffmpeg` e `pip install faster-whisper`; música em `assets/music/`, ver `docs/LICENCAS.md`):
@@ -62,6 +63,7 @@ Exemplo: Short da **Elgin i8** (`elgin-i8-short`, já tem roteiro em `videos/elg
      Gera `public/audio/short-<id>.m4a` e `short.timeline.json`. Depois copie `remotion/src/shorts/defs/elgin.tsx` para `<id>.tsx`, troque telas, destaques (`box` em pixels da imagem) e cliques (`R('trecho', segundo_no_mp3)`), e registre o id em `SHORTS` no `remotion/src/shorts/TutorialVertical.tsx`.
    - **Longo:** preencha `video.json` (veja `docs/video.modelo.json`), com `captions` (um texto por MP3), e rode
      `python3 remotion/scripts/prepare_audio.py <slug>` e `python3 remotion/scripts/whisper_words.py <slug>`.
+   - **Longo montado em TSX** (`kind: long-def`, como `usb-nao-reconhece`): `voice_words.py` e depois `make_short.py videos/<slug>/long.spec.json`; ver o passo 8 de `docs/PROCESSO.md`.
 8. **Teste local rápido** (opcional): em `remotion/`, `node scripts/render.mjs <slug> --frames 0-89` (3 s da abertura).
 9. **Varredura de segredos** antes de commitar (obrigatório, repo público):
    ```bash
@@ -76,13 +78,15 @@ Exemplo: Short da **Elgin i8** (`elgin-i8-short`, já tem roteiro em `videos/elg
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/printeratlas/printeratlas-videos/blob/main/colab/voz_qwen3_tts.ipynb)
 
-O notebook [`colab/voz_qwen3_tts.ipynb`](colab/voz_qwen3_tts.ipynb) gera a narração de um vídeo com [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) (clonagem de voz por áudio de referência, licença Apache 2.0) na GPU T4 gratuita do Colab: abra o link, escolha a GPU T4 e clique em *Executar tudo*. Ele lê `videos/<slug>/narracao-fish.txt` direto deste repositório e entrega `narracao.wav` + um zip com cada trecho.
+O notebook [`colab/voz_qwen3_tts.ipynb`](colab/voz_qwen3_tts.ipynb) reproduz o processo aprovado dos vídeos *USB não reconhece* v2: [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B Base (Apache 2.0) em **modo de clonagem completo** com a referência "voz B", 2–3 tomadas por frase, escolha com Whisper + medidas, regravação só das frases ruins, normalização em −16 LUFS e MP3 44,1 kHz mono 128 kbps. Abra o link, escolha a GPU T4, preencha o `slug` e rode as células em ordem. Ele lê `videos/<slug>/narracao-fish.txt` direto deste repositório.
 
-> 🔒 O áudio de referência (a voz) **nunca** entra neste repositório: é enviado só na hora de rodar o notebook e fica na memória temporária da sessão. O notebook é salvo sem saídas; não salve cópias com saídas aqui.
+Resumo: [`docs/PROCESSO.md`](docs/PROCESSO.md) (passo a passo, checklist antes de publicar, o que foi rejeitado, incluindo o teste do dots.tts) e [`docs/pronuncia.md`](docs/pronuncia.md) (como escrever o texto falado).
+
+> 🔒 O áudio de referência (a voz) **nunca** entra neste repositório. Ele fica no **Google Drive privado** do Aleksey, na pasta `printeratlas-voz` (`referencia_aleksey_v2_trecho.wav` + `.txt`), e o notebook lê de lá. O notebook é salvo sem saídas; não salve cópias com saídas aqui.
 
 ## Regras
 
 - Só ferramentas gratuitas. Repo público: Actions sem limite de minutos.
 - Nada de upload automático no YouTube.
 - Música "Sleepy Cat" (Mixkit) não é versionada; só o áudio mixado.
-- Prompt pronto para o Codex: [`docs/PROMPT-PARA-IA.md`](docs/PROMPT-PARA-IA.md). Processo resumido: [`docs/PROCESSO.md`](docs/PROCESSO.md).
+- Prompt pronto para o Codex: [`docs/PROMPT-PARA-IA.md`](docs/PROMPT-PARA-IA.md). Processo completo: [`docs/PROCESSO.md`](docs/PROCESSO.md).
