@@ -8,7 +8,7 @@ Abra o Gerenciador de Dispositivos, desconecte o cabo e conecte de novo. Veja o 
 Se nada muda, é físico: fonte ligada, outro cabo e uma porta de trás, sem hub.
 
 [04_desconhecido.mp3]
-Se aparece Dispositivo USB desconhecido, desligue tudo, ligue a impressora e só depois o cabo. Drá-iver não resolve isso.
+Se aparece Dispositivo USB desconhecido, desligue tudo, ligue a impressora e só depois o cabo. Driver não resolve isso.
 
 [05_porta.mp3]
 Se ela aparece, mas não imprime, abra as Propriedades da impressora, aba Portas, e marque a porta USB certa. Depois, reinicie o Spooler de impressão.
