@@ -1,8 +1,8 @@
 {
  "id": "usb-nao-reconhece",
- "duration": 46.9442,
+ "duration": 46.6288,
  "fps": 30,
- "frames": 1408,
+ "frames": 1399,
  "clips": [
   {
    "id": "hook",
@@ -32,33 +32,33 @@
    "id": "desconhecido",
    "voice": "04_desconhecido.mp3",
    "in": 0.0,
-   "out": 8.045714,
+   "out": 7.732245,
    "start": 19.3222,
-   "end": 27.3388
+   "end": 27.0235
   },
   {
    "id": "porta",
    "voice": "05_porta.mp3",
    "in": 0.0,
    "out": 9.16898,
-   "start": 27.5988,
-   "end": 36.7202
+   "start": 27.2835,
+   "end": 36.4048
   },
   {
    "id": "energia",
    "voice": "06_energia.mp3",
    "in": 0.0,
    "out": 4.675918,
-   "start": 36.9802,
-   "end": 41.6162
+   "start": 36.6648,
+   "end": 41.3008
   },
   {
    "id": "cta",
    "voice": "09_fechamento.mp3",
    "in": 0.0,
    "out": 3.813878,
-   "start": 41.8762,
-   "end": 45.6442
+   "start": 41.5608,
+   "end": 45.3288
   }
  ],
  "words": [
@@ -371,19 +371,19 @@
   {
    "word": "desconhecido,",
    "start": 21.142,
-   "end": 22.002,
+   "end": 21.982,
    "clip": "desconhecido"
   },
   {
    "word": "desligue",
-   "start": 22.342,
+   "start": 22.362,
    "end": 22.582,
    "clip": "desconhecido"
   },
   {
    "word": "tudo,",
    "start": 22.582,
-   "end": 23.082,
+   "end": 23.102,
    "clip": "desconhecido"
   },
   {
@@ -401,12 +401,12 @@
   {
    "word": "impressora",
    "start": 23.782,
-   "end": 24.282,
+   "end": 24.262,
    "clip": "desconhecido"
   },
   {
    "word": "e",
-   "start": 24.282,
+   "start": 24.262,
    "end": 24.542,
    "clip": "desconhecido"
   },
@@ -436,326 +436,326 @@
   },
   {
    "word": "Driver",
-   "start": 25.782,
-   "end": 26.262,
+   "start": 25.802,
+   "end": 26.122,
    "clip": "desconhecido"
   },
   {
    "word": "não",
-   "start": 26.262,
-   "end": 26.622,
+   "start": 26.222,
+   "end": 26.342,
    "clip": "desconhecido"
   },
   {
    "word": "resolve",
-   "start": 26.622,
-   "end": 26.982,
+   "start": 26.342,
+   "end": 26.662,
    "clip": "desconhecido"
   },
   {
    "word": "isso.",
-   "start": 26.982,
-   "end": 27.339,
+   "start": 26.662,
+   "end": 26.982,
    "clip": "desconhecido"
   },
   {
    "word": "Se",
-   "start": 27.599,
-   "end": 27.859,
+   "start": 27.283,
+   "end": 27.543,
    "clip": "porta"
   },
   {
    "word": "ela",
-   "start": 27.859,
-   "end": 28.099,
+   "start": 27.543,
+   "end": 27.783,
    "clip": "porta"
   },
   {
    "word": "aparece,",
-   "start": 28.099,
-   "end": 28.539,
+   "start": 27.783,
+   "end": 28.223,
    "clip": "porta"
   },
   {
    "word": "mas",
-   "start": 28.799,
-   "end": 28.899,
+   "start": 28.483,
+   "end": 28.583,
    "clip": "porta"
   },
   {
    "word": "não",
-   "start": 28.899,
-   "end": 29.159,
+   "start": 28.583,
+   "end": 28.843,
    "clip": "porta"
   },
   {
    "word": "imprime,",
-   "start": 29.159,
-   "end": 29.579,
+   "start": 28.843,
+   "end": 29.263,
    "clip": "porta"
   },
   {
    "word": "abra",
-   "start": 29.799,
-   "end": 29.939,
+   "start": 29.483,
+   "end": 29.623,
    "clip": "porta"
   },
   {
    "word": "as",
-   "start": 29.939,
-   "end": 30.099,
+   "start": 29.623,
+   "end": 29.783,
    "clip": "porta"
   },
   {
    "word": "Propriedades",
-   "start": 30.099,
-   "end": 30.599,
+   "start": 29.783,
+   "end": 30.283,
    "clip": "porta"
   },
   {
    "word": "da",
-   "start": 30.599,
-   "end": 30.819,
+   "start": 30.283,
+   "end": 30.503,
    "clip": "porta"
   },
   {
    "word": "impressora,",
-   "start": 30.819,
-   "end": 31.319,
+   "start": 30.503,
+   "end": 31.003,
    "clip": "porta"
   },
   {
    "word": "aba",
-   "start": 31.779,
-   "end": 31.859,
+   "start": 31.463,
+   "end": 31.543,
    "clip": "porta"
   },
   {
    "word": "Portas,",
-   "start": 31.859,
-   "end": 32.499,
+   "start": 31.543,
+   "end": 32.183,
    "clip": "porta"
   },
   {
    "word": "e",
-   "start": 32.499,
-   "end": 32.739,
+   "start": 32.183,
+   "end": 32.423,
    "clip": "porta"
   },
   {
    "word": "marque",
-   "start": 32.739,
-   "end": 32.999,
+   "start": 32.423,
+   "end": 32.683,
    "clip": "porta"
   },
   {
    "word": "a",
-   "start": 32.999,
-   "end": 33.199,
+   "start": 32.683,
+   "end": 32.883,
    "clip": "porta"
   },
   {
    "word": "porta",
-   "start": 33.199,
-   "end": 33.359,
+   "start": 32.883,
+   "end": 33.043,
    "clip": "porta"
   },
   {
    "word": "USB",
-   "start": 33.359,
-   "end": 33.679,
+   "start": 33.043,
+   "end": 33.363,
    "clip": "porta"
   },
   {
    "word": "certa.",
-   "start": 33.679,
-   "end": 34.119,
+   "start": 33.363,
+   "end": 33.803,
    "clip": "porta"
   },
   {
    "word": "Depois,",
-   "start": 34.739,
-   "end": 35.019,
+   "start": 34.423,
+   "end": 34.703,
    "clip": "porta"
   },
   {
    "word": "reinicie",
-   "start": 35.019,
-   "end": 35.499,
+   "start": 34.703,
+   "end": 35.183,
    "clip": "porta"
   },
   {
    "word": "o",
-   "start": 35.499,
-   "end": 35.659,
+   "start": 35.183,
+   "end": 35.343,
    "clip": "porta"
   },
   {
    "word": "Spooler",
-   "start": 35.659,
-   "end": 36.019,
+   "start": 35.343,
+   "end": 35.703,
    "clip": "porta"
   },
   {
    "word": "de",
-   "start": 36.019,
-   "end": 36.239,
+   "start": 35.703,
+   "end": 35.923,
    "clip": "porta"
   },
   {
    "word": "impressão.",
-   "start": 36.239,
-   "end": 36.679,
+   "start": 35.923,
+   "end": 36.363,
    "clip": "porta"
   },
   {
    "word": "E",
-   "start": 36.98,
-   "end": 37.38,
+   "start": 36.665,
+   "end": 37.065,
    "clip": "energia"
   },
   {
    "word": "se",
-   "start": 37.38,
-   "end": 37.58,
+   "start": 37.065,
+   "end": 37.265,
    "clip": "energia"
   },
   {
    "word": "ela",
-   "start": 37.58,
-   "end": 37.8,
+   "start": 37.265,
+   "end": 37.485,
    "clip": "energia"
   },
   {
    "word": "some",
-   "start": 37.8,
-   "end": 37.98,
+   "start": 37.485,
+   "end": 37.665,
    "clip": "energia"
   },
   {
    "word": "depois",
-   "start": 37.98,
-   "end": 38.3,
+   "start": 37.665,
+   "end": 37.985,
    "clip": "energia"
   },
   {
    "word": "de",
-   "start": 38.3,
-   "end": 38.4,
+   "start": 37.985,
+   "end": 38.085,
    "clip": "energia"
   },
   {
    "word": "um",
-   "start": 38.4,
-   "end": 38.52,
+   "start": 38.085,
+   "end": 38.205,
    "clip": "energia"
   },
   {
    "word": "tempo",
-   "start": 38.52,
-   "end": 38.72,
+   "start": 38.205,
+   "end": 38.405,
    "clip": "energia"
   },
   {
    "word": "parada,",
-   "start": 38.72,
-   "end": 39.3,
+   "start": 38.405,
+   "end": 38.985,
    "clip": "energia"
   },
   {
    "word": "desative",
-   "start": 39.58,
-   "end": 39.84,
+   "start": 39.265,
+   "end": 39.525,
    "clip": "energia"
   },
   {
    "word": "a",
-   "start": 39.84,
-   "end": 39.96,
+   "start": 39.525,
+   "end": 39.645,
    "clip": "energia"
   },
   {
    "word": "economia",
-   "start": 39.96,
-   "end": 40.46,
+   "start": 39.645,
+   "end": 40.145,
    "clip": "energia"
   },
   {
    "word": "de",
-   "start": 40.46,
-   "end": 40.62,
+   "start": 40.145,
+   "end": 40.305,
    "clip": "energia"
   },
   {
    "word": "energia",
-   "start": 40.62,
-   "end": 40.98,
+   "start": 40.305,
+   "end": 40.665,
    "clip": "energia"
   },
   {
    "word": "do",
-   "start": 40.98,
-   "end": 41.16,
+   "start": 40.665,
+   "end": 40.845,
    "clip": "energia"
   },
   {
    "word": "USB.",
-   "start": 41.16,
-   "end": 41.52,
+   "start": 40.845,
+   "end": 41.205,
    "clip": "energia"
   },
   {
    "word": "O",
-   "start": 41.876,
-   "end": 42.416,
+   "start": 41.561,
+   "end": 42.101,
    "clip": "cta"
   },
   {
    "word": "passo",
-   "start": 42.416,
-   "end": 42.676,
+   "start": 42.101,
+   "end": 42.361,
    "clip": "cta"
   },
   {
    "word": "a",
-   "start": 42.676,
-   "end": 42.856,
+   "start": 42.361,
+   "end": 42.541,
    "clip": "cta"
   },
   {
    "word": "passo",
-   "start": 42.856,
-   "end": 43.116,
+   "start": 42.541,
+   "end": 42.801,
    "clip": "cta"
   },
   {
    "word": "completo",
-   "start": 43.116,
-   "end": 43.556,
+   "start": 42.801,
+   "end": 43.241,
    "clip": "cta"
   },
   {
    "word": "está",
-   "start": 43.556,
-   "end": 43.816,
+   "start": 43.241,
+   "end": 43.501,
    "clip": "cta"
   },
   {
    "word": "no",
-   "start": 43.816,
-   "end": 43.976,
+   "start": 43.501,
+   "end": 43.661,
    "clip": "cta"
   },
   {
    "word": "site",
-   "start": 43.976,
-   "end": 44.276,
+   "start": 43.661,
+   "end": 43.961,
    "clip": "cta"
   },
   {
    "word": "printeratlas.com.",
-   "start": 44.276,
-   "end": 45.016,
+   "start": 43.961,
+   "end": 44.701,
    "clip": "cta"
   }
  ],
@@ -765,9 +765,9 @@
   6.809,
   13.248,
   19.282,
-  27.559,
-  36.94,
-  41.836
+  27.244,
+  36.625,
+  41.521
  ],
  "audioFile": "audio/short-usb-nao-reconhece.m4a"
 }

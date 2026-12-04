@@ -253,8 +253,8 @@
   ]
  },
  "04_desconhecido.mp3": {
-  "duration": 8.017,
-  "whisper": "Se aparece dispositivo USB desconhecido, desligue tudo. Ligue a impressora e só depois o cabo. Driver não resolve isso.",
+  "duration": 7.701,
+  "whisper": "Se aparece dispositivo USB desconhecido, desligue tudo. Ligue a impressora e só depois o cabo. Driver, não resolve isso.",
   "words": [
    {
     "word": "Se",
@@ -279,17 +279,17 @@
    {
     "word": "desconhecido,",
     "start": 1.82,
-    "end": 2.68
+    "end": 2.66
    },
    {
     "word": "desligue",
-    "start": 3.02,
+    "start": 3.04,
     "end": 3.26
    },
    {
     "word": "tudo,",
     "start": 3.26,
-    "end": 3.76
+    "end": 3.78
    },
    {
     "word": "ligue",
@@ -304,11 +304,11 @@
    {
     "word": "impressora",
     "start": 4.46,
-    "end": 4.96
+    "end": 4.94
    },
    {
     "word": "e",
-    "start": 4.96,
+    "start": 4.94,
     "end": 5.22
    },
    {
@@ -333,23 +333,23 @@
    },
    {
     "word": "Driver",
-    "start": 6.46,
-    "end": 6.94
+    "start": 6.48,
+    "end": 6.8
    },
    {
     "word": "não",
-    "start": 6.94,
-    "end": 7.3
+    "start": 6.9,
+    "end": 7.02
    },
    {
     "word": "resolve",
-    "start": 7.3,
-    "end": 7.66
+    "start": 7.02,
+    "end": 7.34
    },
    {
     "word": "isso.",
-    "start": 7.66,
-    "end": 8.02
+    "start": 7.34,
+    "end": 7.66
    }
   ]
  },
