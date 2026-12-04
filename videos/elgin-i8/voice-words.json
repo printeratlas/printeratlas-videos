@@ -1,0 +1,4377 @@
+{
+ "01_abertura.mp3": {
+  "duration": 15.01,
+  "whisper": "Sua EUGIN E8 não imprime no Windows. Neste vídeo, você vai instalar o driver oficial do jeito certo, configurar a porta USB e imprimir a página de teste. E, se mesmo assim não imprimir, você vai saber onde procurar o problema.",
+  "words": [
+   {
+    "word": "Sua",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "word": "Elgin",
+    "start": 0.48,
+    "end": 0.94
+   },
+   {
+    "word": "i8",
+    "start": 0.94,
+    "end": 1.56
+   },
+   {
+    "word": "não",
+    "start": 1.56,
+    "end": 1.92
+   },
+   {
+    "word": "imprime",
+    "start": 1.92,
+    "end": 2.22
+   },
+   {
+    "word": "no",
+    "start": 2.22,
+    "end": 2.38
+   },
+   {
+    "word": "Windows?",
+    "start": 2.38,
+    "end": 2.8
+   },
+   {
+    "word": "Neste",
+    "start": 3.5,
+    "end": 3.74
+   },
+   {
+    "word": "vídeo,",
+    "start": 3.74,
+    "end": 4.16
+   },
+   {
+    "word": "você",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "word": "vai",
+    "start": 4.62,
+    "end": 4.86
+   },
+   {
+    "word": "instalar",
+    "start": 4.86,
+    "end": 5.3
+   },
+   {
+    "word": "o",
+    "start": 5.3,
+    "end": 5.56
+   },
+   {
+    "word": "driver",
+    "start": 5.56,
+    "end": 5.88
+   },
+   {
+    "word": "oficial",
+    "start": 5.88,
+    "end": 6.36
+   },
+   {
+    "word": "do",
+    "start": 6.36,
+    "end": 6.54
+   },
+   {
+    "word": "jeito",
+    "start": 6.54,
+    "end": 6.8
+   },
+   {
+    "word": "certo,",
+    "start": 6.8,
+    "end": 7.16
+   },
+   {
+    "word": "configurar",
+    "start": 7.64,
+    "end": 8.08
+   },
+   {
+    "word": "a",
+    "start": 8.08,
+    "end": 8.2
+   },
+   {
+    "word": "porta",
+    "start": 8.2,
+    "end": 8.46
+   },
+   {
+    "word": "USB",
+    "start": 8.46,
+    "end": 8.88
+   },
+   {
+    "word": "e",
+    "start": 8.88,
+    "end": 9.28
+   },
+   {
+    "word": "imprimir",
+    "start": 9.28,
+    "end": 9.66
+   },
+   {
+    "word": "a",
+    "start": 9.66,
+    "end": 9.78
+   },
+   {
+    "word": "página",
+    "start": 9.78,
+    "end": 10.04
+   },
+   {
+    "word": "de",
+    "start": 10.04,
+    "end": 10.3
+   },
+   {
+    "word": "teste.",
+    "start": 10.3,
+    "end": 10.62
+   },
+   {
+    "word": "E,",
+    "start": 11.08,
+    "end": 11.34
+   },
+   {
+    "word": "se",
+    "start": 11.6,
+    "end": 11.74
+   },
+   {
+    "word": "mesmo",
+    "start": 11.74,
+    "end": 12.0
+   },
+   {
+    "word": "assim",
+    "start": 12.0,
+    "end": 12.24
+   },
+   {
+    "word": "não",
+    "start": 12.24,
+    "end": 12.44
+   },
+   {
+    "word": "imprimir,",
+    "start": 12.44,
+    "end": 13.02
+   },
+   {
+    "word": "você",
+    "start": 13.3,
+    "end": 13.46
+   },
+   {
+    "word": "vai",
+    "start": 13.46,
+    "end": 13.64
+   },
+   {
+    "word": "saber",
+    "start": 13.64,
+    "end": 13.88
+   },
+   {
+    "word": "onde",
+    "start": 13.88,
+    "end": 14.08
+   },
+   {
+    "word": "procurar",
+    "start": 14.08,
+    "end": 14.5
+   },
+   {
+    "word": "o",
+    "start": 14.5,
+    "end": 14.76
+   },
+   {
+    "word": "problema.",
+    "start": 14.76,
+    "end": 14.98
+   }
+  ]
+ },
+ "02_modelo.mp3": {
+  "duration": 20.227,
+  "whisper": "Antes de tudo, confira na etiqueta da impressora se o modelo é mesmo a i8. A i9 e a i7 Plus parecem com ela, mas usam outros pacotes e misturar driver de modelo. É uma causa comum de impressora que não imprime. A i8 tem USB, rede e serial. Aqui vamos instalar pelo USB, que é o jeito mais comum no caixa.",
+  "words": [
+   {
+    "word": "Antes",
+    "start": 0,
+    "end": 0.38
+   },
+   {
+    "word": "de",
+    "start": 0.38,
+    "end": 0.62
+   },
+   {
+    "word": "tudo,",
+    "start": 0.62,
+    "end": 0.96
+   },
+   {
+    "word": "confira",
+    "start": 1.36,
+    "end": 1.54
+   },
+   {
+    "word": "na",
+    "start": 1.54,
+    "end": 1.66
+   },
+   {
+    "word": "etiqueta",
+    "start": 1.66,
+    "end": 2.04
+   },
+   {
+    "word": "da",
+    "start": 2.04,
+    "end": 2.26
+   },
+   {
+    "word": "impressora",
+    "start": 2.26,
+    "end": 2.78
+   },
+   {
+    "word": "se",
+    "start": 2.78,
+    "end": 3.04
+   },
+   {
+    "word": "o",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "word": "modelo",
+    "start": 3.2,
+    "end": 3.36
+   },
+   {
+    "word": "é",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "word": "mesmo",
+    "start": 3.52,
+    "end": 3.74
+   },
+   {
+    "word": "a",
+    "start": 3.74,
+    "end": 3.88
+   },
+   {
+    "word": "i8.",
+    "start": 3.88,
+    "end": 4.3
+   },
+   {
+    "word": "A",
+    "start": 4.74,
+    "end": 4.82
+   },
+   {
+    "word": "i9",
+    "start": 4.8,
+    "end": 5.34
+   },
+   {
+    "word": "e",
+    "start": 5.34,
+    "end": 5.54
+   },
+   {
+    "word": "a",
+    "start": 5.54,
+    "end": 5.68
+   },
+   {
+    "word": "i7",
+    "start": 5.68,
+    "end": 6.12
+   },
+   {
+    "word": "Plus",
+    "start": 6.12,
+    "end": 6.5
+   },
+   {
+    "word": "parecem",
+    "start": 6.5,
+    "end": 6.96
+   },
+   {
+    "word": "com",
+    "start": 6.96,
+    "end": 7.16
+   },
+   {
+    "word": "ela,",
+    "start": 7.16,
+    "end": 7.38
+   },
+   {
+    "word": "mas",
+    "start": 7.8,
+    "end": 7.92
+   },
+   {
+    "word": "usam",
+    "start": 7.92,
+    "end": 8.14
+   },
+   {
+    "word": "outros",
+    "start": 8.14,
+    "end": 8.42
+   },
+   {
+    "word": "pacotes,",
+    "start": 8.42,
+    "end": 8.96
+   },
+   {
+    "word": "e",
+    "start": 8.96,
+    "end": 9.32
+   },
+   {
+    "word": "misturar",
+    "start": 9.32,
+    "end": 9.74
+   },
+   {
+    "word": "driver",
+    "start": 9.74,
+    "end": 10.12
+   },
+   {
+    "word": "de",
+    "start": 10.12,
+    "end": 10.38
+   },
+   {
+    "word": "modelo",
+    "start": 10.38,
+    "end": 10.68
+   },
+   {
+    "word": "é",
+    "start": 11.24,
+    "end": 11.32
+   },
+   {
+    "word": "uma",
+    "start": 11.32,
+    "end": 11.48
+   },
+   {
+    "word": "causa",
+    "start": 11.48,
+    "end": 11.76
+   },
+   {
+    "word": "comum",
+    "start": 11.76,
+    "end": 12.1
+   },
+   {
+    "word": "de",
+    "start": 12.1,
+    "end": 12.24
+   },
+   {
+    "word": "impressora",
+    "start": 12.24,
+    "end": 12.66
+   },
+   {
+    "word": "que",
+    "start": 12.66,
+    "end": 12.82
+   },
+   {
+    "word": "não",
+    "start": 12.82,
+    "end": 13.02
+   },
+   {
+    "word": "imprime.",
+    "start": 13.02,
+    "end": 13.52
+   },
+   {
+    "word": "A",
+    "start": 13.92,
+    "end": 14.0
+   },
+   {
+    "word": "i8",
+    "start": 13.92,
+    "end": 14.28
+   },
+   {
+    "word": "tem",
+    "start": 14.28,
+    "end": 14.48
+   },
+   {
+    "word": "USB,",
+    "start": 14.48,
+    "end": 14.92
+   },
+   {
+    "word": "rede",
+    "start": 15.38,
+    "end": 15.58
+   },
+   {
+    "word": "e",
+    "start": 15.58,
+    "end": 15.86
+   },
+   {
+    "word": "serial.",
+    "start": 15.86,
+    "end": 16.22
+   },
+   {
+    "word": "Aqui",
+    "start": 16.76,
+    "end": 16.98
+   },
+   {
+    "word": "vamos",
+    "start": 16.98,
+    "end": 17.26
+   },
+   {
+    "word": "instalar",
+    "start": 17.26,
+    "end": 17.66
+   },
+   {
+    "word": "pelo",
+    "start": 17.66,
+    "end": 17.86
+   },
+   {
+    "word": "USB,",
+    "start": 17.86,
+    "end": 18.38
+   },
+   {
+    "word": "que",
+    "start": 18.7,
+    "end": 18.78
+   },
+   {
+    "word": "é",
+    "start": 18.7,
+    "end": 18.8
+   },
+   {
+    "word": "o",
+    "start": 18.8,
+    "end": 18.88
+   },
+   {
+    "word": "jeito",
+    "start": 18.82,
+    "end": 19.04
+   },
+   {
+    "word": "mais",
+    "start": 19.04,
+    "end": 19.32
+   },
+   {
+    "word": "comum",
+    "start": 19.32,
+    "end": 19.56
+   },
+   {
+    "word": "no",
+    "start": 19.56,
+    "end": 19.76
+   },
+   {
+    "word": "caixa.",
+    "start": 19.76,
+    "end": 20.1
+   }
+  ]
+ },
+ "03_baixar.mp3": {
+  "duration": 12.8,
+  "whisper": "Entre na página da Elgin I8 no Printer Atlas, o link está na descrição, e clique em abaixar Driver Windows. É o pacote oficial da Elgin para a I8 versão 7 .1 .7 com pouco mais de 3 MB.",
+  "words": [
+   {
+    "word": "Entre",
+    "start": 0,
+    "end": 0.34
+   },
+   {
+    "word": "na",
+    "start": 0.34,
+    "end": 0.52
+   },
+   {
+    "word": "página",
+    "start": 0.52,
+    "end": 0.82
+   },
+   {
+    "word": "da",
+    "start": 0.82,
+    "end": 1.0
+   },
+   {
+    "word": "Elgin",
+    "start": 1.0,
+    "end": 1.14
+   },
+   {
+    "word": "i8",
+    "start": 1.14,
+    "end": 1.54
+   },
+   {
+    "word": "no",
+    "start": 1.54,
+    "end": 1.74
+   },
+   {
+    "word": "PrinterAtlas,",
+    "start": 1.74,
+    "end": 2.06
+   },
+   {
+    "word": "o",
+    "start": 2.98,
+    "end": 3.06
+   },
+   {
+    "word": "link",
+    "start": 3.06,
+    "end": 3.26
+   },
+   {
+    "word": "está",
+    "start": 3.26,
+    "end": 3.44
+   },
+   {
+    "word": "na",
+    "start": 3.44,
+    "end": 3.64
+   },
+   {
+    "word": "descrição,",
+    "start": 3.64,
+    "end": 4.08
+   },
+   {
+    "word": "e",
+    "start": 4.44,
+    "end": 4.6
+   },
+   {
+    "word": "clique",
+    "start": 4.6,
+    "end": 4.76
+   },
+   {
+    "word": "em",
+    "start": 4.76,
+    "end": 4.9
+   },
+   {
+    "word": "Baixar",
+    "start": 4.9,
+    "end": 5.32
+   },
+   {
+    "word": "driver",
+    "start": 5.32,
+    "end": 5.64
+   },
+   {
+    "word": "Windows.",
+    "start": 5.64,
+    "end": 6.08
+   },
+   {
+    "word": "É",
+    "start": 6.5,
+    "end": 6.62
+   },
+   {
+    "word": "o",
+    "start": 6.62,
+    "end": 6.74
+   },
+   {
+    "word": "pacote",
+    "start": 6.74,
+    "end": 7.08
+   },
+   {
+    "word": "oficial",
+    "start": 7.08,
+    "end": 7.38
+   },
+   {
+    "word": "da",
+    "start": 7.38,
+    "end": 7.54
+   },
+   {
+    "word": "Elgin",
+    "start": 7.54,
+    "end": 7.94
+   },
+   {
+    "word": "para",
+    "start": 7.94,
+    "end": 8.5
+   },
+   {
+    "word": "a",
+    "start": 8.5,
+    "end": 8.64
+   },
+   {
+    "word": "i8,",
+    "start": 8.64,
+    "end": 9.22
+   },
+   {
+    "word": "versão",
+    "start": 9.22,
+    "end": 9.62
+   },
+   {
+    "word": "7.1.7,",
+    "start": 9.62,
+    "end": 10.06
+   },
+   {
+    "word": "com",
+    "start": 11.22,
+    "end": 11.46
+   },
+   {
+    "word": "pouco",
+    "start": 11.46,
+    "end": 11.72
+   },
+   {
+    "word": "mais",
+    "start": 11.72,
+    "end": 11.92
+   },
+   {
+    "word": "de",
+    "start": 11.92,
+    "end": 12.08
+   },
+   {
+    "word": "três",
+    "start": 12.08,
+    "end": 12.28
+   },
+   {
+    "word": "megas.",
+    "start": 12.28,
+    "end": 12.62
+   }
+  ]
+ },
+ "04_extrair.mp3": {
+  "duration": 17.862,
+  "whisper": "Na pasta Downloads, clique com o botão direito no arquivo zip e escolha extrair tudo. Dentro dele vem um único instalador com a versão 7 .17 no nome. É a mesma versão 7 .1 .7, só escrita de outro jeito. Não rode o instalador de dentro do zip, extraia primeiro.",
+  "words": [
+   {
+    "word": "Na",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "word": "pasta",
+    "start": 0.28,
+    "end": 0.64
+   },
+   {
+    "word": "Downloads,",
+    "start": 0.64,
+    "end": 1.46
+   },
+   {
+    "word": "clique",
+    "start": 1.64,
+    "end": 1.72
+   },
+   {
+    "word": "com",
+    "start": 1.72,
+    "end": 1.94
+   },
+   {
+    "word": "o",
+    "start": 1.94,
+    "end": 2.02
+   },
+   {
+    "word": "botão",
+    "start": 2.02,
+    "end": 2.3
+   },
+   {
+    "word": "direito",
+    "start": 2.3,
+    "end": 2.6
+   },
+   {
+    "word": "no",
+    "start": 2.6,
+    "end": 2.78
+   },
+   {
+    "word": "arquivo",
+    "start": 2.78,
+    "end": 3.16
+   },
+   {
+    "word": "ZIP",
+    "start": 3.16,
+    "end": 3.46
+   },
+   {
+    "word": "e",
+    "start": 3.46,
+    "end": 4.08
+   },
+   {
+    "word": "escolha",
+    "start": 4.08,
+    "end": 4.36
+   },
+   {
+    "word": "Extrair",
+    "start": 4.36,
+    "end": 4.8
+   },
+   {
+    "word": "tudo.",
+    "start": 4.8,
+    "end": 5.22
+   },
+   {
+    "word": "Dentro",
+    "start": 5.64,
+    "end": 5.98
+   },
+   {
+    "word": "dele",
+    "start": 5.98,
+    "end": 6.2
+   },
+   {
+    "word": "vem",
+    "start": 6.2,
+    "end": 6.4
+   },
+   {
+    "word": "um",
+    "start": 6.4,
+    "end": 6.62
+   },
+   {
+    "word": "único",
+    "start": 6.62,
+    "end": 6.84
+   },
+   {
+    "word": "instalador,",
+    "start": 6.84,
+    "end": 7.4
+   },
+   {
+    "word": "com",
+    "start": 7.4,
+    "end": 7.72
+   },
+   {
+    "word": "a",
+    "start": 7.72,
+    "end": 7.84
+   },
+   {
+    "word": "versão",
+    "start": 7.84,
+    "end": 8.14
+   },
+   {
+    "word": "7.17",
+    "start": 8.14,
+    "end": 8.58
+   },
+   {
+    "word": "no",
+    "start": 9.3,
+    "end": 9.5
+   },
+   {
+    "word": "nome.",
+    "start": 9.5,
+    "end": 9.78
+   },
+   {
+    "word": "É",
+    "start": 10.28,
+    "end": 10.44
+   },
+   {
+    "word": "a",
+    "start": 10.44,
+    "end": 10.52
+   },
+   {
+    "word": "mesma",
+    "start": 10.52,
+    "end": 10.74
+   },
+   {
+    "word": "versão",
+    "start": 10.74,
+    "end": 11.04
+   },
+   {
+    "word": "7.1.7,",
+    "start": 11.04,
+    "end": 11.38
+   },
+   {
+    "word": "só",
+    "start": 12.9,
+    "end": 13.12
+   },
+   {
+    "word": "escrita",
+    "start": 13.12,
+    "end": 13.46
+   },
+   {
+    "word": "de",
+    "start": 13.46,
+    "end": 13.68
+   },
+   {
+    "word": "outro",
+    "start": 13.68,
+    "end": 13.84
+   },
+   {
+    "word": "jeito.",
+    "start": 13.84,
+    "end": 14.16
+   },
+   {
+    "word": "Não",
+    "start": 14.54,
+    "end": 14.72
+   },
+   {
+    "word": "rode",
+    "start": 14.72,
+    "end": 15.02
+   },
+   {
+    "word": "o",
+    "start": 15.02,
+    "end": 15.36
+   },
+   {
+    "word": "instalador",
+    "start": 15.36,
+    "end": 15.78
+   },
+   {
+    "word": "de",
+    "start": 15.78,
+    "end": 15.98
+   },
+   {
+    "word": "dentro",
+    "start": 15.98,
+    "end": 16.14
+   },
+   {
+    "word": "do",
+    "start": 16.14,
+    "end": 16.36
+   },
+   {
+    "word": "ZIP:",
+    "start": 16.36,
+    "end": 16.62
+   },
+   {
+    "word": "extraia",
+    "start": 17.1,
+    "end": 17.36
+   },
+   {
+    "word": "primeiro.",
+    "start": 17.36,
+    "end": 17.74
+   }
+  ]
+ },
+ "05_assistente.mp3": {
+  "duration": 27.076,
+  "whisper": "Agora clique com o botão direito no instalador e escolha executar como administrador. Se o Windows pedir permissão, clique em sim. O assistente é em inglês, mas é simples. Na licença, marque a opção de aceitar e clique em Next. Deixe a pasta de instalação como está e clique em Next de novo. O atalho na área de trabalho é opcional. Clique em Next e depois em Install. No final, deixe a caixinha do configurador marcada e clique em Finish.",
+  "words": [
+   {
+    "word": "Agora",
+    "start": 0,
+    "end": 0.46
+   },
+   {
+    "word": "clique",
+    "start": 0.46,
+    "end": 0.82
+   },
+   {
+    "word": "com",
+    "start": 0.82,
+    "end": 1.04
+   },
+   {
+    "word": "o",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "word": "botão",
+    "start": 1.04,
+    "end": 1.4
+   },
+   {
+    "word": "direito",
+    "start": 1.4,
+    "end": 1.76
+   },
+   {
+    "word": "no",
+    "start": 1.76,
+    "end": 1.98
+   },
+   {
+    "word": "instalador",
+    "start": 1.98,
+    "end": 2.44
+   },
+   {
+    "word": "e",
+    "start": 2.44,
+    "end": 2.76
+   },
+   {
+    "word": "escolha",
+    "start": 2.76,
+    "end": 2.98
+   },
+   {
+    "word": "Executar",
+    "start": 2.98,
+    "end": 3.54
+   },
+   {
+    "word": "como",
+    "start": 3.54,
+    "end": 3.74
+   },
+   {
+    "word": "administrador.",
+    "start": 3.74,
+    "end": 4.88
+   },
+   {
+    "word": "Se",
+    "start": 5.26,
+    "end": 5.38
+   },
+   {
+    "word": "o",
+    "start": 5.38,
+    "end": 5.52
+   },
+   {
+    "word": "Windows",
+    "start": 5.52,
+    "end": 5.8
+   },
+   {
+    "word": "pedir",
+    "start": 5.8,
+    "end": 6.14
+   },
+   {
+    "word": "permissão,",
+    "start": 6.14,
+    "end": 6.86
+   },
+   {
+    "word": "clique",
+    "start": 6.9,
+    "end": 7.14
+   },
+   {
+    "word": "em",
+    "start": 7.14,
+    "end": 7.38
+   },
+   {
+    "word": "Sim.",
+    "start": 7.38,
+    "end": 7.62
+   },
+   {
+    "word": "O",
+    "start": 8.16,
+    "end": 8.34
+   },
+   {
+    "word": "assistente",
+    "start": 8.34,
+    "end": 8.8
+   },
+   {
+    "word": "é",
+    "start": 8.8,
+    "end": 9.12
+   },
+   {
+    "word": "em",
+    "start": 9.12,
+    "end": 9.34
+   },
+   {
+    "word": "inglês,",
+    "start": 9.34,
+    "end": 9.76
+   },
+   {
+    "word": "mas",
+    "start": 9.88,
+    "end": 10.08
+   },
+   {
+    "word": "é",
+    "start": 10.08,
+    "end": 10.32
+   },
+   {
+    "word": "simples.",
+    "start": 10.32,
+    "end": 10.7
+   },
+   {
+    "word": "Na",
+    "start": 11.22,
+    "end": 11.3
+   },
+   {
+    "word": "licença,",
+    "start": 11.3,
+    "end": 12.04
+   },
+   {
+    "word": "marque",
+    "start": 12.4,
+    "end": 12.48
+   },
+   {
+    "word": "a",
+    "start": 12.48,
+    "end": 12.64
+   },
+   {
+    "word": "opção",
+    "start": 12.64,
+    "end": 12.92
+   },
+   {
+    "word": "de",
+    "start": 12.92,
+    "end": 13.1
+   },
+   {
+    "word": "aceitar",
+    "start": 13.1,
+    "end": 13.56
+   },
+   {
+    "word": "e",
+    "start": 13.56,
+    "end": 13.88
+   },
+   {
+    "word": "clique",
+    "start": 13.88,
+    "end": 14.14
+   },
+   {
+    "word": "em",
+    "start": 14.14,
+    "end": 14.3
+   },
+   {
+    "word": "Next.",
+    "start": 14.3,
+    "end": 14.72
+   },
+   {
+    "word": "Deixe",
+    "start": 15.26,
+    "end": 15.48
+   },
+   {
+    "word": "a",
+    "start": 15.48,
+    "end": 15.7
+   },
+   {
+    "word": "pasta",
+    "start": 15.7,
+    "end": 15.92
+   },
+   {
+    "word": "de",
+    "start": 15.92,
+    "end": 16.16
+   },
+   {
+    "word": "instalação",
+    "start": 16.16,
+    "end": 16.56
+   },
+   {
+    "word": "como",
+    "start": 16.56,
+    "end": 16.84
+   },
+   {
+    "word": "está",
+    "start": 16.84,
+    "end": 17.1
+   },
+   {
+    "word": "e",
+    "start": 17.1,
+    "end": 17.46
+   },
+   {
+    "word": "clique",
+    "start": 17.46,
+    "end": 17.7
+   },
+   {
+    "word": "em",
+    "start": 17.7,
+    "end": 17.88
+   },
+   {
+    "word": "Next",
+    "start": 17.88,
+    "end": 18.12
+   },
+   {
+    "word": "de",
+    "start": 18.12,
+    "end": 18.34
+   },
+   {
+    "word": "novo.",
+    "start": 18.34,
+    "end": 18.56
+   },
+   {
+    "word": "O",
+    "start": 19.06,
+    "end": 19.3
+   },
+   {
+    "word": "atalho",
+    "start": 19.3,
+    "end": 19.58
+   },
+   {
+    "word": "na",
+    "start": 19.58,
+    "end": 19.7
+   },
+   {
+    "word": "área",
+    "start": 19.7,
+    "end": 19.88
+   },
+   {
+    "word": "de",
+    "start": 19.88,
+    "end": 20.14
+   },
+   {
+    "word": "trabalho",
+    "start": 20.14,
+    "end": 20.4
+   },
+   {
+    "word": "é",
+    "start": 20.4,
+    "end": 20.68
+   },
+   {
+    "word": "opcional:",
+    "start": 20.68,
+    "end": 21.1
+   },
+   {
+    "word": "clique",
+    "start": 21.26,
+    "end": 21.52
+   },
+   {
+    "word": "em",
+    "start": 21.52,
+    "end": 21.68
+   },
+   {
+    "word": "Next",
+    "start": 21.68,
+    "end": 22.02
+   },
+   {
+    "word": "e",
+    "start": 22.02,
+    "end": 22.28
+   },
+   {
+    "word": "depois",
+    "start": 22.28,
+    "end": 22.56
+   },
+   {
+    "word": "em",
+    "start": 22.56,
+    "end": 22.76
+   },
+   {
+    "word": "Install.",
+    "start": 22.76,
+    "end": 23.04
+   },
+   {
+    "word": "No",
+    "start": 23.4,
+    "end": 23.58
+   },
+   {
+    "word": "final,",
+    "start": 23.58,
+    "end": 23.9
+   },
+   {
+    "word": "deixe",
+    "start": 24.0,
+    "end": 24.28
+   },
+   {
+    "word": "a",
+    "start": 24.28,
+    "end": 24.38
+   },
+   {
+    "word": "caixinha",
+    "start": 24.38,
+    "end": 24.74
+   },
+   {
+    "word": "do",
+    "start": 24.74,
+    "end": 24.98
+   },
+   {
+    "word": "configurador",
+    "start": 24.98,
+    "end": 25.46
+   },
+   {
+    "word": "marcada",
+    "start": 25.46,
+    "end": 26.06
+   },
+   {
+    "word": "e",
+    "start": 26.06,
+    "end": 26.3
+   },
+   {
+    "word": "clique",
+    "start": 26.3,
+    "end": 26.48
+   },
+   {
+    "word": "em",
+    "start": 26.48,
+    "end": 26.72
+   },
+   {
+    "word": "Finish.",
+    "start": 26.72,
+    "end": 27.04
+   }
+  ]
+ },
+ "06_config.mp3": {
+  "duration": 26.761,
+  "whisper": "Aí, abre a janela de configuração da instalação. É nela que o driver é instalado de verdade. Em sistema, ele já marca o Windows 10. No Windows 11, deixe assim mesmo, porque a lista vai só até o 10. Na interface, deixe USB. Na série da impressora, marque o GIN e 8. Essa opção vem desmarcada, então não esqueça. E, se ela for a única impressora do caixa, marque também a opção de impressora padrão.",
+  "words": [
+   {
+    "word": "Aí",
+    "start": 0,
+    "end": 0.44
+   },
+   {
+    "word": "abre",
+    "start": 0.62,
+    "end": 0.76
+   },
+   {
+    "word": "a",
+    "start": 0.76,
+    "end": 0.86
+   },
+   {
+    "word": "janela",
+    "start": 0.86,
+    "end": 1.1
+   },
+   {
+    "word": "de",
+    "start": 1.1,
+    "end": 1.36
+   },
+   {
+    "word": "configuração",
+    "start": 1.36,
+    "end": 1.9
+   },
+   {
+    "word": "da",
+    "start": 1.9,
+    "end": 2.12
+   },
+   {
+    "word": "instalação.",
+    "start": 2.12,
+    "end": 2.72
+   },
+   {
+    "word": "É",
+    "start": 3.1,
+    "end": 3.28
+   },
+   {
+    "word": "nela",
+    "start": 3.28,
+    "end": 3.48
+   },
+   {
+    "word": "que",
+    "start": 3.48,
+    "end": 3.56
+   },
+   {
+    "word": "o",
+    "start": 3.56,
+    "end": 3.72
+   },
+   {
+    "word": "driver",
+    "start": 3.72,
+    "end": 4.06
+   },
+   {
+    "word": "é",
+    "start": 4.06,
+    "end": 4.4
+   },
+   {
+    "word": "instalado",
+    "start": 4.4,
+    "end": 4.66
+   },
+   {
+    "word": "de",
+    "start": 4.66,
+    "end": 4.88
+   },
+   {
+    "word": "verdade.",
+    "start": 4.88,
+    "end": 5.3
+   },
+   {
+    "word": "Em",
+    "start": 5.68,
+    "end": 5.84
+   },
+   {
+    "word": "sistema,",
+    "start": 5.84,
+    "end": 6.3
+   },
+   {
+    "word": "ele",
+    "start": 6.44,
+    "end": 6.66
+   },
+   {
+    "word": "já",
+    "start": 6.66,
+    "end": 6.94
+   },
+   {
+    "word": "marca",
+    "start": 6.94,
+    "end": 7.18
+   },
+   {
+    "word": "o",
+    "start": 7.18,
+    "end": 7.4
+   },
+   {
+    "word": "Windows",
+    "start": 7.4,
+    "end": 7.62
+   },
+   {
+    "word": "10.",
+    "start": 7.62,
+    "end": 8.04
+   },
+   {
+    "word": "No",
+    "start": 8.26,
+    "end": 8.36
+   },
+   {
+    "word": "Windows",
+    "start": 8.36,
+    "end": 8.7
+   },
+   {
+    "word": "11,",
+    "start": 8.7,
+    "end": 9.22
+   },
+   {
+    "word": "deixe",
+    "start": 9.42,
+    "end": 9.74
+   },
+   {
+    "word": "assim",
+    "start": 9.74,
+    "end": 10.04
+   },
+   {
+    "word": "mesmo,",
+    "start": 10.04,
+    "end": 10.44
+   },
+   {
+    "word": "porque",
+    "start": 10.5,
+    "end": 10.7
+   },
+   {
+    "word": "a",
+    "start": 10.7,
+    "end": 10.94
+   },
+   {
+    "word": "lista",
+    "start": 10.94,
+    "end": 11.14
+   },
+   {
+    "word": "vai",
+    "start": 11.14,
+    "end": 11.48
+   },
+   {
+    "word": "só",
+    "start": 11.48,
+    "end": 11.74
+   },
+   {
+    "word": "até",
+    "start": 11.74,
+    "end": 11.94
+   },
+   {
+    "word": "o",
+    "start": 11.94,
+    "end": 12.1
+   },
+   {
+    "word": "10.",
+    "start": 12.1,
+    "end": 12.42
+   },
+   {
+    "word": "Na",
+    "start": 12.86,
+    "end": 13.06
+   },
+   {
+    "word": "interface,",
+    "start": 13.06,
+    "end": 13.7
+   },
+   {
+    "word": "deixe",
+    "start": 14.08,
+    "end": 14.22
+   },
+   {
+    "word": "USB.",
+    "start": 14.22,
+    "end": 14.84
+   },
+   {
+    "word": "Na",
+    "start": 15.54,
+    "end": 15.72
+   },
+   {
+    "word": "série",
+    "start": 15.72,
+    "end": 15.94
+   },
+   {
+    "word": "da",
+    "start": 15.94,
+    "end": 16.14
+   },
+   {
+    "word": "impressora,",
+    "start": 16.14,
+    "end": 16.74
+   },
+   {
+    "word": "marque",
+    "start": 17.08,
+    "end": 17.2
+   },
+   {
+    "word": "ELGIN",
+    "start": 17.2,
+    "end": 17.46
+   },
+   {
+    "word": "i8.",
+    "start": 17.7,
+    "end": 17.94
+   },
+   {
+    "word": "Essa",
+    "start": 18.66,
+    "end": 18.88
+   },
+   {
+    "word": "opção",
+    "start": 18.88,
+    "end": 19.2
+   },
+   {
+    "word": "vem",
+    "start": 19.2,
+    "end": 19.36
+   },
+   {
+    "word": "desmarcada,",
+    "start": 19.36,
+    "end": 20.16
+   },
+   {
+    "word": "então",
+    "start": 20.36,
+    "end": 20.52
+   },
+   {
+    "word": "não",
+    "start": 20.52,
+    "end": 20.7
+   },
+   {
+    "word": "esqueça.",
+    "start": 20.7,
+    "end": 21.2
+   },
+   {
+    "word": "E,",
+    "start": 21.76,
+    "end": 22.1
+   },
+   {
+    "word": "se",
+    "start": 22.3,
+    "end": 22.4
+   },
+   {
+    "word": "ela",
+    "start": 22.4,
+    "end": 22.6
+   },
+   {
+    "word": "for",
+    "start": 22.6,
+    "end": 22.76
+   },
+   {
+    "word": "a",
+    "start": 22.76,
+    "end": 22.88
+   },
+   {
+    "word": "única",
+    "start": 22.88,
+    "end": 23.1
+   },
+   {
+    "word": "impressora",
+    "start": 23.1,
+    "end": 23.52
+   },
+   {
+    "word": "do",
+    "start": 23.52,
+    "end": 23.74
+   },
+   {
+    "word": "caixa,",
+    "start": 23.74,
+    "end": 24.18
+   },
+   {
+    "word": "marque",
+    "start": 24.64,
+    "end": 24.8
+   },
+   {
+    "word": "também",
+    "start": 24.8,
+    "end": 25.18
+   },
+   {
+    "word": "a",
+    "start": 25.18,
+    "end": 25.3
+   },
+   {
+    "word": "opção",
+    "start": 25.3,
+    "end": 25.64
+   },
+   {
+    "word": "de",
+    "start": 25.64,
+    "end": 25.84
+   },
+   {
+    "word": "impressora",
+    "start": 25.84,
+    "end": 26.22
+   },
+   {
+    "word": "padrão.",
+    "start": 26.22,
+    "end": 26.68
+   }
+  ]
+ },
+ "07_porta.mp3": {
+  "duration": 24.15,
+  "whisper": "Antes de instalar, ligue a i8 e conecte o cabo USB. Use uma porta de trás do computador ou direto no notebook, sem hub e sem extensão. Aí clique no botão da esquerda que confere a porta USB, se aparecer o aviso de que nenhuma impressora USB foi encontrada. O Windows não está vendo a i8. Confira se ela está ligada, troque o cabo ou a porta e confira de novo, antes de seguir.",
+  "words": [
+   {
+    "word": "Antes",
+    "start": 0.26,
+    "end": 0.74
+   },
+   {
+    "word": "de",
+    "start": 0.74,
+    "end": 0.92
+   },
+   {
+    "word": "instalar,",
+    "start": 0.92,
+    "end": 1.38
+   },
+   {
+    "word": "ligue",
+    "start": 1.62,
+    "end": 1.7
+   },
+   {
+    "word": "a",
+    "start": 1.66,
+    "end": 1.8
+   },
+   {
+    "word": "i8",
+    "start": 1.8,
+    "end": 2.14
+   },
+   {
+    "word": "e",
+    "start": 2.14,
+    "end": 2.5
+   },
+   {
+    "word": "conecte",
+    "start": 2.5,
+    "end": 2.96
+   },
+   {
+    "word": "o",
+    "start": 2.96,
+    "end": 3.14
+   },
+   {
+    "word": "cabo",
+    "start": 3.14,
+    "end": 3.3
+   },
+   {
+    "word": "USB.",
+    "start": 3.3,
+    "end": 3.84
+   },
+   {
+    "word": "Use",
+    "start": 4.42,
+    "end": 4.64
+   },
+   {
+    "word": "uma",
+    "start": 4.64,
+    "end": 4.86
+   },
+   {
+    "word": "porta",
+    "start": 4.86,
+    "end": 5.08
+   },
+   {
+    "word": "de",
+    "start": 5.08,
+    "end": 5.3
+   },
+   {
+    "word": "trás",
+    "start": 5.3,
+    "end": 5.46
+   },
+   {
+    "word": "do",
+    "start": 5.46,
+    "end": 5.66
+   },
+   {
+    "word": "computador,",
+    "start": 5.66,
+    "end": 6.24
+   },
+   {
+    "word": "ou",
+    "start": 6.24,
+    "end": 6.5
+   },
+   {
+    "word": "direto",
+    "start": 6.5,
+    "end": 6.82
+   },
+   {
+    "word": "no",
+    "start": 6.82,
+    "end": 6.96
+   },
+   {
+    "word": "notebook,",
+    "start": 6.96,
+    "end": 7.52
+   },
+   {
+    "word": "sem",
+    "start": 8.0,
+    "end": 8.08
+   },
+   {
+    "word": "hub",
+    "start": 8.08,
+    "end": 8.4
+   },
+   {
+    "word": "e",
+    "start": 8.4,
+    "end": 8.64
+   },
+   {
+    "word": "sem",
+    "start": 8.64,
+    "end": 8.82
+   },
+   {
+    "word": "extensão.",
+    "start": 8.82,
+    "end": 9.62
+   },
+   {
+    "word": "Aí",
+    "start": 10.18,
+    "end": 10.4
+   },
+   {
+    "word": "clique",
+    "start": 10.4,
+    "end": 10.54
+   },
+   {
+    "word": "no",
+    "start": 10.54,
+    "end": 10.68
+   },
+   {
+    "word": "botão",
+    "start": 10.68,
+    "end": 10.92
+   },
+   {
+    "word": "da",
+    "start": 10.92,
+    "end": 11.16
+   },
+   {
+    "word": "esquerda,",
+    "start": 11.16,
+    "end": 11.56
+   },
+   {
+    "word": "que",
+    "start": 11.56,
+    "end": 11.82
+   },
+   {
+    "word": "confere",
+    "start": 11.82,
+    "end": 12.12
+   },
+   {
+    "word": "a",
+    "start": 12.12,
+    "end": 12.24
+   },
+   {
+    "word": "porta",
+    "start": 12.24,
+    "end": 12.46
+   },
+   {
+    "word": "USB.",
+    "start": 12.46,
+    "end": 12.98
+   },
+   {
+    "word": "Se",
+    "start": 13.48,
+    "end": 13.62
+   },
+   {
+    "word": "aparecer",
+    "start": 13.62,
+    "end": 14.0
+   },
+   {
+    "word": "o",
+    "start": 14.0,
+    "end": 14.2
+   },
+   {
+    "word": "aviso",
+    "start": 14.2,
+    "end": 14.48
+   },
+   {
+    "word": "de",
+    "start": 14.48,
+    "end": 14.64
+   },
+   {
+    "word": "que",
+    "start": 14.64,
+    "end": 14.78
+   },
+   {
+    "word": "nenhuma",
+    "start": 14.78,
+    "end": 15.0
+   },
+   {
+    "word": "impressora",
+    "start": 15.0,
+    "end": 15.46
+   },
+   {
+    "word": "USB",
+    "start": 15.46,
+    "end": 15.9
+   },
+   {
+    "word": "foi",
+    "start": 15.9,
+    "end": 16.14
+   },
+   {
+    "word": "encontrada,",
+    "start": 16.14,
+    "end": 16.78
+   },
+   {
+    "word": "o",
+    "start": 17.34,
+    "end": 17.42
+   },
+   {
+    "word": "Windows",
+    "start": 17.38,
+    "end": 17.7
+   },
+   {
+    "word": "não",
+    "start": 17.7,
+    "end": 17.94
+   },
+   {
+    "word": "está",
+    "start": 17.94,
+    "end": 18.14
+   },
+   {
+    "word": "vendo",
+    "start": 18.14,
+    "end": 18.28
+   },
+   {
+    "word": "a",
+    "start": 18.28,
+    "end": 18.46
+   },
+   {
+    "word": "i8.",
+    "start": 18.46,
+    "end": 18.84
+   },
+   {
+    "word": "Confira",
+    "start": 19.4,
+    "end": 19.76
+   },
+   {
+    "word": "se",
+    "start": 19.76,
+    "end": 19.92
+   },
+   {
+    "word": "ela",
+    "start": 19.92,
+    "end": 20.08
+   },
+   {
+    "word": "está",
+    "start": 20.08,
+    "end": 20.24
+   },
+   {
+    "word": "ligada,",
+    "start": 20.24,
+    "end": 20.82
+   },
+   {
+    "word": "troque",
+    "start": 21.1,
+    "end": 21.28
+   },
+   {
+    "word": "o",
+    "start": 21.28,
+    "end": 21.44
+   },
+   {
+    "word": "cabo",
+    "start": 21.44,
+    "end": 21.62
+   },
+   {
+    "word": "ou",
+    "start": 21.62,
+    "end": 21.86
+   },
+   {
+    "word": "a",
+    "start": 21.86,
+    "end": 21.98
+   },
+   {
+    "word": "porta",
+    "start": 21.98,
+    "end": 22.22
+   },
+   {
+    "word": "e",
+    "start": 22.22,
+    "end": 22.56
+   },
+   {
+    "word": "confira",
+    "start": 22.56,
+    "end": 22.82
+   },
+   {
+    "word": "de",
+    "start": 22.82,
+    "end": 23.06
+   },
+   {
+    "word": "novo,",
+    "start": 23.06,
+    "end": 23.32
+   },
+   {
+    "word": "antes",
+    "start": 23.48,
+    "end": 23.6
+   },
+   {
+    "word": "de",
+    "start": 23.6,
+    "end": 23.8
+   },
+   {
+    "word": "seguir.",
+    "start": 23.8,
+    "end": 24.02
+   }
+  ]
+ },
+ "08_instalar.mp3": {
+  "duration": 15.474,
+  "whisper": "Com a impressora encontrada, clique no botão do meio de instalar agora. Quando aparecer a mensagem de sucesso, o driver está instalado. Ele ainda pergunta se você quer configurar a impressora agora. Pode responder que não, porque o teste a gente faz direto pelo Windows.",
+  "words": [
+   {
+    "word": "Com",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "word": "a",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "word": "impressora",
+    "start": 0.48,
+    "end": 0.68
+   },
+   {
+    "word": "encontrada,",
+    "start": 0.68,
+    "end": 1.52
+   },
+   {
+    "word": "clique",
+    "start": 1.78,
+    "end": 1.98
+   },
+   {
+    "word": "no",
+    "start": 1.98,
+    "end": 2.12
+   },
+   {
+    "word": "botão",
+    "start": 2.12,
+    "end": 2.38
+   },
+   {
+    "word": "do",
+    "start": 2.38,
+    "end": 2.56
+   },
+   {
+    "word": "meio,",
+    "start": 2.56,
+    "end": 2.78
+   },
+   {
+    "word": "de",
+    "start": 2.78,
+    "end": 3.26
+   },
+   {
+    "word": "instalar",
+    "start": 3.26,
+    "end": 3.56
+   },
+   {
+    "word": "agora.",
+    "start": 3.56,
+    "end": 4.26
+   },
+   {
+    "word": "Quando",
+    "start": 4.72,
+    "end": 4.84
+   },
+   {
+    "word": "aparecer",
+    "start": 4.84,
+    "end": 5.18
+   },
+   {
+    "word": "a",
+    "start": 5.18,
+    "end": 5.36
+   },
+   {
+    "word": "mensagem",
+    "start": 5.36,
+    "end": 5.64
+   },
+   {
+    "word": "de",
+    "start": 5.64,
+    "end": 5.92
+   },
+   {
+    "word": "sucesso,",
+    "start": 5.92,
+    "end": 6.34
+   },
+   {
+    "word": "o",
+    "start": 6.76,
+    "end": 6.9
+   },
+   {
+    "word": "driver",
+    "start": 6.9,
+    "end": 7.12
+   },
+   {
+    "word": "está",
+    "start": 7.12,
+    "end": 7.42
+   },
+   {
+    "word": "instalado.",
+    "start": 7.42,
+    "end": 8.04
+   },
+   {
+    "word": "Ele",
+    "start": 8.42,
+    "end": 8.54
+   },
+   {
+    "word": "ainda",
+    "start": 8.54,
+    "end": 8.78
+   },
+   {
+    "word": "pergunta",
+    "start": 8.78,
+    "end": 9.06
+   },
+   {
+    "word": "se",
+    "start": 9.06,
+    "end": 9.26
+   },
+   {
+    "word": "você",
+    "start": 9.26,
+    "end": 9.56
+   },
+   {
+    "word": "quer",
+    "start": 9.56,
+    "end": 9.76
+   },
+   {
+    "word": "configurar",
+    "start": 9.76,
+    "end": 10.32
+   },
+   {
+    "word": "a",
+    "start": 10.32,
+    "end": 10.44
+   },
+   {
+    "word": "impressora",
+    "start": 10.44,
+    "end": 10.76
+   },
+   {
+    "word": "agora.",
+    "start": 10.76,
+    "end": 11.18
+   },
+   {
+    "word": "Pode",
+    "start": 11.52,
+    "end": 11.74
+   },
+   {
+    "word": "responder",
+    "start": 11.74,
+    "end": 12.14
+   },
+   {
+    "word": "que",
+    "start": 12.14,
+    "end": 12.42
+   },
+   {
+    "word": "não,",
+    "start": 12.42,
+    "end": 12.8
+   },
+   {
+    "word": "porque",
+    "start": 13.1,
+    "end": 13.28
+   },
+   {
+    "word": "o",
+    "start": 13.28,
+    "end": 13.42
+   },
+   {
+    "word": "teste",
+    "start": 13.42,
+    "end": 13.72
+   },
+   {
+    "word": "a",
+    "start": 13.72,
+    "end": 13.86
+   },
+   {
+    "word": "gente",
+    "start": 13.86,
+    "end": 14.06
+   },
+   {
+    "word": "faz",
+    "start": 14.06,
+    "end": 14.3
+   },
+   {
+    "word": "direto",
+    "start": 14.3,
+    "end": 14.66
+   },
+   {
+    "word": "pelo",
+    "start": 14.66,
+    "end": 14.84
+   },
+   {
+    "word": "Windows.",
+    "start": 14.84,
+    "end": 15.26
+   }
+  ]
+ },
+ "09_teste.mp3": {
+  "duration": 22.862,
+  "whisper": "Abra as configurações do Windows, Bluetooth e dispositivos, e impressoras e scanners. A impressora aparece com o nome EUGIN print 8. Clique nela e escolha imprimir uma página de teste. No Windows 10, o caminho é configurações, dispositivos, impressoras e scanners. Se a página saiu, está pronto. Agora é só escolher essa mesma impressora no sistema do caixa.",
+  "words": [
+   {
+    "word": "Abra",
+    "start": 0,
+    "end": 0.46
+   },
+   {
+    "word": "as",
+    "start": 0.46,
+    "end": 0.68
+   },
+   {
+    "word": "Configurações",
+    "start": 0.68,
+    "end": 1.16
+   },
+   {
+    "word": "do",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "word": "Windows,",
+    "start": 1.32,
+    "end": 1.72
+   },
+   {
+    "word": "Bluetooth",
+    "start": 2.1,
+    "end": 2.54
+   },
+   {
+    "word": "e",
+    "start": 2.54,
+    "end": 2.92
+   },
+   {
+    "word": "dispositivos,",
+    "start": 2.92,
+    "end": 3.64
+   },
+   {
+    "word": "e",
+    "start": 3.82,
+    "end": 3.96
+   },
+   {
+    "word": "Impressoras",
+    "start": 3.96,
+    "end": 4.52
+   },
+   {
+    "word": "e",
+    "start": 4.52,
+    "end": 4.82
+   },
+   {
+    "word": "scanners.",
+    "start": 4.82,
+    "end": 5.12
+   },
+   {
+    "word": "A",
+    "start": 5.56,
+    "end": 5.74
+   },
+   {
+    "word": "impressora",
+    "start": 5.74,
+    "end": 6.1
+   },
+   {
+    "word": "aparece",
+    "start": 6.1,
+    "end": 6.48
+   },
+   {
+    "word": "com",
+    "start": 6.48,
+    "end": 6.74
+   },
+   {
+    "word": "o",
+    "start": 6.74,
+    "end": 6.82
+   },
+   {
+    "word": "nome",
+    "start": 6.8,
+    "end": 7.02
+   },
+   {
+    "word": "ELGIN",
+    "start": 7.02,
+    "end": 7.46
+   },
+   {
+    "word": "i8.",
+    "start": 7.46,
+    "end": 7.7
+   },
+   {
+    "word": "Clique",
+    "start": 8.58,
+    "end": 8.94
+   },
+   {
+    "word": "nela",
+    "start": 8.94,
+    "end": 9.34
+   },
+   {
+    "word": "e",
+    "start": 9.34,
+    "end": 9.7
+   },
+   {
+    "word": "escolha",
+    "start": 9.7,
+    "end": 9.94
+   },
+   {
+    "word": "Imprimir",
+    "start": 9.94,
+    "end": 10.32
+   },
+   {
+    "word": "uma",
+    "start": 10.32,
+    "end": 10.5
+   },
+   {
+    "word": "página",
+    "start": 10.5,
+    "end": 10.8
+   },
+   {
+    "word": "de",
+    "start": 10.8,
+    "end": 11.1
+   },
+   {
+    "word": "teste.",
+    "start": 11.1,
+    "end": 11.42
+   },
+   {
+    "word": "No",
+    "start": 11.86,
+    "end": 11.94
+   },
+   {
+    "word": "Windows",
+    "start": 11.94,
+    "end": 12.22
+   },
+   {
+    "word": "10,",
+    "start": 12.22,
+    "end": 12.82
+   },
+   {
+    "word": "o",
+    "start": 13.06,
+    "end": 13.18
+   },
+   {
+    "word": "caminho",
+    "start": 13.18,
+    "end": 13.34
+   },
+   {
+    "word": "é",
+    "start": 13.34,
+    "end": 13.58
+   },
+   {
+    "word": "Configurações,",
+    "start": 13.58,
+    "end": 14.52
+   },
+   {
+    "word": "Dispositivos,",
+    "start": 14.8,
+    "end": 15.54
+   },
+   {
+    "word": "Impressoras",
+    "start": 15.72,
+    "end": 16.2
+   },
+   {
+    "word": "e",
+    "start": 16.2,
+    "end": 16.48
+   },
+   {
+    "word": "scanners.",
+    "start": 16.48,
+    "end": 16.86
+   },
+   {
+    "word": "Se",
+    "start": 17.6,
+    "end": 17.78
+   },
+   {
+    "word": "a",
+    "start": 17.78,
+    "end": 17.92
+   },
+   {
+    "word": "página",
+    "start": 17.92,
+    "end": 18.2
+   },
+   {
+    "word": "saiu,",
+    "start": 18.2,
+    "end": 18.68
+   },
+   {
+    "word": "está",
+    "start": 18.84,
+    "end": 18.98
+   },
+   {
+    "word": "pronto.",
+    "start": 18.98,
+    "end": 19.32
+   },
+   {
+    "word": "Agora",
+    "start": 19.78,
+    "end": 20.16
+   },
+   {
+    "word": "é",
+    "start": 20.16,
+    "end": 20.36
+   },
+   {
+    "word": "só",
+    "start": 20.36,
+    "end": 20.52
+   },
+   {
+    "word": "escolher",
+    "start": 20.52,
+    "end": 20.92
+   },
+   {
+    "word": "essa",
+    "start": 20.92,
+    "end": 21.12
+   },
+   {
+    "word": "mesma",
+    "start": 21.12,
+    "end": 21.36
+   },
+   {
+    "word": "impressora",
+    "start": 21.36,
+    "end": 21.8
+   },
+   {
+    "word": "no",
+    "start": 21.8,
+    "end": 21.94
+   },
+   {
+    "word": "sistema",
+    "start": 21.94,
+    "end": 22.26
+   },
+   {
+    "word": "do",
+    "start": 22.26,
+    "end": 22.5
+   },
+   {
+    "word": "caixa.",
+    "start": 22.5,
+    "end": 22.78
+   }
+  ]
+ },
+ "10_autoteste.mp3": {
+  "duration": 25.215,
+  "whisper": "E se não imprimiu? Primeiro, descubra se o problema está na impressora ou no computador, com o AutoTest. Desligue a i8, segure o botão amarelo de avanço e ligue. Solte depois de uns dois segundos. Se o AutoTest sair, a impressora está boa, e o problema está no driver, no cabo, na porta ou no sistema. O AutoTest também mostra o endereço IP que você vai usar se ligar a i8 na rede.",
+  "words": [
+   {
+    "word": "E",
+    "start": 0,
+    "end": 0.46
+   },
+   {
+    "word": "se",
+    "start": 0.46,
+    "end": 0.6
+   },
+   {
+    "word": "não",
+    "start": 0.6,
+    "end": 0.78
+   },
+   {
+    "word": "imprimiu?",
+    "start": 0.78,
+    "end": 1.34
+   },
+   {
+    "word": "Primeiro,",
+    "start": 2.06,
+    "end": 2.62
+   },
+   {
+    "word": "descubra",
+    "start": 2.9,
+    "end": 3.16
+   },
+   {
+    "word": "se",
+    "start": 3.16,
+    "end": 3.26
+   },
+   {
+    "word": "o",
+    "start": 3.26,
+    "end": 3.4
+   },
+   {
+    "word": "problema",
+    "start": 3.4,
+    "end": 3.7
+   },
+   {
+    "word": "está",
+    "start": 3.7,
+    "end": 3.92
+   },
+   {
+    "word": "na",
+    "start": 3.92,
+    "end": 4.1
+   },
+   {
+    "word": "impressora",
+    "start": 4.1,
+    "end": 4.64
+   },
+   {
+    "word": "ou",
+    "start": 4.64,
+    "end": 4.92
+   },
+   {
+    "word": "no",
+    "start": 4.92,
+    "end": 5.12
+   },
+   {
+    "word": "computador,",
+    "start": 5.12,
+    "end": 5.7
+   },
+   {
+    "word": "com",
+    "start": 5.9,
+    "end": 6.04
+   },
+   {
+    "word": "o",
+    "start": 6.04,
+    "end": 6.26
+   },
+   {
+    "word": "autoteste.",
+    "start": 6.26,
+    "end": 7.2
+   },
+   {
+    "word": "Desligue",
+    "start": 7.58,
+    "end": 8.0
+   },
+   {
+    "word": "a",
+    "start": 8.0,
+    "end": 8.12
+   },
+   {
+    "word": "i8,",
+    "start": 8.12,
+    "end": 8.5
+   },
+   {
+    "word": "segure",
+    "start": 8.86,
+    "end": 9.1
+   },
+   {
+    "word": "o",
+    "start": 9.1,
+    "end": 9.22
+   },
+   {
+    "word": "botão",
+    "start": 9.22,
+    "end": 9.54
+   },
+   {
+    "word": "amarelo",
+    "start": 9.54,
+    "end": 9.98
+   },
+   {
+    "word": "de",
+    "start": 9.98,
+    "end": 10.2
+   },
+   {
+    "word": "avanço",
+    "start": 10.2,
+    "end": 10.58
+   },
+   {
+    "word": "e",
+    "start": 10.58,
+    "end": 10.8
+   },
+   {
+    "word": "ligue.",
+    "start": 10.8,
+    "end": 11.34
+   },
+   {
+    "word": "Solte",
+    "start": 11.64,
+    "end": 11.88
+   },
+   {
+    "word": "depois",
+    "start": 11.88,
+    "end": 12.32
+   },
+   {
+    "word": "de",
+    "start": 12.32,
+    "end": 12.52
+   },
+   {
+    "word": "uns",
+    "start": 12.52,
+    "end": 12.7
+   },
+   {
+    "word": "dois",
+    "start": 12.7,
+    "end": 12.9
+   },
+   {
+    "word": "segundos.",
+    "start": 12.9,
+    "end": 13.42
+   },
+   {
+    "word": "Se",
+    "start": 13.94,
+    "end": 14.12
+   },
+   {
+    "word": "o",
+    "start": 14.12,
+    "end": 14.28
+   },
+   {
+    "word": "autoteste",
+    "start": 14.28,
+    "end": 14.7
+   },
+   {
+    "word": "sair,",
+    "start": 14.7,
+    "end": 15.02
+   },
+   {
+    "word": "a",
+    "start": 15.4,
+    "end": 15.56
+   },
+   {
+    "word": "impressora",
+    "start": 15.56,
+    "end": 15.86
+   },
+   {
+    "word": "está",
+    "start": 15.86,
+    "end": 16.08
+   },
+   {
+    "word": "boa,",
+    "start": 16.08,
+    "end": 16.38
+   },
+   {
+    "word": "e",
+    "start": 16.7,
+    "end": 16.78
+   },
+   {
+    "word": "o",
+    "start": 16.78,
+    "end": 16.94
+   },
+   {
+    "word": "problema",
+    "start": 16.94,
+    "end": 17.16
+   },
+   {
+    "word": "está",
+    "start": 17.16,
+    "end": 17.34
+   },
+   {
+    "word": "no",
+    "start": 17.34,
+    "end": 17.52
+   },
+   {
+    "word": "driver,",
+    "start": 17.52,
+    "end": 17.94
+   },
+   {
+    "word": "no",
+    "start": 18.3,
+    "end": 18.46
+   },
+   {
+    "word": "cabo,",
+    "start": 18.46,
+    "end": 18.7
+   },
+   {
+    "word": "na",
+    "start": 18.98,
+    "end": 19.1
+   },
+   {
+    "word": "porta",
+    "start": 19.1,
+    "end": 19.38
+   },
+   {
+    "word": "ou",
+    "start": 19.38,
+    "end": 19.68
+   },
+   {
+    "word": "no",
+    "start": 19.68,
+    "end": 19.8
+   },
+   {
+    "word": "sistema.",
+    "start": 19.8,
+    "end": 20.18
+   },
+   {
+    "word": "O",
+    "start": 20.6,
+    "end": 20.78
+   },
+   {
+    "word": "autoteste",
+    "start": 20.78,
+    "end": 21.14
+   },
+   {
+    "word": "também",
+    "start": 21.14,
+    "end": 21.38
+   },
+   {
+    "word": "mostra",
+    "start": 21.38,
+    "end": 21.72
+   },
+   {
+    "word": "o",
+    "start": 21.72,
+    "end": 21.86
+   },
+   {
+    "word": "endereço",
+    "start": 21.86,
+    "end": 22.2
+   },
+   {
+    "word": "IP,",
+    "start": 22.2,
+    "end": 22.62
+   },
+   {
+    "word": "que",
+    "start": 22.62,
+    "end": 23.08
+   },
+   {
+    "word": "você",
+    "start": 23.08,
+    "end": 23.34
+   },
+   {
+    "word": "vai",
+    "start": 23.34,
+    "end": 23.5
+   },
+   {
+    "word": "usar",
+    "start": 23.5,
+    "end": 23.78
+   },
+   {
+    "word": "se",
+    "start": 23.78,
+    "end": 23.96
+   },
+   {
+    "word": "ligar",
+    "start": 23.96,
+    "end": 24.28
+   },
+   {
+    "word": "a",
+    "start": 24.28,
+    "end": 24.4
+   },
+   {
+    "word": "i8",
+    "start": 24.4,
+    "end": 24.7
+   },
+   {
+    "word": "na",
+    "start": 24.7,
+    "end": 24.88
+   },
+   {
+    "word": "rede.",
+    "start": 24.88,
+    "end": 25.12
+   }
+  ]
+ },
+ "11_papel.mp3": {
+  "duration": 16.274,
+  "whisper": "Se o papel saiu em branco, o mais comum é a bobina invertida. O lado térmico tem que ficar virado para você quando coloca o papel e a I8 usa bobina de 80mm. Para saber qual é o lado térmico, risque o papel com a unha. O lado que escurece é o que imprime.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.22
+   },
+   {
+    "word": "o",
+    "start": 0.22,
+    "end": 0.38
+   },
+   {
+    "word": "papel",
+    "start": 0.38,
+    "end": 0.58
+   },
+   {
+    "word": "saiu",
+    "start": 0.58,
+    "end": 0.96
+   },
+   {
+    "word": "em",
+    "start": 0.96,
+    "end": 1.2
+   },
+   {
+    "word": "branco,",
+    "start": 1.2,
+    "end": 1.56
+   },
+   {
+    "word": "o",
+    "start": 1.78,
+    "end": 1.86
+   },
+   {
+    "word": "mais",
+    "start": 1.84,
+    "end": 2.08
+   },
+   {
+    "word": "comum",
+    "start": 2.08,
+    "end": 2.34
+   },
+   {
+    "word": "é",
+    "start": 2.34,
+    "end": 2.56
+   },
+   {
+    "word": "a",
+    "start": 2.56,
+    "end": 2.72
+   },
+   {
+    "word": "bobina",
+    "start": 2.72,
+    "end": 2.96
+   },
+   {
+    "word": "invertida.",
+    "start": 2.96,
+    "end": 3.64
+   },
+   {
+    "word": "O",
+    "start": 4.1,
+    "end": 4.18
+   },
+   {
+    "word": "lado",
+    "start": 4.14,
+    "end": 4.42
+   },
+   {
+    "word": "térmico",
+    "start": 4.42,
+    "end": 5.02
+   },
+   {
+    "word": "tem",
+    "start": 5.02,
+    "end": 5.22
+   },
+   {
+    "word": "que",
+    "start": 5.22,
+    "end": 5.42
+   },
+   {
+    "word": "ficar",
+    "start": 5.42,
+    "end": 5.6
+   },
+   {
+    "word": "virado",
+    "start": 5.6,
+    "end": 5.98
+   },
+   {
+    "word": "para",
+    "start": 5.98,
+    "end": 6.2
+   },
+   {
+    "word": "você",
+    "start": 6.2,
+    "end": 6.64
+   },
+   {
+    "word": "quando",
+    "start": 6.64,
+    "end": 6.96
+   },
+   {
+    "word": "coloca",
+    "start": 6.96,
+    "end": 7.28
+   },
+   {
+    "word": "o",
+    "start": 7.28,
+    "end": 7.46
+   },
+   {
+    "word": "papel,",
+    "start": 7.46,
+    "end": 7.9
+   },
+   {
+    "word": "e",
+    "start": 7.9,
+    "end": 8.38
+   },
+   {
+    "word": "a",
+    "start": 8.38,
+    "end": 8.46
+   },
+   {
+    "word": "i8",
+    "start": 8.42,
+    "end": 8.72
+   },
+   {
+    "word": "usa",
+    "start": 8.72,
+    "end": 8.94
+   },
+   {
+    "word": "bobina",
+    "start": 8.94,
+    "end": 9.38
+   },
+   {
+    "word": "de",
+    "start": 9.38,
+    "end": 9.56
+   },
+   {
+    "word": "80",
+    "start": 9.56,
+    "end": 10.4
+   },
+   {
+    "word": "milímetros.",
+    "start": 9.56,
+    "end": 10.4
+   },
+   {
+    "word": "Para",
+    "start": 10.98,
+    "end": 11.16
+   },
+   {
+    "word": "saber",
+    "start": 11.16,
+    "end": 11.54
+   },
+   {
+    "word": "qual",
+    "start": 11.54,
+    "end": 11.78
+   },
+   {
+    "word": "é",
+    "start": 11.78,
+    "end": 11.92
+   },
+   {
+    "word": "o",
+    "start": 11.92,
+    "end": 12.0
+   },
+   {
+    "word": "lado",
+    "start": 11.96,
+    "end": 12.16
+   },
+   {
+    "word": "térmico,",
+    "start": 12.16,
+    "end": 12.78
+   },
+   {
+    "word": "risque",
+    "start": 13.1,
+    "end": 13.2
+   },
+   {
+    "word": "o",
+    "start": 13.2,
+    "end": 13.36
+   },
+   {
+    "word": "papel",
+    "start": 13.36,
+    "end": 13.62
+   },
+   {
+    "word": "com",
+    "start": 13.62,
+    "end": 13.86
+   },
+   {
+    "word": "a",
+    "start": 13.86,
+    "end": 13.98
+   },
+   {
+    "word": "unha:",
+    "start": 13.98,
+    "end": 14.24
+   },
+   {
+    "word": "o",
+    "start": 14.46,
+    "end": 14.56
+   },
+   {
+    "word": "lado",
+    "start": 14.56,
+    "end": 14.78
+   },
+   {
+    "word": "que",
+    "start": 14.78,
+    "end": 15.0
+   },
+   {
+    "word": "escurece",
+    "start": 15.0,
+    "end": 15.44
+   },
+   {
+    "word": "é",
+    "start": 15.44,
+    "end": 15.6
+   },
+   {
+    "word": "o",
+    "start": 15.6,
+    "end": 15.72
+   },
+   {
+    "word": "que",
+    "start": 15.72,
+    "end": 15.9
+   },
+   {
+    "word": "imprime.",
+    "start": 15.9,
+    "end": 16.2
+   }
+  ]
+ },
+ "12_problemas.mp3": {
+  "duration": 27.984,
+  "whisper": "Se o Windows não acha a i8 no USB, troque o cabo e a porta, sempre sem abrir. Se ela imprimir e parou depois que você trocou o cabo de porta, abra as propriedades da impressora, aba portas e marque a porta USB nova, geralmente a de número maior, como USB 002. Tem um vídeo só sobre isso no canal. E não instale o driver da i9 ou da i7 Plus para tentar resolver. Se já instalou, remova a impressora errada e deixe só a i8.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.34
+   },
+   {
+    "word": "o",
+    "start": 0.34,
+    "end": 0.5
+   },
+   {
+    "word": "Windows",
+    "start": 0.5,
+    "end": 0.72
+   },
+   {
+    "word": "não",
+    "start": 0.72,
+    "end": 0.94
+   },
+   {
+    "word": "achar",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "word": "a",
+    "start": 1.22,
+    "end": 1.38
+   },
+   {
+    "word": "i8",
+    "start": 1.38,
+    "end": 1.62
+   },
+   {
+    "word": "no",
+    "start": 1.62,
+    "end": 1.88
+   },
+   {
+    "word": "USB,",
+    "start": 1.88,
+    "end": 2.22
+   },
+   {
+    "word": "troque",
+    "start": 2.54,
+    "end": 2.82
+   },
+   {
+    "word": "o",
+    "start": 2.82,
+    "end": 3.04
+   },
+   {
+    "word": "cabo",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "word": "e",
+    "start": 3.2,
+    "end": 3.4
+   },
+   {
+    "word": "a",
+    "start": 3.4,
+    "end": 3.6
+   },
+   {
+    "word": "porta,",
+    "start": 3.6,
+    "end": 3.9
+   },
+   {
+    "word": "sempre",
+    "start": 4.12,
+    "end": 4.38
+   },
+   {
+    "word": "sem",
+    "start": 4.38,
+    "end": 4.58
+   },
+   {
+    "word": "hub.",
+    "start": 4.58,
+    "end": 4.82
+   },
+   {
+    "word": "Se",
+    "start": 5.2,
+    "end": 5.38
+   },
+   {
+    "word": "ela",
+    "start": 5.38,
+    "end": 5.62
+   },
+   {
+    "word": "imprimia",
+    "start": 5.62,
+    "end": 6.0
+   },
+   {
+    "word": "e",
+    "start": 6.0,
+    "end": 6.3
+   },
+   {
+    "word": "parou",
+    "start": 6.3,
+    "end": 6.6
+   },
+   {
+    "word": "depois",
+    "start": 6.6,
+    "end": 6.9
+   },
+   {
+    "word": "que",
+    "start": 6.9,
+    "end": 7.04
+   },
+   {
+    "word": "você",
+    "start": 7.04,
+    "end": 7.3
+   },
+   {
+    "word": "trocou",
+    "start": 7.3,
+    "end": 7.58
+   },
+   {
+    "word": "o",
+    "start": 7.58,
+    "end": 7.72
+   },
+   {
+    "word": "cabo",
+    "start": 7.72,
+    "end": 7.86
+   },
+   {
+    "word": "de",
+    "start": 7.86,
+    "end": 8.12
+   },
+   {
+    "word": "porta,",
+    "start": 8.12,
+    "end": 8.5
+   },
+   {
+    "word": "abra",
+    "start": 8.98,
+    "end": 9.08
+   },
+   {
+    "word": "as",
+    "start": 9.08,
+    "end": 9.26
+   },
+   {
+    "word": "Propriedades",
+    "start": 9.26,
+    "end": 9.74
+   },
+   {
+    "word": "da",
+    "start": 9.74,
+    "end": 9.94
+   },
+   {
+    "word": "impressora,",
+    "start": 9.94,
+    "end": 10.5
+   },
+   {
+    "word": "aba",
+    "start": 10.82,
+    "end": 10.9
+   },
+   {
+    "word": "Portas,",
+    "start": 10.88,
+    "end": 11.64
+   },
+   {
+    "word": "e",
+    "start": 11.64,
+    "end": 11.88
+   },
+   {
+    "word": "marque",
+    "start": 11.88,
+    "end": 12.2
+   },
+   {
+    "word": "a",
+    "start": 12.2,
+    "end": 12.36
+   },
+   {
+    "word": "porta",
+    "start": 12.36,
+    "end": 12.62
+   },
+   {
+    "word": "USB",
+    "start": 12.62,
+    "end": 13.0
+   },
+   {
+    "word": "nova,",
+    "start": 13.0,
+    "end": 13.4
+   },
+   {
+    "word": "geralmente",
+    "start": 13.72,
+    "end": 14.14
+   },
+   {
+    "word": "a",
+    "start": 14.14,
+    "end": 14.26
+   },
+   {
+    "word": "de",
+    "start": 14.26,
+    "end": 14.38
+   },
+   {
+    "word": "número",
+    "start": 14.38,
+    "end": 14.54
+   },
+   {
+    "word": "maior,",
+    "start": 14.54,
+    "end": 15.02
+   },
+   {
+    "word": "como",
+    "start": 15.26,
+    "end": 15.46
+   },
+   {
+    "word": "USB002.",
+    "start": 15.46,
+    "end": 15.98
+   },
+   {
+    "word": "Tenho",
+    "start": 15.98,
+    "end": 17.12
+   },
+   {
+    "word": "um",
+    "start": 17.6,
+    "end": 17.72
+   },
+   {
+    "word": "vídeo",
+    "start": 17.72,
+    "end": 17.9
+   },
+   {
+    "word": "só",
+    "start": 17.9,
+    "end": 18.12
+   },
+   {
+    "word": "sobre",
+    "start": 18.12,
+    "end": 18.3
+   },
+   {
+    "word": "isso",
+    "start": 18.3,
+    "end": 18.48
+   },
+   {
+    "word": "no",
+    "start": 18.48,
+    "end": 18.6
+   },
+   {
+    "word": "canal.",
+    "start": 18.6,
+    "end": 18.96
+   },
+   {
+    "word": "E",
+    "start": 19.52,
+    "end": 19.66
+   },
+   {
+    "word": "não",
+    "start": 19.66,
+    "end": 19.86
+   },
+   {
+    "word": "instale",
+    "start": 19.86,
+    "end": 20.06
+   },
+   {
+    "word": "o",
+    "start": 20.06,
+    "end": 20.22
+   },
+   {
+    "word": "driver",
+    "start": 20.22,
+    "end": 20.54
+   },
+   {
+    "word": "da",
+    "start": 20.54,
+    "end": 20.72
+   },
+   {
+    "word": "i9",
+    "start": 20.72,
+    "end": 21.22
+   },
+   {
+    "word": "ou",
+    "start": 21.22,
+    "end": 21.42
+   },
+   {
+    "word": "da",
+    "start": 21.42,
+    "end": 21.6
+   },
+   {
+    "word": "i7",
+    "start": 21.6,
+    "end": 22.0
+   },
+   {
+    "word": "Plus",
+    "start": 22.0,
+    "end": 22.22
+   },
+   {
+    "word": "para",
+    "start": 22.22,
+    "end": 22.4
+   },
+   {
+    "word": "tentar",
+    "start": 22.4,
+    "end": 22.66
+   },
+   {
+    "word": "resolver.",
+    "start": 22.66,
+    "end": 23.16
+   },
+   {
+    "word": "Se",
+    "start": 23.92,
+    "end": 24.12
+   },
+   {
+    "word": "já",
+    "start": 24.12,
+    "end": 24.38
+   },
+   {
+    "word": "instalou,",
+    "start": 24.38,
+    "end": 24.9
+   },
+   {
+    "word": "remova",
+    "start": 25.2,
+    "end": 25.4
+   },
+   {
+    "word": "a",
+    "start": 25.4,
+    "end": 25.52
+   },
+   {
+    "word": "impressora",
+    "start": 25.52,
+    "end": 25.92
+   },
+   {
+    "word": "errada",
+    "start": 25.92,
+    "end": 26.38
+   },
+   {
+    "word": "e",
+    "start": 26.38,
+    "end": 26.6
+   },
+   {
+    "word": "deixe",
+    "start": 26.6,
+    "end": 26.94
+   },
+   {
+    "word": "só",
+    "start": 26.94,
+    "end": 27.18
+   },
+   {
+    "word": "a",
+    "start": 27.18,
+    "end": 27.28
+   },
+   {
+    "word": "ELGIN",
+    "start": 27.28,
+    "end": 27.36
+   },
+   {
+    "word": "i8.",
+    "start": 27.28,
+    "end": 27.5
+   }
+  ]
+ },
+ "13_sistema.mp3": {
+  "duration": 23.613,
+  "whisper": "Se a página de teste sai, mas o sistema do caixa não imprime, o problema está na configuração do sistema. Veja se ele está mandando para a impressora UginI8 e não para outra impressora ou uma porta antiga. Se o sistema usa porta com, o imprime pela rede, na página da IE8 no Printer Atlas. Tem o passo a passo de rede, com IP fixo e teste de ping, e também o da serial.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0.28,
+    "end": 0.76
+   },
+   {
+    "word": "a",
+    "start": 0.76,
+    "end": 0.86
+   },
+   {
+    "word": "página",
+    "start": 0.86,
+    "end": 1.16
+   },
+   {
+    "word": "de",
+    "start": 1.16,
+    "end": 1.4
+   },
+   {
+    "word": "teste",
+    "start": 1.4,
+    "end": 1.64
+   },
+   {
+    "word": "sai,",
+    "start": 1.64,
+    "end": 1.96
+   },
+   {
+    "word": "mas",
+    "start": 2.44,
+    "end": 2.64
+   },
+   {
+    "word": "o",
+    "start": 2.64,
+    "end": 2.78
+   },
+   {
+    "word": "sistema",
+    "start": 2.78,
+    "end": 3.04
+   },
+   {
+    "word": "do",
+    "start": 3.04,
+    "end": 3.32
+   },
+   {
+    "word": "caixa",
+    "start": 3.32,
+    "end": 3.58
+   },
+   {
+    "word": "não",
+    "start": 3.58,
+    "end": 3.88
+   },
+   {
+    "word": "imprime,",
+    "start": 3.88,
+    "end": 4.32
+   },
+   {
+    "word": "o",
+    "start": 4.6,
+    "end": 4.78
+   },
+   {
+    "word": "problema",
+    "start": 4.78,
+    "end": 5.02
+   },
+   {
+    "word": "está",
+    "start": 5.02,
+    "end": 5.22
+   },
+   {
+    "word": "na",
+    "start": 5.22,
+    "end": 5.4
+   },
+   {
+    "word": "configuração",
+    "start": 5.4,
+    "end": 6.02
+   },
+   {
+    "word": "do",
+    "start": 6.02,
+    "end": 6.24
+   },
+   {
+    "word": "sistema.",
+    "start": 6.24,
+    "end": 6.68
+   },
+   {
+    "word": "Veja",
+    "start": 7.32,
+    "end": 7.54
+   },
+   {
+    "word": "se",
+    "start": 7.54,
+    "end": 7.7
+   },
+   {
+    "word": "ele",
+    "start": 7.7,
+    "end": 7.92
+   },
+   {
+    "word": "está",
+    "start": 7.92,
+    "end": 8.04
+   },
+   {
+    "word": "mandando",
+    "start": 8.04,
+    "end": 8.46
+   },
+   {
+    "word": "para",
+    "start": 8.46,
+    "end": 8.64
+   },
+   {
+    "word": "a",
+    "start": 8.64,
+    "end": 8.84
+   },
+   {
+    "word": "impressora",
+    "start": 8.84,
+    "end": 9.08
+   },
+   {
+    "word": "ELGIN",
+    "start": 9.08,
+    "end": 9.88
+   },
+   {
+    "word": "i8,",
+    "start": 9.08,
+    "end": 9.88
+   },
+   {
+    "word": "e",
+    "start": 9.88,
+    "end": 10.26
+   },
+   {
+    "word": "não",
+    "start": 10.26,
+    "end": 10.46
+   },
+   {
+    "word": "para",
+    "start": 10.46,
+    "end": 10.62
+   },
+   {
+    "word": "outra",
+    "start": 10.62,
+    "end": 10.86
+   },
+   {
+    "word": "impressora",
+    "start": 10.86,
+    "end": 11.36
+   },
+   {
+    "word": "ou",
+    "start": 11.36,
+    "end": 11.54
+   },
+   {
+    "word": "uma",
+    "start": 11.54,
+    "end": 11.72
+   },
+   {
+    "word": "porta",
+    "start": 11.72,
+    "end": 11.92
+   },
+   {
+    "word": "antiga.",
+    "start": 11.92,
+    "end": 12.7
+   },
+   {
+    "word": "Se",
+    "start": 13.12,
+    "end": 13.28
+   },
+   {
+    "word": "o",
+    "start": 13.28,
+    "end": 13.5
+   },
+   {
+    "word": "sistema",
+    "start": 13.5,
+    "end": 13.82
+   },
+   {
+    "word": "usa",
+    "start": 13.82,
+    "end": 14.18
+   },
+   {
+    "word": "porta",
+    "start": 14.18,
+    "end": 14.5
+   },
+   {
+    "word": "COM",
+    "start": 14.5,
+    "end": 14.74
+   },
+   {
+    "word": "ou",
+    "start": 14.84,
+    "end": 15.04
+   },
+   {
+    "word": "imprime",
+    "start": 15.04,
+    "end": 15.24
+   },
+   {
+    "word": "pela",
+    "start": 15.24,
+    "end": 15.5
+   },
+   {
+    "word": "rede,",
+    "start": 15.5,
+    "end": 15.84
+   },
+   {
+    "word": "na",
+    "start": 16.12,
+    "end": 16.24
+   },
+   {
+    "word": "página",
+    "start": 16.24,
+    "end": 16.58
+   },
+   {
+    "word": "da",
+    "start": 16.58,
+    "end": 16.82
+   },
+   {
+    "word": "i8",
+    "start": 16.82,
+    "end": 17.24
+   },
+   {
+    "word": "no",
+    "start": 17.24,
+    "end": 17.46
+   },
+   {
+    "word": "PrinterAtlas",
+    "start": 17.46,
+    "end": 17.78
+   },
+   {
+    "word": "tem",
+    "start": 18.22,
+    "end": 18.82
+   },
+   {
+    "word": "o",
+    "start": 18.82,
+    "end": 18.96
+   },
+   {
+    "word": "passo",
+    "start": 18.96,
+    "end": 19.24
+   },
+   {
+    "word": "a",
+    "start": 19.24,
+    "end": 19.34
+   },
+   {
+    "word": "passo",
+    "start": 19.34,
+    "end": 19.56
+   },
+   {
+    "word": "de",
+    "start": 19.56,
+    "end": 19.8
+   },
+   {
+    "word": "rede,",
+    "start": 19.8,
+    "end": 20.08
+   },
+   {
+    "word": "com",
+    "start": 20.54,
+    "end": 20.62
+   },
+   {
+    "word": "IP",
+    "start": 20.62,
+    "end": 20.94
+   },
+   {
+    "word": "fixo",
+    "start": 20.94,
+    "end": 21.5
+   },
+   {
+    "word": "e",
+    "start": 21.5,
+    "end": 21.64
+   },
+   {
+    "word": "teste",
+    "start": 21.64,
+    "end": 21.9
+   },
+   {
+    "word": "de",
+    "start": 21.9,
+    "end": 22.14
+   },
+   {
+    "word": "ping,",
+    "start": 22.14,
+    "end": 22.4
+   },
+   {
+    "word": "e",
+    "start": 22.62,
+    "end": 22.8
+   },
+   {
+    "word": "também",
+    "start": 22.8,
+    "end": 22.94
+   },
+   {
+    "word": "o",
+    "start": 22.94,
+    "end": 23.06
+   },
+   {
+    "word": "da",
+    "start": 23.06,
+    "end": 23.2
+   },
+   {
+    "word": "serial.",
+    "start": 23.2,
+    "end": 23.44
+   }
+  ]
+ },
+ "14_resumo.mp3": {
+  "duration": 13.703,
+  "whisper": "Resumindo, baixe o driver 7 .1 .7 da i8, extraia o zip, execute como administrador, marque EUGEN i8 na configuração, confira a porta USB, instale e imprima a página de teste.",
+  "words": [
+   {
+    "word": "Resumindo:",
+    "start": 0.18,
+    "end": 0.78
+   },
+   {
+    "word": "baixe",
+    "start": 1.06,
+    "end": 1.22
+   },
+   {
+    "word": "o",
+    "start": 1.22,
+    "end": 1.34
+   },
+   {
+    "word": "driver",
+    "start": 1.34,
+    "end": 1.66
+   },
+   {
+    "word": "7.1.7",
+    "start": 1.66,
+    "end": 2.04
+   },
+   {
+    "word": "da",
+    "start": 3.14,
+    "end": 3.36
+   },
+   {
+    "word": "i8,",
+    "start": 3.36,
+    "end": 4.04
+   },
+   {
+    "word": "extraia",
+    "start": 4.54,
+    "end": 4.74
+   },
+   {
+    "word": "o",
+    "start": 4.74,
+    "end": 4.94
+   },
+   {
+    "word": "ZIP,",
+    "start": 4.94,
+    "end": 5.24
+   },
+   {
+    "word": "execute",
+    "start": 5.76,
+    "end": 6.06
+   },
+   {
+    "word": "como",
+    "start": 6.06,
+    "end": 6.28
+   },
+   {
+    "word": "administrador,",
+    "start": 6.28,
+    "end": 7.2
+   },
+   {
+    "word": "marque",
+    "start": 7.6,
+    "end": 7.78
+   },
+   {
+    "word": "ELGIN",
+    "start": 7.78,
+    "end": 8.22
+   },
+   {
+    "word": "i8",
+    "start": 8.22,
+    "end": 8.74
+   },
+   {
+    "word": "na",
+    "start": 8.74,
+    "end": 8.98
+   },
+   {
+    "word": "configuração,",
+    "start": 8.98,
+    "end": 9.7
+   },
+   {
+    "word": "confira",
+    "start": 10.02,
+    "end": 10.28
+   },
+   {
+    "word": "a",
+    "start": 10.28,
+    "end": 10.42
+   },
+   {
+    "word": "porta",
+    "start": 10.42,
+    "end": 10.62
+   },
+   {
+    "word": "USB,",
+    "start": 10.62,
+    "end": 11.26
+   },
+   {
+    "word": "instale",
+    "start": 11.88,
+    "end": 12.16
+   },
+   {
+    "word": "e",
+    "start": 12.16,
+    "end": 12.46
+   },
+   {
+    "word": "imprima",
+    "start": 12.46,
+    "end": 12.76
+   },
+   {
+    "word": "a",
+    "start": 12.76,
+    "end": 12.84
+   },
+   {
+    "word": "página",
+    "start": 12.76,
+    "end": 13.1
+   },
+   {
+    "word": "de",
+    "start": 13.1,
+    "end": 13.36
+   },
+   {
+    "word": "teste.",
+    "start": 13.36,
+    "end": 13.6
+   }
+  ]
+ },
+ "15_fechamento.mp3": {
+  "duration": 7.84,
+  "whisper": "O link do driver e o guia completo estão no site printeratlas .com Se esse vídeo ajudou, deixe o seu like e se inscreva no canal.",
+  "words": [
+   {
+    "word": "O",
+    "start": 0,
+    "end": 0.18
+   },
+   {
+    "word": "link",
+    "start": 0.18,
+    "end": 0.4
+   },
+   {
+    "word": "do",
+    "start": 0.4,
+    "end": 0.62
+   },
+   {
+    "word": "driver",
+    "start": 0.62,
+    "end": 1.08
+   },
+   {
+    "word": "e",
+    "start": 1.08,
+    "end": 1.5
+   },
+   {
+    "word": "o",
+    "start": 1.5,
+    "end": 1.66
+   },
+   {
+    "word": "guia",
+    "start": 1.66,
+    "end": 1.88
+   },
+   {
+    "word": "completo",
+    "start": 1.88,
+    "end": 2.38
+   },
+   {
+    "word": "estão",
+    "start": 2.38,
+    "end": 2.76
+   },
+   {
+    "word": "no",
+    "start": 2.76,
+    "end": 2.96
+   },
+   {
+    "word": "site",
+    "start": 2.96,
+    "end": 3.24
+   },
+   {
+    "word": "printeratlas.com.",
+    "start": 3.24,
+    "end": 3.98
+   },
+   {
+    "word": "Se",
+    "start": 4.58,
+    "end": 4.84
+   },
+   {
+    "word": "esse",
+    "start": 4.84,
+    "end": 5.06
+   },
+   {
+    "word": "vídeo",
+    "start": 5.06,
+    "end": 5.24
+   },
+   {
+    "word": "ajudou,",
+    "start": 5.24,
+    "end": 5.76
+   },
+   {
+    "word": "deixe",
+    "start": 6.04,
+    "end": 6.16
+   },
+   {
+    "word": "o",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "word": "seu",
+    "start": 6.18,
+    "end": 6.34
+   },
+   {
+    "word": "like",
+    "start": 6.34,
+    "end": 6.66
+   },
+   {
+    "word": "e",
+    "start": 6.66,
+    "end": 6.84
+   },
+   {
+    "word": "se",
+    "start": 6.84,
+    "end": 7.04
+   },
+   {
+    "word": "inscreva",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "word": "no",
+    "start": 7.36,
+    "end": 7.48
+   },
+   {
+    "word": "canal.",
+    "start": 7.48,
+    "end": 7.78
+   }
+  ]
+ }
+}
