@@ -18,7 +18,7 @@
 | `06_passo5.mp3` | Conexão USB e teste | Escolhe a conexão u esse bê. Liga a i oito e conecta o cabo direto no computador, sem concentrador de portas. Depois, faz uma página de teste em Impressoras e scanners. | Escolha a conexão USB. Ligue a i8 e conecte o cabo direto no computador, sem hub. Depois, faça uma página de teste em Impressoras e scanners. |
 | `09_fechamento.mp3` | CTA | Funcionou? O guia completo está no site printer atlas ponto com. | Funcionou? O guia completo está no site printeratlas.com. |
 
-Pronúncia: Elgin→Eujim, i8→i oito, i9→i nove, USB→u esse bê, PrinterAtlas→Printer Atlas, hub→concentrador de portas (ver `docs/pronunciacao.md`).
+Pronúncia: Elgin→Eujim, i8→i oito, i9→i nove, USB→u esse bê, PrinterAtlas→Printer Atlas, hub→concentrador de portas (esse era o guia da voz antiga; a tabela "Vídeos antigos" está em `docs/pronuncia.md`).
 Nenhum passo do assistente além de "executar como administrador" e "escolher USB" foi afirmado: a página da i8 não descreve as telas do instalador. Só detalhar mais depois de capturar as telas reais.
 
 ## Cenas (para o `defs/elgin-i8.tsx`)

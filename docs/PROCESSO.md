@@ -6,7 +6,7 @@ O visual segue o padrão aprovado da Elgin i9 (https://youtu.be/ErhbvrSK0jo): mo
 
 **Regras fixas:** só ferramenta gratuita; não inventar versão de driver nem passo; **nada é publicado sem o ok do Aleksey**; repositório público = **nada sensível** (ver o fim deste arquivo).
 
-Documentos ligados a este: [`pronuncia.md`](pronuncia.md) (como escrever o texto falado), [`../colab/voz_qwen3_tts.ipynb`](../colab/voz_qwen3_tts.ipynb) (gera a voz), [`LICENCAS.md`](LICENCAS.md), [`PROMPT-PARA-IA.md`](PROMPT-PARA-IA.md).
+Documentos ligados a este: [`pronuncia.md`](pronuncia.md) (como escrever o texto falado), [`../colab/voz_qwen3_tts.ipynb`](../colab/voz_qwen3_tts.ipynb) (gera a voz no Colab) e [`../kaggle/voz_qwen3_tts_kaggle.ipynb`](../kaggle/voz_qwen3_tts_kaggle.ipynb) (a mesma coisa no Kaggle), [`LICENCAS.md`](LICENCAS.md), [`PROMPT-PARA-IA.md`](PROMPT-PARA-IA.md).
 
 ## Visão geral
 
@@ -14,7 +14,7 @@ Documentos ligados a este: [`pronuncia.md`](pronuncia.md) (como escrever o texto
 |---|---|---|
 | 1 | Escolher a página e escrever o roteiro | repositório |
 | 2 | Escrever o **texto falado** (grafias de pronúncia) e a **legenda** | `narracao-fish.txt` e `captions.json` |
-| 3 | Gerar a voz (2–3 tomadas por frase) | Colab (notebook) |
+| 3 | Gerar a voz (2–3 tomadas por frase) | Colab ou Kaggle (notebook) |
 | 4 | Escolher as tomadas (Whisper + medidas + ouvido) | Colab |
 | 5 | Regravar só as frases ruins | Colab |
 | 6 | Normalizar e exportar MP3 | Colab |
@@ -92,6 +92,35 @@ Problemas conhecidos:
 - **"Service Unavailable"** ao pedir a GPU: provável cota gratuita esgotada (em 03/12 as 5 tentativas seguidas falharam). Espere algumas horas e tente de novo, sem insistir em loop. Reserva: marcar *usar_cpu_se_sem_gpu* (lento no Colab, que costuma ter só 2 núcleos; na máquina do Grok Bot são 8).
 - **Erro numérico** (`assert`, `nan`) ou chiado em float16: reiniciar a sessão e usar **float32**.
 - **Memória:** não rodar o Whisper junto com a geração na CPU (o processo morre por falta de memória). Na GPU não tem problema.
+
+### 3.4 Rodando no Kaggle (GPU grátis, alternativa ao Colab)
+
+Quando o Colab responde "Service Unavailable", o Kaggle é a segunda opção grátis: **~30 horas de GPU por semana** (T4 x2 ou P100; o modelo usa uma GPU só), sessão de até ~9 h, zera uma vez por semana. Confira o que sobrou em *Settings → Account → Accelerator quota* ou com `kaggle quota`. Precisa de **telefone verificado** na conta (senão a GPU e a internet não ligam). Notebook: [`../kaggle/voz_qwen3_tts_kaggle.ipynb`](../kaggle/voz_qwen3_tts_kaggle.ipynb). É o mesmo processo e os mesmos parâmetros da seção 3.2 e do notebook do Colab, só mudou onde ficam a referência e as saídas.
+
+**Onde fica a referência (privada):** dataset **privado** `printeratlas/printeratlas-voz` no Kaggle (conta `printeratlas`), com os dois arquivos `referencia_aleksey_v2_trecho.wav` e `.txt`. **Nunca** tornar o dataset público e **nunca** subir esses arquivos no GitHub. O dataset aparece dentro do notebook em `/kaggle/input/.../`; a etapa 4 do notebook acha os arquivos sozinha.
+
+**Como rodar (pelo site, sem instalar nada):**
+1. Kaggle → *Code → New Notebook → File → Import Notebook* e envie `kaggle/voz_qwen3_tts_kaggle.ipynb` (baixe do GitHub). Deixe o notebook **Private**.
+2. Painel da direita → *Add Input → Datasets → Your Datasets →* `printeratlas-voz`.
+3. *Session options*: **Accelerator = GPU T4 x2** e **Internet = On**. A GPU só liga depois da verificação do telefone da conta.
+4. Na célula de configurações (etapa 1) mude só o `slug` (e a `branch`, se o texto ainda não estiver na main). O padrão já é o aprovado: 1.7B, clonagem completa, **float32**, sementes 11, 22, 33.
+5. *Run All* e siga as etapas 8 a 14 do notebook como no Colab (escolher as tomadas, regravar só as ruins, exportar MP3, conferir legenda = fala). Ouça tudo antes de publicar.
+6. As tomadas e os MP3 ficam em `/kaggle/working/saida/<slug>/` (aba *Output*; baixe o zip `voices_<slug>.zip`). **Pare a sessão** (*Session → Stop*) quando terminar para não gastar a cota.
+
+**Pela linha de comando (opcional, para o Grok Bot):** copie [`../kaggle/kernel-metadata.example.json`](../kaggle/kernel-metadata.example.json) para uma pasta de trabalho **fora do repositório**, troque `SEU_USUARIO_KAGGLE`, coloque o notebook ao lado e rode `kaggle kernels push -p <pasta> -t 3000` (`is_private: true`, `enable_gpu: true`, `enable_internet: true`, `machine_shape: NvidiaTeslaT4`). Depois `kaggle kernels status <usuario>/<kernel>` e `kaggle kernels output <usuario>/<kernel> -p <pasta>`. O `kaggle.json` (chave da conta) fica em `~/.kaggle/` com `chmod 600` e **nunca** vai para o repositório. O `-t` limita o tempo de execução, para o Kaggle não gastar a cota se algo travar.
+
+**Teste de 04/12/2026 (T4, 1.7B, clonagem completa, referência voz B, 3 frases do USB v2 × sementes 11 e 22):**
+
+| | float32 (padrão) | float16 |
+|---|---|---|
+| Tempo de geração / segundo de áudio | 2,3–2,5× (1,5 s de áudio em 5,2 s; frase de 12 s em ~30 s) | 2,8–3,4× |
+| Memória da GPU com o modelo carregado | ~7,9 GB | ~4,0 GB |
+| Carregar o modelo (1ª vez, com download) | ~50 s | ~50 s |
+| Referência no Whisper (T4, medium float32) | só "Alexei" e "10" diferentes (normal) | — |
+
+Na CPU do Grok Bot (8 núcleos, float32) o fator é ~3,7×; na T4 do Kaggle ficou ~2,4×. **float16 não foi mais rápido na T4**, então o padrão no Kaggle é **float32**, que é a precisão dos vídeos v2. Ritmo, altura da voz e pausas ficaram na mesma faixa dos vídeos publicados (5–6 sílabas/s, altura mediana de 105–125 Hz; a referência do Aleksey tem 4,8 sílabas/s e 114 Hz). A mesma semente em T4 e CPU **não** dá o mesmo áudio, como na seção 3.2. Como sempre: **ouvir** é o que decide; a primeira vez no Kaggle, gere o Short, ouça tudo e compare com o v2 publicado.
+
+Problemas conhecidos no Kaggle: sem internet ou GPU recusada (telefone não verificado ou cota semanal acabou); `pip` avisa conflitos de versão (pode ignorar); o Whisper no Kaggle roda na GPU (`cuda`) e cai sozinho para a CPU se não abrir.
 
 ## 4. Escolher as tomadas
 
@@ -206,4 +235,4 @@ Upload no YouTube Studio com o título/descrição do `roteiro.md`, capa, capít
 
 ## O que NUNCA entra neste repositório (ele é público)
 
-Áudio de referência da voz, **amostras e tomadas em `.wav`**, qualquer áudio da voz que não seja o MP3 final do vídeo, senhas, tokens, chaves de API, cookies, `.env`, endereço/login de painel de voz, instaladores e drivers de fabricantes, dados pessoais. O `.gitignore` bloqueia os formatos comuns; mesmo assim olhe o `git status` antes de cada commit. Salve o notebook **sem saídas** (a saída pode conter o player com o áudio).
+Áudio de referência da voz, **amostras e tomadas em `.wav`**, o `kaggle.json` (chave da conta do Kaggle) e qualquer saída de notebook com a voz, qualquer áudio da voz que não seja o MP3 final do vídeo, senhas, tokens, chaves de API, cookies, `.env`, endereço/login de painel de voz, instaladores e drivers de fabricantes, dados pessoais. O `.gitignore` bloqueia os formatos comuns; mesmo assim olhe o `git status` antes de cada commit. Salve o notebook **sem saídas** (a saída pode conter o player com o áudio).
