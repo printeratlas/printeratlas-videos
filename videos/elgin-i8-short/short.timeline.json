@@ -1,64 +1,64 @@
 {
  "id": "elgin-i8",
- "duration": 45.9577,
+ "duration": 46.188,
  "fps": 30,
- "frames": 1379,
+ "frames": 1386,
  "clips": [
   {
    "id": "hook",
    "voice": "01_abertura.mp3",
    "in": 0.0,
-   "out": 3.1,
+   "out": 4.989388,
    "start": 0.0,
-   "end": 3.1
-  },
-  {
-   "id": "aviso",
-   "voice": "02_passo1.mp3",
-   "in": 0.0,
-   "out": 7.57551,
-   "start": 3.36,
-   "end": 10.892
+   "end": 4.96
   },
   {
    "id": "baixar",
-   "voice": "03_passo2.mp3",
+   "voice": "02_baixar.mp3",
    "in": 0.0,
-   "out": 7.418776,
-   "start": 11.152,
-   "end": 18.5254
+   "out": 6.896327,
+   "start": 5.22,
+   "end": 12.0813
   },
   {
-   "id": "extrair",
-   "voice": "04_passo3.mp3",
+   "id": "instalar",
+   "voice": "03_instalar.mp3",
    "in": 0.0,
-   "out": 5.250612,
-   "start": 18.7854,
-   "end": 23.9854
+   "out": 5.773061,
+   "start": 12.3413,
+   "end": 18.072
   },
   {
-   "id": "admin",
-   "voice": "05_passo4.mp3",
+   "id": "config",
+   "voice": "04_config.mp3",
    "in": 0.0,
-   "out": 6.138776,
-   "start": 24.2454,
-   "end": 30.3427
+   "out": 7.57551,
+   "start": 18.332,
+   "end": 25.88
   },
   {
-   "id": "usb",
-   "voice": "06_passo5.mp3",
+   "id": "porta",
+   "voice": "05_porta.mp3",
    "in": 0.0,
-   "out": 10.840816,
-   "start": 30.6027,
-   "end": 41.4027
+   "out": 6.739592,
+   "start": 26.14,
+   "end": 32.852
+  },
+  {
+   "id": "teste",
+   "voice": "06_teste.mp3",
+   "in": 0.0,
+   "out": 8.045714,
+   "start": 33.112,
+   "end": 41.108
   },
   {
    "id": "cta",
    "voice": "09_fechamento.mp3",
-   "in": 1.05,
-   "out": 4.045,
-   "start": 41.6627,
-   "end": 44.6577
+   "in": 0.0,
+   "out": 3.552653,
+   "start": 41.368,
+   "end": 44.888
   }
  ],
  "words": [
@@ -71,653 +71,679 @@
   {
    "word": "Elgin",
    "start": 0.44,
-   "end": 0.78,
+   "end": 0.8,
    "clip": "hook"
   },
   {
    "word": "i8",
-   "start": 0.78,
-   "end": 1.38,
+   "start": 0.8,
+   "end": 1.44,
    "clip": "hook"
   },
   {
    "word": "não",
-   "start": 1.38,
-   "end": 1.68,
+   "start": 1.44,
+   "end": 1.72,
    "clip": "hook"
   },
   {
    "word": "imprime",
-   "start": 1.68,
-   "end": 2.02,
+   "start": 1.72,
+   "end": 2.04,
    "clip": "hook"
   },
   {
    "word": "no",
-   "start": 2.02,
-   "end": 2.18,
+   "start": 2.04,
+   "end": 2.2,
    "clip": "hook"
   },
   {
-   "word": "Windows",
-   "start": 2.18,
-   "end": 2.46,
+   "word": "Windows?",
+   "start": 2.2,
+   "end": 2.54,
    "clip": "hook"
   },
   {
-   "word": "11?",
-   "start": 2.46,
-   "end": 2.92,
+   "word": "Veja",
+   "start": 3.26,
+   "end": 3.48,
    "clip": "hook"
   },
   {
-   "word": "Primeiro,",
-   "start": 3.36,
-   "end": 3.98,
-   "clip": "aviso"
+   "word": "como",
+   "start": 3.48,
+   "end": 3.7,
+   "clip": "hook"
   },
   {
-   "word": "um",
-   "start": 3.98,
-   "end": 4.2,
-   "clip": "aviso"
-  },
-  {
-   "word": "aviso:",
-   "start": 4.2,
-   "end": 4.64,
-   "clip": "aviso"
-  },
-  {
-   "word": "não",
-   "start": 4.84,
-   "end": 4.94,
-   "clip": "aviso"
-  },
-  {
-   "word": "use",
-   "start": 4.94,
-   "end": 5.16,
-   "clip": "aviso"
+   "word": "instalar",
+   "start": 3.7,
+   "end": 4.0,
+   "clip": "hook"
   },
   {
    "word": "o",
-   "start": 5.16,
-   "end": 5.34,
-   "clip": "aviso"
+   "start": 4.0,
+   "end": 4.2,
+   "clip": "hook"
   },
   {
    "word": "driver",
-   "start": 5.34,
-   "end": 5.66,
-   "clip": "aviso"
+   "start": 4.2,
+   "end": 4.5,
+   "clip": "hook"
+  },
+  {
+   "word": "certo.",
+   "start": 4.5,
+   "end": 4.9,
+   "clip": "hook"
+  },
+  {
+   "word": "Baixe",
+   "start": 5.22,
+   "end": 5.74,
+   "clip": "baixar"
+  },
+  {
+   "word": "o",
+   "start": 5.74,
+   "end": 5.88,
+   "clip": "baixar"
+  },
+  {
+   "word": "driver",
+   "start": 5.88,
+   "end": 6.18,
+   "clip": "baixar"
   },
   {
    "word": "da",
-   "start": 5.66,
-   "end": 5.86,
-   "clip": "aviso"
+   "start": 6.18,
+   "end": 6.32,
+   "clip": "baixar"
   },
   {
-   "word": "i9.",
-   "start": 5.86,
-   "end": 6.72,
-   "clip": "aviso"
-  },
-  {
-   "word": "A",
-   "start": 7.06,
-   "end": 7.14,
-   "clip": "aviso"
-  },
-  {
-   "word": "i8",
-   "start": 7.12,
-   "end": 7.5,
-   "clip": "aviso"
-  },
-  {
-   "word": "tem",
-   "start": 7.5,
-   "end": 7.7,
-   "clip": "aviso"
-  },
-  {
-   "word": "um",
-   "start": 7.7,
-   "end": 7.92,
-   "clip": "aviso"
-  },
-  {
-   "word": "pacote",
-   "start": 7.92,
-   "end": 8.3,
-   "clip": "aviso"
-  },
-  {
-   "word": "só",
-   "start": 8.3,
-   "end": 8.58,
-   "clip": "aviso"
-  },
-  {
-   "word": "dela,",
-   "start": 8.58,
-   "end": 8.84,
-   "clip": "aviso"
-  },
-  {
-   "word": "na",
-   "start": 9.06,
-   "end": 9.16,
-   "clip": "aviso"
+   "word": "i8,",
+   "start": 6.32,
+   "end": 6.84,
+   "clip": "baixar"
   },
   {
    "word": "versão",
-   "start": 9.16,
-   "end": 9.4,
-   "clip": "aviso"
+   "start": 7.12,
+   "end": 7.3,
+   "clip": "baixar"
   },
   {
-   "word": "7.1.7.",
-   "start": 9.4,
-   "end": 9.84,
-   "clip": "aviso"
-  },
-  {
-   "word": "Entre",
-   "start": 11.152,
-   "end": 11.752,
+   "word": "7.1.7,",
+   "start": 7.3,
+   "end": 7.76,
    "clip": "baixar"
   },
   {
    "word": "na",
-   "start": 11.752,
-   "end": 11.892,
+   "start": 9.14,
+   "end": 9.22,
    "clip": "baixar"
   },
   {
    "word": "página",
-   "start": 11.892,
-   "end": 12.232,
+   "start": 9.22,
+   "end": 9.54,
    "clip": "baixar"
   },
   {
-   "word": "da",
-   "start": 12.232,
-   "end": 12.392,
+   "word": "do",
+   "start": 9.54,
+   "end": 9.76,
    "clip": "baixar"
   },
   {
-   "word": "i8",
-   "start": 12.392,
-   "end": 12.672,
+   "word": "PrinterAtlas.",
+   "start": 9.76,
+   "end": 10.04,
    "clip": "baixar"
   },
   {
-   "word": "no",
-   "start": 12.672,
-   "end": 12.892,
+   "word": "Não",
+   "start": 11.04,
+   "end": 11.16,
    "clip": "baixar"
   },
   {
-   "word": "PrinterAtlas",
-   "start": 12.892,
-   "end": 13.232,
-   "clip": "baixar"
-  },
-  {
-   "word": "e",
-   "start": 13.632,
-   "end": 14.012,
-   "clip": "baixar"
-  },
-  {
-   "word": "clique",
-   "start": 14.012,
-   "end": 14.292,
-   "clip": "baixar"
-  },
-  {
-   "word": "em",
-   "start": 14.292,
-   "end": 14.532,
-   "clip": "baixar"
-  },
-  {
-   "word": "Baixar",
-   "start": 14.532,
-   "end": 14.972,
-   "clip": "baixar"
-  },
-  {
-   "word": "driver",
-   "start": 14.972,
-   "end": 15.352,
-   "clip": "baixar"
-  },
-  {
-   "word": "Windows.",
-   "start": 15.352,
-   "end": 16.092,
-   "clip": "baixar"
-  },
-  {
-   "word": "Salve",
-   "start": 16.632,
-   "end": 16.852,
+   "word": "use",
+   "start": 11.16,
+   "end": 11.36,
    "clip": "baixar"
   },
   {
    "word": "o",
-   "start": 16.852,
-   "end": 16.952,
+   "start": 11.36,
+   "end": 11.5,
    "clip": "baixar"
   },
   {
-   "word": "pacote",
-   "start": 16.952,
-   "end": 17.272,
+   "word": "da",
+   "start": 11.5,
+   "end": 11.58,
    "clip": "baixar"
   },
   {
-   "word": "oficial",
-   "start": 17.272,
-   "end": 17.732,
-   "clip": "baixar"
-  },
-  {
-   "word": "no",
-   "start": 17.732,
-   "end": 17.892,
-   "clip": "baixar"
-  },
-  {
-   "word": "computador.",
-   "start": 17.892,
-   "end": 18.412,
+   "word": "i9.",
+   "start": 11.56,
+   "end": 11.94,
    "clip": "baixar"
   },
   {
    "word": "Extraia",
-   "start": 18.785,
-   "end": 19.225,
-   "clip": "extrair"
+   "start": 12.341,
+   "end": 12.821,
+   "clip": "instalar"
   },
   {
    "word": "o",
-   "start": 19.225,
-   "end": 19.345,
-   "clip": "extrair"
+   "start": 12.821,
+   "end": 12.981,
+   "clip": "instalar"
   },
   {
-   "word": "arquivo",
-   "start": 19.345,
-   "end": 19.785,
-   "clip": "extrair"
-  },
-  {
-   "word": "compactado",
-   "start": 19.785,
-   "end": 20.425,
-   "clip": "extrair"
-  },
-  {
-   "word": "por",
-   "start": 20.425,
-   "end": 20.805,
-   "clip": "extrair"
-  },
-  {
-   "word": "completo.",
-   "start": 20.805,
-   "end": 21.085,
-   "clip": "extrair"
-  },
-  {
-   "word": "Não",
-   "start": 21.805,
-   "end": 22.065,
-   "clip": "extrair"
+   "word": "ZIP,",
+   "start": 12.981,
+   "end": 13.241,
+   "clip": "instalar"
   },
   {
    "word": "execute",
-   "start": 22.065,
-   "end": 22.585,
-   "clip": "extrair"
-  },
-  {
-   "word": "o",
-   "start": 22.585,
-   "end": 22.785,
-   "clip": "extrair"
-  },
-  {
-   "word": "instalador",
-   "start": 22.785,
-   "end": 23.165,
-   "clip": "extrair"
-  },
-  {
-   "word": "de",
-   "start": 23.165,
-   "end": 23.365,
-   "clip": "extrair"
-  },
-  {
-   "word": "dentro",
-   "start": 23.365,
-   "end": 23.605,
-   "clip": "extrair"
-  },
-  {
-   "word": "dele.",
-   "start": 23.605,
-   "end": 23.865,
-   "clip": "extrair"
-  },
-  {
-   "word": "Clique",
-   "start": 24.245,
-   "end": 24.925,
-   "clip": "admin"
-  },
-  {
-   "word": "com",
-   "start": 24.925,
-   "end": 25.105,
-   "clip": "admin"
-  },
-  {
-   "word": "o",
-   "start": 25.105,
-   "end": 25.185,
-   "clip": "admin"
-  },
-  {
-   "word": "botão",
-   "start": 25.145,
-   "end": 25.545,
-   "clip": "admin"
-  },
-  {
-   "word": "direito",
-   "start": 25.545,
-   "end": 25.825,
-   "clip": "admin"
-  },
-  {
-   "word": "no",
-   "start": 25.825,
-   "end": 26.045,
-   "clip": "admin"
-  },
-  {
-   "word": "instalador",
-   "start": 26.045,
-   "end": 26.585,
-   "clip": "admin"
-  },
-  {
-   "word": "e",
-   "start": 26.585,
-   "end": 26.845,
-   "clip": "admin"
-  },
-  {
-   "word": "escolha",
-   "start": 26.845,
-   "end": 27.125,
-   "clip": "admin"
-  },
-  {
-   "word": "Executar",
-   "start": 27.125,
-   "end": 27.725,
-   "clip": "admin"
+   "start": 13.521,
+   "end": 13.761,
+   "clip": "instalar"
   },
   {
    "word": "como",
-   "start": 27.725,
-   "end": 27.905,
-   "clip": "admin"
+   "start": 13.761,
+   "end": 14.021,
+   "clip": "instalar"
   },
   {
-   "word": "administrador.",
-   "start": 27.905,
-   "end": 28.945,
-   "clip": "admin"
-  },
-  {
-   "word": "Siga",
-   "start": 29.345,
-   "end": 29.605,
-   "clip": "admin"
-  },
-  {
-   "word": "o",
-   "start": 29.605,
-   "end": 29.745,
-   "clip": "admin"
-  },
-  {
-   "word": "assistente.",
-   "start": 29.745,
-   "end": 30.245,
-   "clip": "admin"
-  },
-  {
-   "word": "Escolha",
-   "start": 30.603,
-   "end": 31.163,
-   "clip": "usb"
-  },
-  {
-   "word": "a",
-   "start": 31.163,
-   "end": 31.323,
-   "clip": "usb"
-  },
-  {
-   "word": "conexão",
-   "start": 31.323,
-   "end": 32.023,
-   "clip": "usb"
-  },
-  {
-   "word": "USB.",
-   "start": 32.023,
-   "end": 32.743,
-   "clip": "usb"
-  },
-  {
-   "word": "Ligue",
-   "start": 33.063,
-   "end": 33.263,
-   "clip": "usb"
-  },
-  {
-   "word": "a",
-   "start": 33.263,
-   "end": 33.343,
-   "clip": "usb"
-  },
-  {
-   "word": "i8",
-   "start": 33.343,
-   "end": 33.763,
-   "clip": "usb"
+   "word": "administrador",
+   "start": 14.021,
+   "end": 14.641,
+   "clip": "instalar"
   },
   {
    "word": "e",
-   "start": 33.763,
-   "end": 33.983,
-   "clip": "usb"
+   "start": 14.641,
+   "end": 14.901,
+   "clip": "instalar"
   },
   {
-   "word": "conecte",
-   "start": 33.983,
-   "end": 34.443,
-   "clip": "usb"
+   "word": "avance",
+   "start": 14.901,
+   "end": 15.221,
+   "clip": "instalar"
+  },
+  {
+   "word": "até",
+   "start": 15.221,
+   "end": 15.461,
+   "clip": "instalar"
   },
   {
    "word": "o",
-   "start": 34.443,
-   "end": 34.583,
-   "clip": "usb"
+   "start": 15.461,
+   "end": 15.621,
+   "clip": "instalar"
   },
   {
-   "word": "cabo",
-   "start": 34.583,
-   "end": 34.763,
-   "clip": "usb"
+   "word": "fim,",
+   "start": 15.621,
+   "end": 15.821,
+   "clip": "instalar"
   },
   {
-   "word": "direto",
-   "start": 34.763,
-   "end": 35.183,
-   "clip": "usb"
+   "word": "com",
+   "start": 15.821,
+   "end": 16.261,
+   "clip": "instalar"
+  },
+  {
+   "word": "a",
+   "start": 16.261,
+   "end": 16.401,
+   "clip": "instalar"
+  },
+  {
+   "word": "caixinha",
+   "start": 16.401,
+   "end": 16.701,
+   "clip": "instalar"
+  },
+  {
+   "word": "do",
+   "start": 16.701,
+   "end": 16.961,
+   "clip": "instalar"
+  },
+  {
+   "word": "configurador",
+   "start": 16.961,
+   "end": 17.441,
+   "clip": "instalar"
+  },
+  {
+   "word": "marcada.",
+   "start": 17.441,
+   "end": 18.061,
+   "clip": "instalar"
+  },
+  {
+   "word": "Na",
+   "start": 18.332,
+   "end": 18.632,
+   "clip": "config"
+  },
+  {
+   "word": "configuração,",
+   "start": 18.632,
+   "end": 19.612,
+   "clip": "config"
+  },
+  {
+   "word": "deixe",
+   "start": 19.652,
+   "end": 20.032,
+   "clip": "config"
+  },
+  {
+   "word": "o",
+   "start": 20.032,
+   "end": 20.112,
+   "clip": "config"
+  },
+  {
+   "word": "Windows",
+   "start": 20.052,
+   "end": 20.332,
+   "clip": "config"
+  },
+  {
+   "word": "10,",
+   "start": 20.332,
+   "end": 20.892,
+   "clip": "config"
+  },
+  {
+   "word": "mesmo",
+   "start": 20.892,
+   "end": 21.312,
+   "clip": "config"
   },
   {
    "word": "no",
-   "start": 35.183,
-   "end": 35.323,
-   "clip": "usb"
+   "start": 21.312,
+   "end": 21.512,
+   "clip": "config"
   },
   {
-   "word": "computador,",
-   "start": 35.323,
-   "end": 36.083,
-   "clip": "usb"
-  },
-  {
-   "word": "sem",
-   "start": 36.323,
-   "end": 36.483,
-   "clip": "usb"
-  },
-  {
-   "word": "hub.",
-   "start": 36.483,
-   "end": 37.143,
-   "clip": "usb"
-  },
-  {
-   "word": "Depois,",
-   "start": 38.263,
-   "end": 38.503,
-   "clip": "usb"
-  },
-  {
-   "word": "faça",
-   "start": 38.783,
-   "end": 38.863,
-   "clip": "usb"
-  },
-  {
-   "word": "uma",
-   "start": 38.823,
-   "end": 39.043,
-   "clip": "usb"
-  },
-  {
-   "word": "página",
-   "start": 39.043,
-   "end": 39.363,
-   "clip": "usb"
-  },
-  {
-   "word": "de",
-   "start": 39.363,
-   "end": 39.643,
-   "clip": "usb"
-  },
-  {
-   "word": "teste",
-   "start": 39.643,
-   "end": 40.043,
-   "clip": "usb"
-  },
-  {
-   "word": "em",
-   "start": 40.043,
-   "end": 40.123,
-   "clip": "usb"
-  },
-  {
-   "word": "Impressoras",
-   "start": 40.083,
-   "end": 40.583,
-   "clip": "usb"
+   "word": "11,",
+   "start": 21.512,
+   "end": 21.912,
+   "clip": "config"
   },
   {
    "word": "e",
-   "start": 40.583,
-   "end": 40.843,
-   "clip": "usb"
+   "start": 21.912,
+   "end": 22.212,
+   "clip": "config"
+  },
+  {
+   "word": "USB.",
+   "start": 22.212,
+   "end": 22.932,
+   "clip": "config"
+  },
+  {
+   "word": "Marque",
+   "start": 23.452,
+   "end": 23.672,
+   "clip": "config"
+  },
+  {
+   "word": "ELGIN",
+   "start": 23.672,
+   "end": 23.892,
+   "clip": "config"
+  },
+  {
+   "word": "i8,",
+   "start": 23.892,
+   "end": 24.152,
+   "clip": "config"
+  },
+  {
+   "word": "que",
+   "start": 24.852,
+   "end": 24.952,
+   "clip": "config"
+  },
+  {
+   "word": "vem",
+   "start": 24.952,
+   "end": 25.092,
+   "clip": "config"
+  },
+  {
+   "word": "desmarcada.",
+   "start": 25.092,
+   "end": 25.832,
+   "clip": "config"
+  },
+  {
+   "word": "Ligue",
+   "start": 26.14,
+   "end": 26.46,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 26.46,
+   "end": 26.54,
+   "clip": "porta"
+  },
+  {
+   "word": "i8,",
+   "start": 26.54,
+   "end": 26.96,
+   "clip": "porta"
+  },
+  {
+   "word": "conecte",
+   "start": 27.36,
+   "end": 27.6,
+   "clip": "porta"
+  },
+  {
+   "word": "o",
+   "start": 27.6,
+   "end": 27.72,
+   "clip": "porta"
+  },
+  {
+   "word": "cabo",
+   "start": 27.72,
+   "end": 27.9,
+   "clip": "porta"
+  },
+  {
+   "word": "direto",
+   "start": 27.9,
+   "end": 28.34,
+   "clip": "porta"
+  },
+  {
+   "word": "no",
+   "start": 28.34,
+   "end": 28.46,
+   "clip": "porta"
+  },
+  {
+   "word": "computador",
+   "start": 28.46,
+   "end": 29.06,
+   "clip": "porta"
+  },
+  {
+   "word": "e",
+   "start": 29.06,
+   "end": 29.32,
+   "clip": "porta"
+  },
+  {
+   "word": "confira",
+   "start": 29.32,
+   "end": 29.66,
+   "clip": "porta"
+  },
+  {
+   "word": "a",
+   "start": 29.66,
+   "end": 29.74,
+   "clip": "porta"
+  },
+  {
+   "word": "porta",
+   "start": 29.74,
+   "end": 30.0,
+   "clip": "porta"
+  },
+  {
+   "word": "USB.",
+   "start": 30.0,
+   "end": 30.62,
+   "clip": "porta"
+  },
+  {
+   "word": "Depois,",
+   "start": 31.28,
+   "end": 31.7,
+   "clip": "porta"
+  },
+  {
+   "word": "clique",
+   "start": 32.0,
+   "end": 32.14,
+   "clip": "porta"
+  },
+  {
+   "word": "em",
+   "start": 32.14,
+   "end": 32.42,
+   "clip": "porta"
+  },
+  {
+   "word": "instalar.",
+   "start": 32.42,
+   "end": 32.74,
+   "clip": "porta"
+  },
+  {
+   "word": "Pronto:",
+   "start": 33.112,
+   "end": 33.532,
+   "clip": "teste"
+  },
+  {
+   "word": "imprima",
+   "start": 33.832,
+   "end": 34.012,
+   "clip": "teste"
+  },
+  {
+   "word": "uma",
+   "start": 34.012,
+   "end": 34.212,
+   "clip": "teste"
+  },
+  {
+   "word": "página",
+   "start": 34.212,
+   "end": 34.532,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 34.532,
+   "end": 34.852,
+   "clip": "teste"
+  },
+  {
+   "word": "teste",
+   "start": 34.852,
+   "end": 35.052,
+   "clip": "teste"
+  },
+  {
+   "word": "em",
+   "start": 35.052,
+   "end": 35.272,
+   "clip": "teste"
+  },
+  {
+   "word": "Impressoras",
+   "start": 35.272,
+   "end": 35.732,
+   "clip": "teste"
+  },
+  {
+   "word": "e",
+   "start": 35.732,
+   "end": 35.992,
+   "clip": "teste"
   },
   {
    "word": "scanners.",
-   "start": 40.843,
-   "end": 41.243,
-   "clip": "usb"
+   "start": 35.992,
+   "end": 36.372,
+   "clip": "teste"
+  },
+  {
+   "word": "Não",
+   "start": 37.412,
+   "end": 37.532,
+   "clip": "teste"
+  },
+  {
+   "word": "imprimiu?",
+   "start": 37.532,
+   "end": 38.012,
+   "clip": "teste"
+  },
+  {
+   "word": "Faça",
+   "start": 38.372,
+   "end": 38.612,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 38.612,
+   "end": 38.752,
+   "clip": "teste"
+  },
+  {
+   "word": "autoteste,",
+   "start": 38.752,
+   "end": 39.352,
+   "clip": "teste"
+  },
+  {
+   "word": "segurando",
+   "start": 39.352,
+   "end": 39.832,
+   "clip": "teste"
+  },
+  {
+   "word": "o",
+   "start": 39.832,
+   "end": 39.932,
+   "clip": "teste"
+  },
+  {
+   "word": "botão",
+   "start": 39.932,
+   "end": 40.192,
+   "clip": "teste"
+  },
+  {
+   "word": "de",
+   "start": 40.192,
+   "end": 40.372,
+   "clip": "teste"
+  },
+  {
+   "word": "avanço",
+   "start": 40.372,
+   "end": 40.672,
+   "clip": "teste"
+  },
+  {
+   "word": "ao",
+   "start": 40.672,
+   "end": 40.752,
+   "clip": "teste"
+  },
+  {
+   "word": "ligar.",
+   "start": 40.752,
+   "end": 41.108,
+   "clip": "teste"
   },
   {
    "word": "O",
-   "start": 41.733,
-   "end": 41.813,
+   "start": 41.368,
+   "end": 41.608,
    "clip": "cta"
   },
   {
-   "word": "guia",
-   "start": 41.793,
-   "end": 42.073,
+   "word": "passo",
+   "start": 41.608,
+   "end": 41.828,
+   "clip": "cta"
+  },
+  {
+   "word": "a",
+   "start": 41.828,
+   "end": 41.928,
+   "clip": "cta"
+  },
+  {
+   "word": "passo",
+   "start": 41.928,
+   "end": 42.148,
    "clip": "cta"
   },
   {
    "word": "completo",
-   "start": 42.073,
-   "end": 42.473,
+   "start": 42.148,
+   "end": 42.608,
    "clip": "cta"
   },
   {
    "word": "está",
-   "start": 42.473,
-   "end": 42.793,
+   "start": 42.608,
+   "end": 42.948,
    "clip": "cta"
   },
   {
    "word": "no",
-   "start": 42.793,
-   "end": 42.993,
+   "start": 42.948,
+   "end": 43.108,
    "clip": "cta"
   },
   {
    "word": "site",
-   "start": 42.993,
-   "end": 43.273,
+   "start": 43.108,
+   "end": 43.368,
    "clip": "cta"
   },
   {
    "word": "printeratlas.com.",
-   "start": 43.273,
-   "end": 43.993,
+   "start": 43.368,
+   "end": 44.188,
    "clip": "cta"
   }
  ],
- "clicks": [
-  14.752,
-  25.545,
-  28.145
- ],
+ "clicks": [],
  "whooshes": [
   0.02,
-  3.32,
-  11.112,
-  18.745,
-  24.205,
-  30.563,
-  41.623
+  5.18,
+  12.301,
+  18.292,
+  26.1,
+  33.072,
+  41.328
  ],
  "audioFile": "audio/short-elgin-i8.m4a"
 }

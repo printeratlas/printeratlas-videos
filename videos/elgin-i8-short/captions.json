@@ -1,9 +1,9 @@
 {
- "01_abertura.mp3": "Sua Elgin i8 não imprime no Windows 11? Em menos de um minuto, você instala o driver certo.",
- "02_passo1.mp3": "Primeiro, um aviso: não use o driver da i9. A i8 tem um pacote só dela, na versão 7.1.7.",
- "03_passo2.mp3": "Entre na página da i8 no PrinterAtlas e clique em Baixar driver Windows. Salve o pacote oficial no computador.",
- "04_passo3.mp3": "Extraia o arquivo compactado por completo. Não execute o instalador de dentro dele.",
- "05_passo4.mp3": "Clique com o botão direito no instalador e escolha Executar como administrador. Siga o assistente.",
- "06_passo5.mp3": "Escolha a conexão USB. Ligue a i8 e conecte o cabo direto no computador, sem hub. Depois, faça uma página de teste em Impressoras e scanners.",
- "09_fechamento.mp3": "Funcionou? O guia completo está no site printeratlas.com."
+ "01_abertura.mp3": "Sua Elgin i8 não imprime no Windows? Veja como instalar o driver certo.",
+ "02_baixar.mp3": "Baixe o driver da i8, versão 7.1.7, na página do PrinterAtlas. Não use o da i9.",
+ "03_instalar.mp3": "Extraia o ZIP, execute como administrador e avance até o fim, com a caixinha do configurador marcada.",
+ "04_config.mp3": "Na configuração, deixe o Windows 10, mesmo no 11, e USB. Marque ELGIN i8, que vem desmarcada.",
+ "05_porta.mp3": "Ligue a i8, conecte o cabo direto no computador e confira a porta USB. Depois, clique em instalar.",
+ "06_teste.mp3": "Pronto: imprima uma página de teste em Impressoras e scanners. Não imprimiu? Faça o autoteste, segurando o botão de avanço ao ligar.",
+ "09_fechamento.mp3": "O passo a passo completo está no site printeratlas.com."
 }

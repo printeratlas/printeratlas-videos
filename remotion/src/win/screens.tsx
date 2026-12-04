@@ -234,6 +234,7 @@ export const PowerAdvanced: React.FC<{expandAt?: T; setAt?: T; w?: number; h?: n
 
 /* ======================================== Propriedades da impressora (Portas / Geral) */
 export const PRINTER_NAME = 'Impressora do caixa';
+const PRINTER_NAME_DEFAULT = PRINTER_NAME;
 export type PortRow = {port: string; desc: string; printer?: string};
 export const PORTS_DEFAULT: PortRow[] = [
   {port: 'LPT1:', desc: 'Porta de impressora'},
@@ -255,9 +256,12 @@ export const PrinterProps: React.FC<{
   testAt?: T;
   hiRows?: {port: string; at: T}[];
   ports?: PortRow[];
+  /** nome da impressora (padrão: PRINTER_NAME) */
+  name?: string;
   w?: number;
   h?: number;
-}> = ({from = 'USB001', to, switchAt, applyAt, geralAt, testAt, hiRows = [], ports = PORTS_DEFAULT, w = 960, h = 720}) => {
+}> = ({from = 'USB001', to, switchAt, applyAt, geralAt, testAt, hiRows = [], ports = PORTS_DEFAULT, name, w = 960, h = 720}) => {
+  const PRINTER_NAME = name ?? PRINTER_NAME_DEFAULT;
   const {on, since} = useT();
   const geral = geralAt !== undefined && on(geralAt);
   const cur = to && switchAt !== undefined && on(switchAt) ? to : from;
@@ -535,10 +539,15 @@ export const SettingsPrinters: React.FC<{
   propsHiAt?: T;
   serverHiAt?: T;
   extraOld?: boolean;
+  /** nome da impressora (padrão: PRINTER_NAME) */
+  name?: string;
+  /** destaque em "Imprimir uma página de teste" */
+  testHiAt?: T;
   w?: number;
   h?: number;
-}> = ({printerAt, removeHiAt, propsHiAt, serverHiAt, extraOld, w = 1000, h = 700}) => {
+}> = ({printerAt, removeHiAt, propsHiAt, serverHiAt, extraOld, name = PRINTER_NAME, testHiAt, w = 1000, h = 700}) => {
   const {on} = useT();
+  const PRINTER_NAME_ = name;
   const printer = printerAt !== undefined && on(printerAt);
   const nav = ['Início', 'Sistema', 'Bluetooth e dispositivos', 'Rede e Internet', 'Personalização', 'Aplicativos', 'Contas', 'Hora e idioma', 'Windows Update'];
   const Card: React.FC<{label: string; sub?: string; hi?: boolean; icon?: IcoKind; right?: string}> = ({label, sub, hi, icon, right}) => (
@@ -580,7 +589,7 @@ export const SettingsPrinters: React.FC<{
             {printer ? (
               <>
                 <span style={{color: W.muted, fontWeight: 400}}>Impressoras e scanners › </span>
-                <span style={{fontSize: 26}}>{PRINTER_NAME}</span>
+                <span style={{fontSize: 26}}>{PRINTER_NAME_}</span>
               </>
             ) : (
               'Impressoras e scanners'
@@ -588,8 +597,8 @@ export const SettingsPrinters: React.FC<{
           </div>
           {!printer ? (
             <>
-              <Card label={PRINTER_NAME} icon="printer" right="›" hi={removeHiAt !== undefined && on(removeHiAt) && false} />
-              {extraOld && <Card label={`${PRINTER_NAME} (Cópia 1)`} sub="Offline" icon="printer" right="Remover" hi={removeHiAt !== undefined && on(removeHiAt)} />}
+              <Card label={PRINTER_NAME_} icon="printer" right="›" hi={removeHiAt !== undefined && on(removeHiAt) && false} />
+              {extraOld && <Card label={`${PRINTER_NAME_} (Cópia 1)`} sub="Offline" icon="printer" right="Remover" hi={removeHiAt !== undefined && on(removeHiAt)} />}
               <Card label="Microsoft Print to PDF" icon="printer" right="›" />
               <div style={{fontSize: 22, fontWeight: 700, margin: '20px 0 10px'}}>Configurações relacionadas</div>
               <Card label="Propriedades do servidor de impressão" right="↗" hi={serverHiAt !== undefined && on(serverHiAt)} />
@@ -597,7 +606,7 @@ export const SettingsPrinters: React.FC<{
           ) : (
             <>
               <div style={{fontSize: 22, fontWeight: 700, margin: '4px 0 10px'}}>Configurações da impressora</div>
-              <Card label="Imprimir uma página de teste" />
+              <Card label="Imprimir uma página de teste" hi={testHiAt !== undefined && on(testHiAt)} />
               <Card label="Executar a solução de problemas" />
               <Card label="Propriedades da impressora" right="↗" hi={propsHiAt !== undefined && on(propsHiAt)} />
               <Card label="Preferências de impressão" right="↗" />
