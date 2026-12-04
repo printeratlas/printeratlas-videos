@@ -1,5 +1,5 @@
 [01_abertura.mp3]
-Sua Eujim i oito não imprime no Windows? Veja como instalar o drá-iver certo.
+Sua Eujim i oito não imprime no uíndols? Veja como instalar o drá-iver certo.
 
 [02_baixar.mp3]
 Baixe o drá-iver da i oito, versão sete ponto um ponto sete, na página do Printer Atlas. Não use o da i nove.
@@ -8,7 +8,7 @@ Baixe o drá-iver da i oito, versão sete ponto um ponto sete, na página do Pri
 Extraia o zip, execute como administrador e avance até o fim, com a caixinha do configurador marcada.
 
 [04_config.mp3]
-Na configuração, deixe o Windows dez, mesmo no onze, e USB. Marque Eujim i oito, que vem desmarcada.
+Na configuração, deixe o uíndols dez, mesmo no onze, e USB. Marque Eujim i oito, que vem desmarcada.
 
 [05_porta.mp3]
 Ligue a i oito, conecte o cabo direto no computador e confira a porta USB. Depois, clique em instalar.
