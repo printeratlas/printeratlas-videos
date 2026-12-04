@@ -23,7 +23,8 @@ videos/<slug>/              UMA pasta por vídeo
   public/screens/*.png      telas reais (site e instalador)
 .github/workflows/render.yml  render automático
 docs/                       processo (PROCESSO.md), pronúncia, licenças, prompt para o Codex
-colab/                      notebook que gera a voz (Qwen3-TTS)
+colab/                      notebook que gera a voz (Qwen3-TTS) no Colab
+kaggle/                     o mesmo notebook para o Kaggle (GPU grátis, ~30 h/semana) + modelo do kernel-metadata
 ```
 
 Vídeos hoje: `usb-nao-reconhece` (longo) e `usb-nao-reconhece-short`, os dois com a voz Qwen3-TTS (v2, o padrão atual); `elgin-i9` (longo 16:9), `elgin-i9-short`, `epson-tm-t20-short` e `elgin-i8-short`, com a voz do painel anterior, e `elgin-l42-pro-full-short`, com o Qwen3-TTS e a referência antiga (v1).
@@ -82,7 +83,9 @@ O notebook [`colab/voz_qwen3_tts.ipynb`](colab/voz_qwen3_tts.ipynb) reproduz o p
 
 Resumo: [`docs/PROCESSO.md`](docs/PROCESSO.md) (passo a passo, checklist antes de publicar, o que foi rejeitado, incluindo o teste do dots.tts) e [`docs/pronuncia.md`](docs/pronuncia.md) (como escrever o texto falado).
 
-> 🔒 O áudio de referência (a voz) **nunca** entra neste repositório. Ele fica no **Google Drive privado** do Aleksey, na pasta `printeratlas-voz` (`referencia_aleksey_v2_trecho.wav` + `.txt`), e o notebook lê de lá. O notebook é salvo sem saídas; não salve cópias com saídas aqui.
+**Alternativa: Kaggle.** Se o Colab estiver sem GPU, use [`kaggle/voz_qwen3_tts_kaggle.ipynb`](kaggle/voz_qwen3_tts_kaggle.ipynb) (mesmo processo, ~30 h de GPU grátis por semana; como rodar em [`docs/PROCESSO.md`](docs/PROCESSO.md), seção 3.4). A referência fica num dataset **privado** do Kaggle (`printeratlas-voz`).
+
+> 🔒 O áudio de referência (a voz) **nunca** entra neste repositório. Ele fica no **Google Drive privado** do Aleksey, na pasta `printeratlas-voz` (`referencia_aleksey_v2_trecho.wav` + `.txt`), e o notebook lê de lá. No Kaggle, ele fica no dataset **privado** `printeratlas-voz` (nunca público). O notebook é salvo sem saídas; não salve cópias com saídas aqui.
 
 ## Regras
 
