@@ -13,6 +13,7 @@
 | palavra | texto falado | motivo |
 |---|---|---|
 | driver / drivers | **drá-iver / drá-ivers** | deve soar "Drá-i-ver": três sílabas, á aberto e tônico. Sem a grafia sai "draiver". Também testamos dráiver, drá iver, drá-i-ver, dráever e drá-i-vêr: "drá-iver" deu o á mais longo e aberto e manteve o "ver" no fim (drá-i-ver e drá-i-vêr viraram "dráivi"). |
+| notebook / notebooks (só no longo, 1:15 e 2:38) | **nôutibuk / nôutibukes** | sem a grafia saía "noubuk" (sumia o "ti"); com "nôutibuks" soava português de Portugal. Escolhidas pelo Aleksey (03/12/2026) |
 
 ## Siglas e números (só a forma falada, a legenda não muda)
 
