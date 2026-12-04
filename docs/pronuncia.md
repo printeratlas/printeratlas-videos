@@ -16,10 +16,24 @@ Este é o **único** guia de pronúncia do repositório (ele juntou o antigo `pr
 | legenda | texto falado | motivo |
 |---|---|---|
 | driver / drivers | **drá-iver / drá-ivers** | deve soar "Drá-i-ver": três sílabas, á aberto e tônico. Sem a grafia sai "draiver". Testamos também dráiver, drá iver, drá-i-ver, dráever e drá-i-vêr: "drá-iver" deu o á mais longo e aberto e manteve o "ver" no fim (drá-i-ver e drá-i-vêr viraram "dráivi") |
-| notebook / notebooks (só no longo, 1:15 e 2:38) | **nôutibuk / nôutibukes** | sem a grafia saía "noubuk" (sumia o "ti"); com "nôutibuks" soava português de Portugal. Escolhidas pelo Aleksey (03/12/2026) |
+| notebook / notebooks | **nôutibúqui / nôutibúquis** | 04/12/2026: com "nôutibuk" o Aleksey ainda ouviu sotaque de Portugal (K final engolido). "nôutibúqui" (vogal final explícita) deu oclusão do K (~110 ms) seguida de vogal final (~110 ms) em 6 sementes; "nôutibúque" saiu com vogal final mais curta (60–90 ms). Antes: "noubuk" sem grafia; "nôutibuks" = Portugal |
+| megas | **mégas** | 04/12/2026: "megas" soava Portugal (é fechado/átonas reduzidas). Só na frase em que aparece |
 | Painel de Controle (só no longo, 2:24) | **Painel de Contrôle** | o "o" de "Controle" saía fechado ou puxado para Portugal. O `narracao-fish.txt` guarda "Controle"; o acento é só dica na hora de gerar |
-| hub | **râb** | **só nos pedaços em que a tomada engolia o "hub"** (aconteceu num pedaço da seção de energia do longo). Nos demais, "hub" normal |
+| hub | **râbi** (antes "râb") | **só nos pedaços em que a tomada engolia o "hub"** (aconteceu num pedaço da seção de energia do longo). Nos demais, "hub" normal |
 | USB | **USB** (normal) | com a referência v2 sai certo. A grafia **ú ésse bê** é o plano B (era necessária com a referência v1): use só se alguém ouvir "usb" errado |
+
+## Evitar sotaque de Portugal (04/12/2026)
+
+O português europeu (PE) **reduz ou engole as vogais átonas** e os finais de palavra ("dente" ≈ "dent", "menino" ≈ "mnino"), chia o S antes de consoante e no fim ("mesmo" ≈ "mejmo", "pastos" ≈ "paxtux") e tolera consoante no fim da sílaba ("notebook" com K mudo). O português brasileiro (PB) mantém **todas as vogais plenas**, abre a tônica ("pórta", "mégas"), põe um **"i" de apoio** depois de consoante final ou de encontro que não forma grupo ("ab**i**surdo", "notebook" = "nôutibúqui", "hub" = "râbi"), troca "-e" final por "i" e "-o" final por "u" e usa S sibilante.
+
+Regras para o texto falado (só na palavra que o Aleksey ouvir errado, nunca em massa):
+1. **Estrangeirismo terminado em consoante** (book, hub, ping, zip, like…): escreva a vogal de apoio no fim: `nôutibúqui`, `râbi`. Sem isso o modelo tende a cortar a consoante, que é o traço de PE mais audível.
+2. **Vogal tônica que deve ser aberta** e sai fechada: acento agudo (`mégas`, `pórta`, `resólve`).
+3. **"e" átono entre consoantes** que some: confira a palavra no Whisper e na energia; se encurtar, gere mais sementes antes de mexer na grafia.
+4. Conferir: Whisper (palavra certa) **e** a medida do fim da palavra (`parselmouth`): oclusão curta (80–150 ms) seguida de trecho vozeado (≥ 80 ms) = consoante + vogal final presentes.
+5. Sempre mandar a frase corrigida para o Aleksey ouvir antes de publicar.
+
+Fontes: Instituto Camões, "A Pronúncia do Português Europeu"; Wikipédia, "Fonologia da língua portuguesa"; linguagem.pt, "Diferenças entre o PE e o PB".
 
 ## Siglas e números (só a forma falada, a legenda não muda)
 

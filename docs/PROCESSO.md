@@ -46,7 +46,7 @@ Texto falado do primeiro trecho.
 Texto falado do segundo trecho.
 ```
 
-Regra de ouro: **texto normal por padrão**. Só troque a grafia de uma palavra quando alguém **ouvir** um erro (tabela em [`pronuncia.md`](pronuncia.md): `drá-iver`, `nôutibuk`/`nôutibukes`, `Contrôle`, `râb`, siglas e números por extenso). Nada de acentuar o texto todo: isso já foi testado e piorou.
+Regra de ouro: **texto normal por padrão**. Só troque a grafia de uma palavra quando alguém **ouvir** um erro (tabela em [`pronuncia.md`](pronuncia.md): `drá-iver`, `nôutibúqui`/`nôutibúquis`, `Contrôle`, `râb`, siglas e números por extenso). Nada de acentuar o texto todo: isso já foi testado e piorou.
 
 ## 3. A voz: referência, modelo e geração
 
@@ -137,7 +137,7 @@ O notebook faz isso na etapa 9. A regra, nesta ordem:
 ## 5. Regravar só as frases ruins (e emendar)
 
 - Regrave **apenas** a frase com problema, com **sementes novas** (etapa 11). Nunca a voz toda. Nunca troque a grafia do texto inteiro.
-- Se a palavra é o problema, teste **uma** grafia só naquele pedaço. Foi assim: *driver* → `drá-iver` (testamos dráiver, drá iver, drá-i-ver, dráever, drá-i-vêr; `drá-iver` deu o "á" mais longo/aberto e manteve o "ver" no fim), *notebook(s)* → `nôutibuk`/`nôutibukes`, *Painel de Controle* → `Contrôle`, *hub* → `râb` (só onde a tomada engolia o "hub").
+- Se a palavra é o problema, teste **uma** grafia só naquele pedaço. Foi assim: *driver* → `drá-iver` (testamos dráiver, drá iver, drá-i-ver, dráever, drá-i-vêr; `drá-iver` deu o "á" mais longo/aberto e manteve o "ver" no fim), *notebook(s)* → `nôutibúqui`/`nôutibúquis`, *Painel de Controle* → `Contrôle`, *hub* → `râb` (só onde a tomada engolia o "hub").
 - Para trocar uma frase **dentro de um MP3 que já existe** (os outros pedaços continuam idênticos), use a **etapa 13** (`emendar`): corta no ponto de menor energia dentro do silêncio entre frases, encaixa a tomada nova **com o mesmo volume** da frase que sai e o resto fica igual. Foi assim que o longo v2 ganhou *notebook*, *Painel de Controle* e *notebooks*, e o Short ganhou só *"Driver não resolve isso."*.
 - Os pedaços de um mesmo trecho são separados por **0,25 s de zeros exatos**.
 
