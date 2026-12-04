@@ -1,618 +1,623 @@
 {
  "01_abertura.mp3": {
-  "duration": 6.535,
+  "duration": 6.589,
   "whisper": "Impressora USB não é reconhecida no Windows. Faça este teste antes de reinstalar o driver.",
   "words": [
    {
     "word": "Impressora",
-    "start": 0.78,
-    "end": 1.34
+    "start": 0,
+    "end": 0.9
    },
    {
     "word": "USB",
-    "start": 1.34,
-    "end": 1.9
+    "start": 0.9,
+    "end": 1.48
    },
    {
     "word": "não",
-    "start": 1.9,
-    "end": 2.2
+    "start": 1.48,
+    "end": 1.86
    },
    {
     "word": "é",
-    "start": 2.2,
-    "end": 2.44
+    "start": 1.86,
+    "end": 2.06
    },
    {
     "word": "reconhecida",
-    "start": 2.44,
-    "end": 2.82
+    "start": 2.06,
+    "end": 2.5
    },
    {
     "word": "no",
-    "start": 2.82,
-    "end": 2.98
+    "start": 2.5,
+    "end": 2.66
    },
    {
     "word": "Windows?",
-    "start": 2.98,
-    "end": 3.4
+    "start": 2.66,
+    "end": 3.12
    },
    {
     "word": "Faça",
-    "start": 4.34,
-    "end": 4.58
+    "start": 3.76,
+    "end": 4.04
    },
    {
     "word": "este",
-    "start": 4.58,
-    "end": 4.78
+    "start": 4.04,
+    "end": 4.26
    },
    {
     "word": "teste",
-    "start": 4.78,
-    "end": 5.02
+    "start": 4.26,
+    "end": 4.72
    },
    {
     "word": "antes",
-    "start": 5.02,
-    "end": 5.3
+    "start": 4.72,
+    "end": 5.16
    },
    {
     "word": "de",
-    "start": 5.3,
-    "end": 5.48
+    "start": 5.16,
+    "end": 5.32
    },
    {
     "word": "reinstalar",
-    "start": 5.48,
-    "end": 5.94
+    "start": 5.32,
+    "end": 5.88
    },
    {
     "word": "o",
-    "start": 5.94,
-    "end": 6.06
+    "start": 5.88,
+    "end": 6.04
    },
    {
     "word": "driver.",
-    "start": 6.06,
-    "end": 6.38
+    "start": 6.04,
+    "end": 6.4
    }
   ]
  },
  "02_teste.mp3": {
-  "duration": 6.435,
+  "duration": 6.179,
   "whisper": "Abra o gerenciador de dispositivos, desconecte o cabo e conecte de novo. Veja o que muda.",
   "words": [
    {
     "word": "Abra",
     "start": 0,
-    "end": 0.6
+    "end": 0.5
    },
    {
     "word": "o",
-    "start": 0.6,
-    "end": 0.7
+    "start": 0.5,
+    "end": 0.66
    },
    {
     "word": "Gerenciador",
-    "start": 0.7,
-    "end": 1.2
+    "start": 0.66,
+    "end": 1.22
    },
    {
     "word": "de",
-    "start": 1.2,
-    "end": 1.46
+    "start": 1.22,
+    "end": 1.44
    },
    {
     "word": "Dispositivos,",
-    "start": 1.46,
-    "end": 2.3
+    "start": 1.44,
+    "end": 2.22
    },
    {
     "word": "desconecte",
-    "start": 2.72,
-    "end": 3.2
+    "start": 2.66,
+    "end": 3.16
    },
    {
     "word": "o",
-    "start": 3.2,
-    "end": 3.38
+    "start": 3.16,
+    "end": 3.32
    },
    {
     "word": "cabo",
-    "start": 3.38,
+    "start": 3.32,
+    "end": 3.52
+   },
+   {
+    "word": "e",
+    "start": 3.52,
+    "end": 3.82
+   },
+   {
+    "word": "conecte",
+    "start": 3.82,
+    "end": 4.26
+   },
+   {
+    "word": "de",
+    "start": 4.26,
+    "end": 4.4
+   },
+   {
+    "word": "novo.",
+    "start": 4.4,
+    "end": 4.82
+   },
+   {
+    "word": "Veja",
+    "start": 5.18,
+    "end": 5.46
+   },
+   {
+    "word": "o",
+    "start": 5.46,
+    "end": 5.58
+   },
+   {
+    "word": "que",
+    "start": 5.58,
+    "end": 5.8
+   },
+   {
+    "word": "muda.",
+    "start": 5.8,
+    "end": 6.18
+   }
+  ]
+ },
+ "03_nada.mp3": {
+  "duration": 5.774,
+  "whisper": "Se nada muda, é físico. Fonte ligada, outro cabo e uma porta de trás, sem hub.",
+  "words": [
+   {
+    "word": "Se",
+    "start": 0,
+    "end": 0.28
+   },
+   {
+    "word": "nada",
+    "start": 0.28,
+    "end": 0.52
+   },
+   {
+    "word": "muda,",
+    "start": 0.52,
+    "end": 1.0
+   },
+   {
+    "word": "é",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "word": "físico:",
+    "start": 1.22,
+    "end": 1.74
+   },
+   {
+    "word": "fonte",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "word": "ligada,",
+    "start": 2.16,
+    "end": 2.72
+   },
+   {
+    "word": "outro",
+    "start": 3.06,
+    "end": 3.24
+   },
+   {
+    "word": "cabo",
+    "start": 3.24,
     "end": 3.6
    },
    {
     "word": "e",
     "start": 3.6,
-    "end": 3.88
-   },
-   {
-    "word": "conecte",
-    "start": 3.88,
-    "end": 4.3
-   },
-   {
-    "word": "de",
-    "start": 4.3,
-    "end": 4.48
-   },
-   {
-    "word": "novo.",
-    "start": 4.48,
-    "end": 4.96
-   },
-   {
-    "word": "Veja",
-    "start": 5.56,
-    "end": 5.76
-   },
-   {
-    "word": "o",
-    "start": 5.76,
-    "end": 5.86
-   },
-   {
-    "word": "que",
-    "start": 5.86,
-    "end": 6.06
-   },
-   {
-    "word": "muda.",
-    "start": 6.06,
-    "end": 6.34
-   }
-  ]
- },
- "03_nada.mp3": {
-  "duration": 5.713,
-  "whisper": "Se nada muda, é físico, fonte ligada, outro cabo e uma porta de trás sem hub.",
-  "words": [
-   {
-    "word": "Se",
-    "start": 0,
-    "end": 0.66
-   },
-   {
-    "word": "nada",
-    "start": 0.66,
-    "end": 0.9
-   },
-   {
-    "word": "muda,",
-    "start": 0.9,
-    "end": 1.36
-   },
-   {
-    "word": "é",
-    "start": 1.58,
-    "end": 1.66
-   },
-   {
-    "word": "físico:",
-    "start": 1.62,
-    "end": 2.2
-   },
-   {
-    "word": "fonte",
-    "start": 2.4,
-    "end": 2.66
-   },
-   {
-    "word": "ligada,",
-    "start": 2.66,
-    "end": 3.2
-   },
-   {
-    "word": "outro",
-    "start": 3.46,
-    "end": 3.66
-   },
-   {
-    "word": "cabo",
-    "start": 3.66,
-    "end": 3.92
-   },
-   {
-    "word": "e",
-    "start": 3.92,
-    "end": 4.18
+    "end": 3.96
    },
    {
     "word": "uma",
-    "start": 4.18,
-    "end": 4.38
+    "start": 3.96,
+    "end": 4.18
    },
    {
     "word": "porta",
-    "start": 4.38,
-    "end": 4.6
+    "start": 4.18,
+    "end": 4.46
    },
    {
     "word": "de",
-    "start": 4.6,
-    "end": 4.82
+    "start": 4.46,
+    "end": 4.7
    },
    {
     "word": "trás,",
-    "start": 4.82,
-    "end": 5.06
+    "start": 4.7,
+    "end": 4.94
    },
    {
     "word": "sem",
-    "start": 5.06,
-    "end": 5.42
+    "start": 5.26,
+    "end": 5.4
    },
    {
     "word": "hub.",
-    "start": 5.42,
-    "end": 5.68
+    "start": 5.4,
+    "end": 5.64
    }
   ]
  },
  "04_desconhecido.mp3": {
-  "duration": 8.334,
-  "whisper": "Se aparece dispositivo USB desconhecido, desligue tudo, ligue a impressora e só depois o cabo. Driver não resolve isso.",
+  "duration": 8.017,
+  "whisper": "Se aparece dispositivo USB desconhecido, desligue tudo. Ligue a impressora e só depois o cabo. Driver não resolve isso.",
   "words": [
    {
     "word": "Se",
     "start": 0,
-    "end": 0.58
+    "end": 0.3
    },
    {
     "word": "aparece",
-    "start": 0.58,
-    "end": 0.92
+    "start": 0.3,
+    "end": 0.82
    },
    {
     "word": "Dispositivo",
-    "start": 0.92,
-    "end": 1.84
+    "start": 0.82,
+    "end": 1.5
    },
    {
     "word": "USB",
-    "start": 1.84,
-    "end": 2.48
+    "start": 1.5,
+    "end": 1.82
    },
    {
     "word": "desconhecido,",
-    "start": 2.48,
-    "end": 3.28
+    "start": 1.82,
+    "end": 2.68
    },
    {
     "word": "desligue",
-    "start": 3.58,
-    "end": 3.86
+    "start": 3.02,
+    "end": 3.26
    },
    {
     "word": "tudo,",
-    "start": 3.86,
-    "end": 4.26
+    "start": 3.26,
+    "end": 3.76
    },
    {
     "word": "ligue",
-    "start": 4.44,
-    "end": 4.7
+    "start": 4.1,
+    "end": 4.3
    },
    {
     "word": "a",
-    "start": 4.7,
-    "end": 4.82
+    "start": 4.3,
+    "end": 4.46
    },
    {
     "word": "impressora",
-    "start": 4.82,
-    "end": 5.32
+    "start": 4.46,
+    "end": 4.96
    },
    {
     "word": "e",
-    "start": 5.32,
-    "end": 5.5
+    "start": 4.96,
+    "end": 5.22
    },
    {
     "word": "só",
-    "start": 5.5,
-    "end": 5.66
+    "start": 5.22,
+    "end": 5.36
    },
    {
     "word": "depois",
-    "start": 5.66,
-    "end": 5.94
+    "start": 5.36,
+    "end": 5.64
    },
    {
     "word": "o",
-    "start": 5.94,
-    "end": 6.16
+    "start": 5.64,
+    "end": 5.86
    },
    {
     "word": "cabo.",
-    "start": 6.16,
-    "end": 6.42
+    "start": 5.86,
+    "end": 6.1
    },
    {
     "word": "Driver",
-    "start": 7.04,
-    "end": 7.32
+    "start": 6.46,
+    "end": 6.94
    },
    {
     "word": "não",
-    "start": 7.32,
-    "end": 7.54
+    "start": 6.94,
+    "end": 7.3
    },
    {
     "word": "resolve",
-    "start": 7.54,
-    "end": 7.92
+    "start": 7.3,
+    "end": 7.66
    },
    {
     "word": "isso.",
-    "start": 7.92,
-    "end": 8.22
+    "start": 7.66,
+    "end": 8.02
    }
   ]
  },
  "05_porta.mp3": {
-  "duration": 9.58,
-  "whisper": "Se ela aparece, mas não imprime, abra propriedades da impressora, aba portas e marque a porta USB certa. Depois reinicie os pullers de impressão.",
+  "duration": 9.121,
+  "whisper": "Se ela aparece, mas não imprime, abra as propriedades da impressora, aba portas e marque a porta USB certa. Depois reinicie os pullers de impressão.",
   "words": [
    {
     "word": "Se",
     "start": 0,
-    "end": 0.62
+    "end": 0.26
    },
    {
     "word": "ela",
-    "start": 0.62,
-    "end": 0.86
+    "start": 0.26,
+    "end": 0.5
    },
    {
     "word": "aparece,",
-    "start": 0.86,
-    "end": 1.3
+    "start": 0.5,
+    "end": 0.94
    },
    {
     "word": "mas",
-    "start": 1.48,
-    "end": 1.56
+    "start": 1.2,
+    "end": 1.3
    },
    {
     "word": "não",
-    "start": 1.52,
-    "end": 1.78
+    "start": 1.3,
+    "end": 1.56
    },
    {
     "word": "imprime,",
-    "start": 1.78,
-    "end": 2.14
+    "start": 1.56,
+    "end": 1.98
    },
    {
     "word": "abra",
+    "start": 2.2,
+    "end": 2.34
+   },
+   {
+    "word": "as",
     "start": 2.34,
-    "end": 2.46
+    "end": 2.5
    },
    {
     "word": "Propriedades",
-    "start": 2.46,
-    "end": 3.1
+    "start": 2.5,
+    "end": 3.0
    },
    {
     "word": "da",
-    "start": 3.1,
-    "end": 3.3
+    "start": 3.0,
+    "end": 3.22
    },
    {
     "word": "impressora,",
-    "start": 3.3,
-    "end": 3.76
+    "start": 3.22,
+    "end": 3.72
    },
    {
     "word": "aba",
-    "start": 4.16,
-    "end": 4.24
+    "start": 4.18,
+    "end": 4.26
    },
    {
     "word": "Portas,",
-    "start": 4.16,
-    "end": 4.76
+    "start": 4.26,
+    "end": 4.9
    },
    {
     "word": "e",
-    "start": 4.76,
-    "end": 4.98
+    "start": 4.9,
+    "end": 5.14
    },
    {
     "word": "marque",
-    "start": 4.98,
-    "end": 5.18
+    "start": 5.14,
+    "end": 5.4
    },
    {
     "word": "a",
-    "start": 5.18,
-    "end": 5.38
-   },
-   {
-    "word": "porta",
-    "start": 5.38,
+    "start": 5.4,
     "end": 5.6
    },
    {
-    "word": "USB",
+    "word": "porta",
     "start": 5.6,
-    "end": 6.12
+    "end": 5.76
+   },
+   {
+    "word": "USB",
+    "start": 5.76,
+    "end": 6.08
    },
    {
     "word": "certa.",
-    "start": 6.12,
-    "end": 6.62
+    "start": 6.08,
+    "end": 6.52
    },
    {
     "word": "Depois,",
-    "start": 7.56,
-    "end": 7.86
+    "start": 7.14,
+    "end": 7.42
    },
    {
     "word": "reinicie",
-    "start": 7.86,
-    "end": 8.4
+    "start": 7.42,
+    "end": 7.9
    },
    {
     "word": "o",
-    "start": 8.4,
-    "end": 8.62
+    "start": 7.9,
+    "end": 8.06
    },
    {
     "word": "Spooler",
-    "start": 8.62,
-    "end": 8.92
+    "start": 8.06,
+    "end": 8.42
    },
    {
     "word": "de",
-    "start": 8.92,
-    "end": 9.14
+    "start": 8.42,
+    "end": 8.64
    },
    {
     "word": "impressão.",
-    "start": 9.14,
-    "end": 9.56
+    "start": 8.64,
+    "end": 9.08
    }
   ]
  },
  "06_energia.mp3": {
-  "duration": 5.159,
+  "duration": 4.636,
   "whisper": "E se ela some depois de um tempo parada, desative a economia de energia do USB.",
   "words": [
    {
     "word": "E",
     "start": 0,
-    "end": 0.14
+    "end": 0.4
    },
    {
     "word": "se",
-    "start": 0.14,
-    "end": 0.38
+    "start": 0.4,
+    "end": 0.6
    },
    {
     "word": "ela",
-    "start": 0.38,
-    "end": 0.66
+    "start": 0.6,
+    "end": 0.82
    },
    {
     "word": "some",
-    "start": 0.66,
-    "end": 0.88
+    "start": 0.82,
+    "end": 1.0
    },
    {
     "word": "depois",
-    "start": 0.88,
-    "end": 1.26
+    "start": 1.0,
+    "end": 1.32
    },
    {
     "word": "de",
-    "start": 1.26,
-    "end": 1.36
+    "start": 1.32,
+    "end": 1.42
    },
    {
     "word": "um",
-    "start": 1.36,
-    "end": 1.48
+    "start": 1.42,
+    "end": 1.54
    },
    {
     "word": "tempo",
-    "start": 1.48,
-    "end": 1.72
+    "start": 1.54,
+    "end": 1.74
    },
    {
     "word": "parada,",
-    "start": 1.72,
-    "end": 2.5
+    "start": 1.74,
+    "end": 2.32
    },
    {
     "word": "desative",
-    "start": 2.9,
-    "end": 3.2
+    "start": 2.6,
+    "end": 2.86
    },
    {
     "word": "a",
-    "start": 3.2,
-    "end": 3.28
+    "start": 2.86,
+    "end": 2.98
    },
    {
     "word": "economia",
-    "start": 3.26,
-    "end": 3.72
+    "start": 2.98,
+    "end": 3.48
    },
    {
     "word": "de",
-    "start": 3.72,
-    "end": 3.84
+    "start": 3.48,
+    "end": 3.64
    },
    {
     "word": "energia",
-    "start": 3.84,
-    "end": 4.16
+    "start": 3.64,
+    "end": 4.0
    },
    {
     "word": "do",
-    "start": 4.16,
-    "end": 4.4
+    "start": 4.0,
+    "end": 4.18
    },
    {
     "word": "USB.",
-    "start": 4.4,
-    "end": 4.96
+    "start": 4.18,
+    "end": 4.54
    }
   ]
  },
  "09_fechamento.mp3": {
-  "duration": 3.335,
-  "whisper": "O passo a passo completo está no site printeratlas .com",
+  "duration": 3.768,
+  "whisper": "O passo a passo completo está no site printeratlas .com.",
   "words": [
    {
     "word": "O",
     "start": 0,
-    "end": 0.26
+    "end": 0.54
    },
    {
     "word": "passo",
-    "start": 0.26,
-    "end": 0.46
+    "start": 0.54,
+    "end": 0.8
    },
    {
     "word": "a",
-    "start": 0.46,
-    "end": 0.58
+    "start": 0.8,
+    "end": 0.98
    },
    {
     "word": "passo",
-    "start": 0.58,
-    "end": 0.78
+    "start": 0.98,
+    "end": 1.24
    },
    {
     "word": "completo",
-    "start": 0.78,
-    "end": 1.2
+    "start": 1.24,
+    "end": 1.68
    },
    {
     "word": "está",
-    "start": 1.2,
-    "end": 1.42
+    "start": 1.68,
+    "end": 1.94
    },
    {
     "word": "no",
-    "start": 1.42,
-    "end": 1.56
+    "start": 1.94,
+    "end": 2.1
    },
    {
     "word": "site",
-    "start": 1.56,
-    "end": 1.84
+    "start": 2.1,
+    "end": 2.4
    },
    {
     "word": "printeratlas.com.",
-    "start": 1.84,
-    "end": 2.76
+    "start": 2.4,
+    "end": 3.14
    }
   ]
  }

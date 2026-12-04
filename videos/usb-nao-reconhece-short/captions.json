@@ -3,7 +3,7 @@
  "02_teste.mp3": "Abra o Gerenciador de Dispositivos, desconecte o cabo e conecte de novo. Veja o que muda.",
  "03_nada.mp3": "Se nada muda, é físico: fonte ligada, outro cabo e uma porta de trás, sem hub.",
  "04_desconhecido.mp3": "Se aparece Dispositivo USB desconhecido, desligue tudo, ligue a impressora e só depois o cabo. Driver não resolve isso.",
- "05_porta.mp3": "Se ela aparece, mas não imprime, abra Propriedades da impressora, aba Portas, e marque a porta USB certa. Depois, reinicie o Spooler de impressão.",
+ "05_porta.mp3": "Se ela aparece, mas não imprime, abra as Propriedades da impressora, aba Portas, e marque a porta USB certa. Depois, reinicie o Spooler de impressão.",
  "06_energia.mp3": "E se ela some depois de um tempo parada, desative a economia de energia do USB.",
  "09_fechamento.mp3": "O passo a passo completo está no site printeratlas.com."
 }
