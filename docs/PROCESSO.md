@@ -76,7 +76,9 @@ Regra de ouro: **texto normal por padrão**. Só troque a grafia de uma palavra 
 | GPU T4 (Colab) | `float16` + atenção `sdpa` (a T4 não tem bfloat16 nem FlashAttention 2) |
 | CPU (reserva) | `float32`. Na máquina do Grok Bot (8 núcleos): ~47 s por frase (fator ≈ 3,7× o tempo do áudio) |
 
-**Atenção:** a mesma semente em hardware diferente (T4 fp16 × CPU fp32) **não** dá o mesmo áudio. A semente serve para ter variedade controlada, não para "refazer igualzinho". Por isso o que vale é **guardar a tomada escolhida** e, para corrigir uma frase depois, **emendar** (item 5), não regerar o vídeo todo.
+**Atenção 1:** os vídeos USB v2 foram gerados **na CPU em float32** (o Colab estava sem GPU naquele dia). Nas rodadas anteriores o Qwen já tinha rodado em float16 na T4 (com a referência antiga v1), então deve dar qualidade equivalente, mas o caminho "referência v2 + T4 float16" **ainda não foi validado de ouvido**. Na primeira vez no Colab, gere o Short, ouça tudo e compare com o v2 publicado antes de aceitar.
+
+**Atenção 2:** a mesma semente em hardware diferente (T4 fp16 × CPU fp32) **não** dá o mesmo áudio. A semente serve para ter variedade controlada, não para "refazer igualzinho". Por isso o que vale é **guardar a tomada escolhida** e, para corrigir uma frase depois, **emendar** (item 5), não regerar o vídeo todo.
 
 ### 3.3 Rodando no Colab
 
@@ -87,7 +89,7 @@ Regra de ouro: **texto normal por padrão**. Só troque a grafia de uma palavra 
 5. O Colab pede acesso ao Drive: autorize. As tomadas e os MP3 ficam em `Meu Drive/printeratlas-voz/saida/<slug>/`. Se a sessão cair, rode de novo: o notebook **pula o que já foi gerado**.
 
 Problemas conhecidos:
-- **"Service Unavailable"** ao pedir a GPU: provável cota gratuita esgotada (em 03/12 as 5 tentativas seguidas falharam). Espere algumas horas e tente de novo, sem insistir em loop. Reserva: marcar *usar_cpu_se_sem_gpu* (lento no Colab, que só tem 2 núcleos; na máquina do Grok Bot são 8).
+- **"Service Unavailable"** ao pedir a GPU: provável cota gratuita esgotada (em 03/12 as 5 tentativas seguidas falharam). Espere algumas horas e tente de novo, sem insistir em loop. Reserva: marcar *usar_cpu_se_sem_gpu* (lento no Colab, que costuma ter só 2 núcleos; na máquina do Grok Bot são 8).
 - **Erro numérico** (`assert`, `nan`) ou chiado em float16: reiniciar a sessão e usar **float32**.
 - **Memória:** não rodar o Whisper junto com a geração na CPU (o processo morre por falta de memória). Na GPU não tem problema.
 
