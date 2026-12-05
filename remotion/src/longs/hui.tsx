@@ -28,14 +28,18 @@ export const HBg: React.FC<{navy?: boolean; children?: React.ReactNode}> = ({nav
   );
 };
 
+/** Texto do cabeçalho de cada cena (cada vídeo longo define o seu via `topLabel` no def). */
+export const HTopLabel = React.createContext('Impressora USB não reconhecida · Windows 10 e 11');
+
 export const HTop: React.FC<{chapter?: number; total?: number; dark?: boolean}> = ({chapter, total = 9, dark}) => {
   const {frame, fps} = useLocalTime();
   const p = springAt(frame, fps, 0);
+  const label = React.useContext(HTopLabel);
   return (
     <div style={{position: 'absolute', top: 40, left: LEFT_X, right: 90, height: 60, display: 'flex', alignItems: 'center', opacity: p}}>
       <Img src={staticFile('images/printeratlas-icon.png')} style={{width: 52, height: 52, borderRadius: 13}} />
       <div style={{marginLeft: 14, fontSize: 32, fontWeight: 800, color: dark ? colors.white : colors.navy}}>PrinterAtlas</div>
-      <div style={{marginLeft: 22, fontSize: 24, fontWeight: 700, color: dark ? 'rgba(255,255,255,0.7)' : colors.muted}}>Impressora USB não reconhecida · Windows 10 e 11</div>
+      <div style={{marginLeft: 22, fontSize: 24, fontWeight: 700, color: dark ? 'rgba(255,255,255,0.7)' : colors.muted}}>{label}</div>
       {chapter ? (
         <div style={{marginLeft: 'auto', display: 'flex', gap: 10, alignItems: 'center'}}>
           {Array.from({length: total}).map((_, i) => (
