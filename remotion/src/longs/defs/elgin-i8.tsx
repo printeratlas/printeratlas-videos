@@ -721,8 +721,9 @@ const Fim: React.FC = () => (
   </HBg>
 );
 
-export const elginI8Longo: ShortDef & {wipes: string[]} = {
+export const elginI8Longo: ShortDef & {wipes: string[]; topLabel: string} = {
   id: 'elgin-i8',
+  topLabel: 'Elgin i8 · Driver no Windows 10 e 11',
   wipes: ['agenda', 'modelo1', 'baixar', 'extrair1', 'assist1', 'config1', 'porta1', 'teste1', 'auto1', 'prob1', 'resumo', 'fim'],
   scenes: [
     {id: 'hook', from: RW('abertura', 'Sua', 1, -0.05), el: <Hook />},

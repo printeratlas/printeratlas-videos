@@ -5,14 +5,14 @@ import {ClockProvider, makeClock} from '../shorts/clock';
 import {Wipe} from '../shorts/vui';
 import type {ShortDef} from '../shorts/def';
 import type {ShortTimeline} from '../shorts/types';
-import {HCaption} from './hui';
+import {HCaption, HTopLabel} from './hui';
 import {usbNaoReconheceLongo} from './defs/usb-nao-reconhece';
 import {elginI8Longo} from './defs/elgin-i8';
 
 const {fontFamily} = loadFont('normal', {weights: ['400', '500', '600', '700', '800', '900'], subsets: ['latin', 'latin-ext']});
 
 /** Vídeos longos 16:9 montados cena a cena em TSX (mesmo formato de def e timeline dos Shorts). */
-export const LONGS: Record<string, ShortDef & {wipes?: string[]}> = {
+export const LONGS: Record<string, ShortDef & {wipes?: string[]; topLabel?: string}> = {
   'usb-nao-reconhece': usbNaoReconheceLongo,
   'elgin-i8': elginI8Longo,
 };
@@ -33,7 +33,7 @@ export const TutorialHorizontal: React.FC<{longId: string; timeline: ShortTimeli
         const end = i + 1 < starts.length ? starts[i + 1] : tl.frames;
         return (
           <Sequence key={s.id} from={from} durationInFrames={Math.max(1, end - from)}>
-            <ClockProvider value={makeClock(tl, from / fps)}>{s.el}</ClockProvider>
+            <ClockProvider value={makeClock(tl, from / fps)}>{def.topLabel ? <HTopLabel.Provider value={def.topLabel}>{s.el}</HTopLabel.Provider> : s.el}</ClockProvider>
           </Sequence>
         );
       })}
